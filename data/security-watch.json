@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-11-27T19:38:52.080Z",
+  "updatedAt": "2026-11-30T23:41:07.302Z",
   "kev": [
+    {
+      "cve": "CVE-2026-61500",
+      "vendor": "Rejetto",
+      "product": "HTTP File Server (HFS)",
+      "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+      "dateAdded": "2026-11-30",
+      "dueDate": "2026-12-03",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+    },
+    {
+      "cve": "CVE-2026-125160",
+      "vendor": "TYPO3",
+      "product": "TYPO3 CMS",
+      "name": "TYPO3 CMS Information Disclosure Vulnerability",
+      "dateAdded": "2026-11-30",
+      "dueDate": "2026-12-14",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+    },
     {
       "cve": "CVE-2026-136716",
       "vendor": "Drupal",
@@ -380,29 +400,63 @@
       "dueDate": "2026-11-12",
       "ransomware": false,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116779"
-    },
-    {
-      "cve": "CVE-2026-102895",
-      "vendor": "GPUStack",
-      "product": "GPUStack",
-      "name": "GPUStack Improper Authentication Vulnerability",
-      "dateAdded": "2026-11-09",
-      "dueDate": "2026-11-12",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102895"
-    },
-    {
-      "cve": "CVE-2026-19868",
-      "vendor": "SonicWall",
-      "product": "SonicOS SSLVPN",
-      "name": "SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability",
-      "dateAdded": "2026-11-06",
-      "dueDate": "2026-11-20",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19868"
     }
   ],
   "advisories": [
+    {
+      "id": "GHSA-7c2r-jhm9-43vf",
+      "cve": "CVE-2026-135388",
+      "summary": "Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation",
+      "ecosystem": "go",
+      "packageName": "github.com/pion/dtls/v3",
+      "publishedAt": "2026-11-30T21:51:12.000Z",
+      "url": "https://github.com/advisories/GHSA-7c2r-jhm9-43vf"
+    },
+    {
+      "id": "GHSA-3r7g-mq96-7hhc",
+      "cve": "CVE-2026-134019",
+      "summary": "PyTables: Remote code execution via auto-unpickled HDF5 attributes",
+      "ecosystem": "pip",
+      "packageName": "tables",
+      "publishedAt": "2026-11-30T21:47:58.000Z",
+      "url": "https://github.com/advisories/GHSA-3r7g-mq96-7hhc"
+    },
+    {
+      "id": "GHSA-cp55-wmv6-wxpp",
+      "cve": "CVE-2026-94567",
+      "summary": "NukeViet CMS: Stored XSS via internal DTD entities in SVG uploads",
+      "ecosystem": "composer",
+      "packageName": "nukeviet/nukeviet",
+      "publishedAt": "2026-11-30T21:03:40.000Z",
+      "url": "https://github.com/advisories/GHSA-cp55-wmv6-wxpp"
+    },
+    {
+      "id": "GHSA-f8rf-rcrx-h6r9",
+      "cve": "CVE-2026-137189",
+      "summary": "Jupyter MCP Server: Host-header spoof bypasses the CVE-2026-77359/GHSA-9x8x-crjq-g64h fix",
+      "ecosystem": "pip",
+      "packageName": "jupyter-mcp-server",
+      "publishedAt": "2026-11-30T20:39:44.000Z",
+      "url": "https://github.com/advisories/GHSA-f8rf-rcrx-h6r9"
+    },
+    {
+      "id": "GHSA-662q-v5rm-78gm",
+      "cve": "CVE-2026-94565",
+      "summary": "NukeViet CMS: Unauthenticated Stored XSS in the Contact Module",
+      "ecosystem": "composer",
+      "packageName": "nukeviet/nukeviet",
+      "publishedAt": "2026-11-30T20:33:42.000Z",
+      "url": "https://github.com/advisories/GHSA-662q-v5rm-78gm"
+    },
+    {
+      "id": "GHSA-vx8c-f5hh-c8pf",
+      "cve": "CVE-2026-137182",
+      "summary": "Tinyauth: Nginx authentication bypass via spoofed X-Original-URL header",
+      "ecosystem": "go",
+      "packageName": "github.com/tinyauthapp/tinyauth",
+      "publishedAt": "2026-11-30T18:03:20.000Z",
+      "url": "https://github.com/advisories/GHSA-vx8c-f5hh-c8pf"
+    },
     {
       "id": "GHSA-7wwv-x6mc-pxqx",
       "cve": "CVE-2026-69179",
@@ -438,15 +492,6 @@
       "packageName": "ruflo",
       "publishedAt": "2026-11-24T21:01:10.000Z",
       "url": "https://github.com/advisories/GHSA-c4hm-4h84-2cf3"
-    },
-    {
-      "id": "GHSA-2r3w-c2vx-fv5g",
-      "cve": "CVE-2026-133469",
-      "summary": "Xen Orchestra: Empty-object login token",
-      "ecosystem": "npm",
-      "packageName": "xo-server",
-      "publishedAt": "2026-11-23T17:29:29.000Z",
-      "url": "https://github.com/advisories/GHSA-2r3w-c2vx-fv5g"
     }
   ]
 }
