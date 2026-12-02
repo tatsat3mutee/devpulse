@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T12:17:27.807Z",
+  "updatedAt": "2026-12-02T11:18:59.901Z",
   "kev": [
     {
       "cve": "CVE-2026-61500",
@@ -404,6 +404,24 @@
   ],
   "advisories": [
     {
+      "id": "GHSA-pf93-24xc-xgxc",
+      "cve": "CVE-2026-140016",
+      "summary": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
+      "ecosystem": "rubygems",
+      "packageName": "websocket-driver",
+      "publishedAt": "2026-12-01T18:21:15.000Z",
+      "url": "https://github.com/advisories/GHSA-pf93-24xc-xgxc"
+    },
+    {
+      "id": "GHSA-v36f-rjg3-3v46",
+      "cve": "CVE-2026-140004",
+      "summary": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
+      "ecosystem": "npm",
+      "packageName": "websocket-driver",
+      "publishedAt": "2026-12-01T18:20:33.000Z",
+      "url": "https://github.com/advisories/GHSA-v36f-rjg3-3v46"
+    },
+    {
       "id": "GHSA-ghv9-86vm-4v8m",
       "cve": "CVE-2026-137199",
       "summary": "cross-spawn: Command injection on Windows when spawning batch files",
@@ -492,15 +510,6 @@
       "packageName": "@waline/client",
       "publishedAt": "2026-11-25T15:26:23.000Z",
       "url": "https://github.com/advisories/GHSA-crj3-q72p-ggqm"
-    },
-    {
-      "id": "GHSA-c4hm-4h84-2cf3",
-      "cve": "CVE-2026-59726",
-      "summary": "ruflo MCP bridge allows unauthenticated remote code execution in default Docker Compose deployments",
-      "ecosystem": "npm",
-      "packageName": "ruflo",
-      "publishedAt": "2026-11-24T21:01:10.000Z",
-      "url": "https://github.com/advisories/GHSA-c4hm-4h84-2cf3"
     }
   ]
 }
