@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T11:18:59.901Z",
+  "updatedAt": "2026-12-03T13:50:49.830Z",
   "kev": [
     {
       "cve": "CVE-2026-61500",
@@ -404,6 +404,15 @@
   ],
   "advisories": [
     {
+      "id": "GHSA-hhpj-h56m-9f2p",
+      "cve": "CVE-2026-135389",
+      "summary": "Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching",
+      "ecosystem": "go",
+      "packageName": "github.com/pion/dtls/v2",
+      "publishedAt": "2026-12-03T01:50:44.000Z",
+      "url": "https://github.com/advisories/GHSA-hhpj-h56m-9f2p"
+    },
+    {
       "id": "GHSA-pf93-24xc-xgxc",
       "cve": "CVE-2026-140016",
       "summary": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
@@ -483,33 +492,6 @@
       "packageName": "github.com/tinyauthapp/tinyauth",
       "publishedAt": "2026-11-30T18:03:20.000Z",
       "url": "https://github.com/advisories/GHSA-vx8c-f5hh-c8pf"
-    },
-    {
-      "id": "GHSA-7wwv-x6mc-pxqx",
-      "cve": "CVE-2026-69179",
-      "summary": "TastyIgniter allows Remote Code Execution (RCE) via Unrestricted file upload in Media Manager",
-      "ecosystem": "composer",
-      "packageName": "tastyigniter/tastyigniter",
-      "publishedAt": "2026-11-25T22:24:36.000Z",
-      "url": "https://github.com/advisories/GHSA-7wwv-x6mc-pxqx"
-    },
-    {
-      "id": "GHSA-743w-g9pf-8p94",
-      "cve": "CVE-2026-69178",
-      "summary": "TastyIgniter mail template editor allows remote code execution via server-side template injection",
-      "ecosystem": "composer",
-      "packageName": "tastyigniter/tastyigniter",
-      "publishedAt": "2026-11-25T22:24:13.000Z",
-      "url": "https://github.com/advisories/GHSA-743w-g9pf-8p94"
-    },
-    {
-      "id": "GHSA-crj3-q72p-ggqm",
-      "cve": "CVE-2026-64670",
-      "summary": "@waline/client vulnerable to stored XSS through unsanitized comment edit previews",
-      "ecosystem": "npm",
-      "packageName": "@waline/client",
-      "publishedAt": "2026-11-25T15:26:23.000Z",
-      "url": "https://github.com/advisories/GHSA-crj3-q72p-ggqm"
     }
   ]
 }
