@@ -1,0 +1,3053 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T01:24:14.182Z",
+  "model": "openai/gpt-6-luna",
+  "candidateCount": 320,
+  "collectedCount": 463,
+  "radar": {
+    "models": [
+      {
+        "id": "Amazon-FMR/Ergo",
+        "task": "text-generation",
+        "library": "transformers",
+        "likes": 2025,
+        "downloads": 10312,
+        "createdAt": "2026-11-23T19:59:25.000Z"
+      },
+      {
+        "id": "baidu/Unlimited-SVG",
+        "task": "image-text-to-text",
+        "library": "transformers",
+        "likes": 1593,
+        "downloads": 20060,
+        "createdAt": "2026-11-25T03:40:42.000Z"
+      },
+      {
+        "id": "thinkingmachines/Inkling-2-Mini",
+        "task": "image-text-to-text",
+        "library": "transformers",
+        "likes": 4037,
+        "downloads": 300528,
+        "createdAt": "2026-11-17T00:26:57.000Z"
+      },
+      {
+        "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "task": "text-generation",
+        "library": "llama.cpp",
+        "likes": 1172,
+        "downloads": 962541,
+        "createdAt": "2026-11-24T16:32:20.000Z"
+      },
+      {
+        "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+        "task": "text-generation",
+        "library": "gguf",
+        "likes": 507,
+        "downloads": 261617,
+        "createdAt": "2026-11-26T13:01:01.000Z"
+      },
+      {
+        "id": "ibm-granite/granite-docling-v2-2b",
+        "task": "image-text-to-text",
+        "library": "transformers",
+        "likes": 416,
+        "downloads": 6054,
+        "createdAt": "2026-11-23T14:03:57.000Z"
+      },
+      {
+        "id": "google/cellgemma-e4b",
+        "task": "text-generation",
+        "library": "transformers",
+        "likes": 419,
+        "downloads": 6108,
+        "createdAt": "2026-09-27T03:08:55.000Z"
+      },
+      {
+        "id": "unsloth/Inkling-2-Mini-GGUF",
+        "task": "image-text-to-text",
+        "likes": 1761,
+        "downloads": 5151924,
+        "createdAt": "2026-11-20T13:09:48.000Z"
+      },
+      {
+        "id": "mistralai/Mistral-Multimodal-Embed-1B",
+        "task": "feature-extraction",
+        "library": "transformers",
+        "likes": 349,
+        "downloads": 5017,
+        "createdAt": "2026-11-18T10:39:58.000Z"
+      },
+      {
+        "id": "openbmb/MiniCPM5-15B-A2.5B",
+        "task": "text-generation",
+        "library": "transformers",
+        "likes": 297,
+        "downloads": 15,
+        "createdAt": "2026-11-18T12:49:58.000Z"
+      },
+      {
+        "id": "Qwen/Qwen3.8-27B",
+        "task": "image-text-to-text",
+        "library": "transformers",
+        "likes": 20903,
+        "downloads": 4634656,
+        "createdAt": "2026-08-05T08:22:59.000Z"
+      },
+      {
+        "id": "LumineResearch/Lumine2",
+        "task": "image-text-to-text",
+        "likes": 291,
+        "downloads": 1208,
+        "createdAt": "2026-12-02T00:04:35.000Z"
+      },
+      {
+        "id": "caveman-so/caveling-2-mini",
+        "task": "image-text-to-text",
+        "library": "transformers",
+        "likes": 205,
+        "downloads": 1409,
+        "createdAt": "2026-11-29T06:08:37.000Z"
+      },
+      {
+        "id": "harness-hub/Inkling-2-Mini-pi-adapted",
+        "task": "image-text-to-text",
+        "library": "peft",
+        "likes": 205,
+        "downloads": 814,
+        "createdAt": "2026-11-30T14:39:10.000Z"
+      },
+      {
+        "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+        "task": "image-text-to-text",
+        "likes": 1113,
+        "downloads": 2029583,
+        "createdAt": "2026-11-20T20:42:23.000Z"
+      },
+      {
+        "id": "OpenUncensored/Ergo-Uncensored",
+        "task": "text-generation",
+        "library": "transformers",
+        "likes": 237,
+        "downloads": 1637,
+        "createdAt": "2026-12-01T20:31:03.000Z"
+      },
+      {
+        "id": "RecursiveSI/flint-v1.1",
+        "task": "text-generation",
+        "library": "transformers",
+        "likes": 136,
+        "downloads": 693,
+        "createdAt": "2026-12-02T04:30:48.000Z"
+      },
+      {
+        "id": "google/medgemma-2-26B-A4B-it",
+        "task": "image-text-to-text",
+        "library": "transformers",
+        "likes": 100,
+        "downloads": 1,
+        "createdAt": "2026-12-01T10:30:53.000Z"
+      },
+      {
+        "id": "MinimaLabs/KLM-1.6-Chat",
+        "task": "text-generation",
+        "library": "transformers",
+        "likes": 113,
+        "downloads": 1060,
+        "createdAt": "2026-11-28T14:20:58.000Z"
+      },
+      {
+        "id": "PaddlePaddle/PaddleOCR-VL-1.8",
+        "task": "image-text-to-text",
+        "library": "PaddleOCR",
+        "likes": 362,
+        "downloads": 51,
+        "createdAt": "2026-08-31T14:40:35.000Z"
+      }
+    ],
+    "repos": [
+      {
+        "name": "wrong-nebula/forma",
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "language": "Rust",
+        "stars": 5155,
+        "createdAt": "2026-12-02T18:09:07.000Z"
+      },
+      {
+        "name": "mxhm11cr/WSM",
+        "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+        "language": "C++",
+        "stars": 2211,
+        "createdAt": "2026-12-02T08:36:55.000Z"
+      },
+      {
+        "name": "Nwflower/Reims-Go",
+        "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+        "language": "Go",
+        "stars": 2032,
+        "createdAt": "2026-11-28T10:38:22.000Z"
+      },
+      {
+        "name": "lobomfz/VIctory-xmem",
+        "language": "Rust",
+        "stars": 1868,
+        "createdAt": "2026-11-28T02:16:43.000Z"
+      },
+      {
+        "name": "Wangdev0/ebti",
+        "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+        "language": "TypeScript",
+        "stars": 1160,
+        "createdAt": "2026-11-30T16:12:36.000Z"
+      },
+      {
+        "name": "paipiange/uncensored-nsfw-ai-zh",
+        "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+        "language": "HTML",
+        "stars": 1091,
+        "createdAt": "2026-12-01T11:45:03.000Z"
+      },
+      {
+        "name": "EchoStretch/kstuff-ng",
+        "language": "C",
+        "stars": 1048,
+        "createdAt": "2026-11-30T01:52:39.000Z"
+      },
+      {
+        "name": "antfu/img-auto-parallax",
+        "description": "An drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+        "language": "TypeScript",
+        "stars": 836,
+        "createdAt": "2026-11-30T07:59:14.000Z"
+      },
+      {
+        "name": "wespreadjam/openaeo",
+        "language": "Python",
+        "stars": 818,
+        "createdAt": "2026-11-29T19:24:32.000Z"
+      },
+      {
+        "name": "Futureppo/fuck_baidunetdisk",
+        "description": "去你妈的限速，百度网盘不限速下载！",
+        "language": "Go",
+        "stars": 793,
+        "createdAt": "2026-11-30T11:52:19.000Z"
+      },
+      {
+        "name": "finiteloop/truss",
+        "description": "Truss is a programming language designed for agent-written software",
+        "language": "Rust",
+        "stars": 735,
+        "createdAt": "2026-11-30T05:06:40.000Z"
+      },
+      {
+        "name": "mocasus/unprompted",
+        "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+        "language": "JavaScript",
+        "stars": 601,
+        "createdAt": "2026-11-29T15:09:21.000Z"
+      },
+      {
+        "name": "Danil0v3s/ui-catalogue",
+        "language": "HTML",
+        "stars": 598,
+        "createdAt": "2026-11-29T19:24:44.000Z"
+      },
+      {
+        "name": "luka0x12/Lyra",
+        "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+        "language": "Python",
+        "stars": 597,
+        "createdAt": "2026-12-02T20:52:39.000Z"
+      },
+      {
+        "name": "NebuSec/ArtexPot",
+        "description": "Honeypots that hack the hacking agent back",
+        "language": "Python",
+        "stars": 566,
+        "createdAt": "2026-11-30T23:33:35.000Z"
+      },
+      {
+        "name": "DEEIX-AI/cpui",
+        "description": "Native desktop apps in Rust, rendered on the CPU.",
+        "language": "Rust",
+        "stars": 554,
+        "createdAt": "2026-11-28T09:44:59.000Z"
+      },
+      {
+        "name": "forguse/ref-to-pptx-skill",
+        "description": "Ref-to-PPTX · 从视觉参考拆解到可编辑 PowerPoint 的制作 Skill",
+        "language": "Python",
+        "stars": 548,
+        "createdAt": "2026-11-28T02:11:59.000Z"
+      },
+      {
+        "name": "nullmoth/daisy",
+        "description": "Rewrites Windows programs, old 32-bit Mac apps and VST plug-ins into 64-bit Mac apps. Full source.",
+        "language": "C",
+        "stars": 527,
+        "createdAt": "2026-11-28T18:11:52.000Z"
+      },
+      {
+        "name": "tshadofr/Leila",
+        "description": "GTA 6 on PC with one click. All the public port work merged with my own, in one launcher.",
+        "language": "TypeScript",
+        "stars": 527,
+        "createdAt": "2026-11-28T18:09:03.000Z"
+      },
+      {
+        "name": "LumineResearch/Lumine2",
+        "language": "Python",
+        "stars": 526,
+        "createdAt": "2026-11-30T13:16:58.000Z"
+      },
+      {
+        "name": "Lilpez/LPZ-Framegen",
+        "description": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling!",
+        "language": "C",
+        "stars": 508,
+        "createdAt": "2026-11-29T16:33:46.000Z"
+      },
+      {
+        "name": "Swordpdf/ps5-mvfg",
+        "description": "Frame generation injected into PS5 games on a jailbroken PS5 Pro (private research)",
+        "language": "C",
+        "stars": 490,
+        "createdAt": "2026-11-29T15:07:54.000Z"
+      },
+      {
+        "name": "3kh0/portal-2",
+        "description": "The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three and other games from Source engine.",
+        "language": "C++",
+        "stars": 460,
+        "createdAt": "2026-11-30T16:18:53.000Z"
+      },
+      {
+        "name": "RParagon/Launcher-do-rafa",
+        "description": "Launcher open-source que mantém o Victory NVIDIA atualizado (com backup das releases). Não inclui arquivos do jogo.",
+        "language": "Rust",
+        "stars": 458,
+        "createdAt": "2026-11-28T05:15:35.000Z"
+      },
+      {
+        "name": "Kenzamn/lily",
+        "language": "HTML",
+        "stars": 403,
+        "createdAt": "2026-12-02T22:51:25.000Z"
+      },
+      {
+        "name": "GTA-VI-Port-Download/.github",
+        "description": "Grand Theft Auto VI takes players to Leonida, a fictional state inspired by Florida, where sun-soaked coastlines meet crowded streets and a dangerous criminal underworld.",
+        "stars": 397,
+        "createdAt": "2026-12-03T11:56:50.000Z"
+      },
+      {
+        "name": "JamesDimachkie/make-the-film",
+        "description": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+        "stars": 389,
+        "createdAt": "2026-11-29T06:56:33.000Z"
+      },
+      {
+        "name": "itsthecsguy/ratchet",
+        "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+        "language": "Rust",
+        "stars": 381,
+        "createdAt": "2026-11-28T03:22:29.000Z"
+      },
+      {
+        "name": "MiniMax-AI/MiniMax-M4",
+        "stars": 376,
+        "createdAt": "2026-12-03T07:05:26.000Z"
+      },
+      {
+        "name": "RX-003/g1-multiline-research",
+        "description": "Google One 多商品订阅链路复现笔记：AI 可执行手册 + 踩坑清单",
+        "language": "Shell",
+        "stars": 376,
+        "createdAt": "2026-12-03T15:07:52.000Z"
+      }
+    ]
+  },
+  "lede": {
+    "text": "Large-model inference is increasingly a question of where computation and memory live: one setup serves a very large model with a single GPU and substantial host memory, while KEEP places experts across GPU, host memory and disk to reduce decoding cost. On the agent side, coding agents found long-lived bugs, and an expert-verified benchmark tests agents on active ML research tasks. Across both, practical progress depends on engineering trade-offs and evaluation that can be checked.",
+    "refs": [
+      "hn-50751970",
+      "paper-2611-36547",
+      "lobsters-qinm2c",
+      "paper-2612-03329"
+    ],
+    "quiet": false
+  },
+  "items": [
+    {
+      "id": "hn-50751970",
+      "headline": "DeepSeek V4.1 Flash decodes at 78.76 tokens/s on one RTX 4090",
+      "originalTitle": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50751970",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50751970",
+          "comments": 38,
+          "points": 169
+        }
+      ],
+      "kind": "benchmark",
+      "readMinutes": 5,
+      "points": 169,
+      "comments": 38,
+      "topic": "inference",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "The run serves the original 748B-parameter FP8 and MXFP4 weights using one active 24 GB RTX 4090 and 468.1 GiB of host RAM, averaging 78.76 tokens/s during decode. It shows a concrete GPU-versus-host-memory trade-off for running very large models.",
+      "publishedAt": "2026-12-03T20:30:54.000Z",
+      "mustRead": true,
+      "image": "/covers/2026-12-04/hn-50751970.webp",
+      "brief": [
+        "- A full 748B-parameter DeepSeek-V4.1-Flash run used one active 24 GB RTX 4090 and an AMD EPYC 9534 socket.",
+        "- Axel Engine served the official FP8 + MXFP4 weights using 468.1 GiB of host RAM; decode averaged 78.76 tokens/s on one SVG request.",
+        "- The run highlights host-memory capacity as a key part of serving a model whose official release is 510.3 GB."
+      ]
+    },
+    {
+      "id": "hn-50731995",
+      "headline": "Circleback replaces 1.7 TB of pgvector search with a Rust engine",
+      "originalTitle": "We moved 1.7 TB off pgvector to our own Rust search engine",
+      "url": "https://circleback.ai/blog/moving-meeting-search-off-postgres-and-pgvector",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50731995",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50731995",
+          "comments": 25,
+          "points": 55
+        }
+      ],
+      "kind": "case-study",
+      "readMinutes": 5,
+      "points": 55,
+      "comments": 25,
+      "topic": "design",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "Circleback says its unindexed 1.7 TB vector table forced disk-heavy scans that could take 40 seconds and slow the rest of the app; its replacement is instant and cheaper. The migration offers useful lessons on separating search workloads from a primary database.",
+      "publishedAt": "2026-12-02T17:05:49.000Z",
+      "mustRead": true,
+      "image": "/covers/2026-12-04/hn-50731995.webp",
+      "brief": [
+        "- Circleback replaced search in its main Postgres database and pgvector with Orion, a search engine rewritten in Rust.",
+        "- Its 1.7 TB vector table had no index and required scans; Orion stores its index in blob storage and keeps search-needed parts in memory and on local disk.",
+        "- The redesign targets faster, more accurate, lower-cost search as meeting searches by agents and people grow."
+      ],
+      "diagram": {
+        "caption": "Orion writes index files to blob storage and keeps search-needed parts close for reads.",
+        "nodes": [
+          {
+            "id": "orion",
+            "label": "Orion"
+          },
+          {
+            "id": "blob-storage",
+            "label": "blob storage"
+          },
+          {
+            "id": "local-disk",
+            "label": "local disk"
+          },
+          {
+            "id": "memory",
+            "label": "memory"
+          }
+        ],
+        "edges": [
+          {
+            "from": "orion",
+            "to": "blob-storage",
+            "label": "writes files"
+          },
+          {
+            "from": "blob-storage",
+            "to": "orion",
+            "label": "search reads"
+          },
+          {
+            "from": "orion",
+            "to": "local-disk",
+            "label": "keeps parts"
+          },
+          {
+            "from": "orion",
+            "to": "memory",
+            "label": "keeps parts"
+          }
+        ]
+      }
+    },
+    {
+      "id": "paper-2612-04362",
+      "headline": "EmbodiVerse benchmarks physical AI across 143 embodiments and 1,000 tasks",
+      "originalTitle": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+      "url": "https://huggingface.co/papers/2612.04362",
+      "source": "papers",
+      "sourceLabel": "Hugging Face Papers",
+      "kind": "benchmark",
+      "points": 184,
+      "topic": "agents",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "EmbodiVerse tests 1,000 tasks across 143 embodiments, including missing configuration information and sensor or actuator faults; experiments find that reliable precise contact control remains challenging. The open benchmark gives teams a broad way to evaluate physical-agent robustness.",
+      "publishedAt": "2026-12-01T19:00:00.000Z",
+      "mustRead": true,
+      "author": "Chengyang Li et al.",
+      "codeUrl": "https://github.com/MirroS-Lab/EmbodiVerse",
+      "codeStars": 63,
+      "brief": [
+        "- EmbodiVerse is a physical-AI benchmark with 1,000 tasks across 143 embodiments, derived from real-world scenarios through a real-to-sim pipeline.",
+        "- It tests disruptions including missing configuration information, sensor faults and actuator faults; experiments find embodiment awareness but persistent control challenges.",
+        "- Its broad range of morphologies and faults gives engineers a shared way to evaluate physical AI beyond narrow robot-and-task sets."
+      ]
+    },
+    {
+      "id": "hn-50749376",
+      "headline": "OpenEuroLLM releases Prelude 9B with training data and checkpoints",
+      "originalTitle": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50749376",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50749376",
+          "comments": 196,
+          "points": 803
+        }
+      ],
+      "kind": "release",
+      "points": 803,
+      "comments": 196,
+      "topic": "ai",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "The Apache 2.0 release includes model checkpoints, training data, configuration, code, logs, and evaluations; training used 1,024 GPUs and about 10 trillion tokens. The unusually complete package lets engineers inspect and reproduce more of a multilingual model’s training pipeline.",
+      "publishedAt": "2026-12-03T17:32:51.000Z",
+      "mustRead": false,
+      "image": "/covers/2026-12-04/hn-50749376.webp",
+      "brief": [
+        "- Prelude 9B is OpenEuroLLM’s first open, dense, text-only base model, with checkpoints, training data, configuration, code, logs and evaluations released under Apache 2.0.",
+        "- It follows the Qwen 3 architecture and was trained on 1,024 GPUs with approximately 10 trillion tokens across data spanning 35 languages.",
+        "- The release supports downstream research and fine-tuning; it is not instruction-tuned or safety-filtered and should not be deployed as a chatbot without further work."
+      ]
+    },
+    {
+      "id": "paper-2612-03900",
+      "headline": "DiffusionPOND trains few-step generators with online rollout distribution matching",
+      "originalTitle": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+      "url": "https://huggingface.co/papers/2612.03900",
+      "source": "papers",
+      "sourceLabel": "Hugging Face Papers",
+      "kind": "paper",
+      "points": 62,
+      "topic": "ai",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "At four function evaluations, DiffusionPOND leads few-step text-to-image baselines on six of seven metrics and scores 84.25 on VBench for text-to-video with Wan2.1 at 1.3B. Its black-box reward method avoids teachers, reward gradients, and explicit policy likelihoods.",
+      "publishedAt": "2026-12-01T19:00:00.000Z",
+      "mustRead": false,
+      "author": "Zhenglin Cheng et al.",
+      "codeUrl": "https://github.com/Tencent-TEXCH/DiffusionPOND",
+      "codeStars": 24,
+      "brief": [
+        "- DiffusionPOND is an online reinforcement-learning framework for few-step generators that uses distribution matching over rollouts from the evolving policy.",
+        "- It ranks rollouts using black-box rewards, then matches a mixture of online and negative distributions to a positive target.",
+        "- At four function evaluations, it led few-step baselines on six of seven text-to-image metrics and improved video quality over stated initialization and base-model comparisons."
+      ]
+    },
+    {
+      "id": "paper-2612-03329",
+      "headline": "FantasticML benchmarks agents on expert-verified frontier ML tasks",
+      "originalTitle": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+      "url": "https://huggingface.co/papers/2612.03329",
+      "source": "papers",
+      "sourceLabel": "Hugging Face Papers",
+      "kind": "paper",
+      "points": 15,
+      "topic": "agents",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "FantasticML defines 48 active ML research tasks, reproduces competing methods to establish frontiers, and involves at least two domain experts per task. Its verification approach addresses a central challenge in evaluating agents that do research.",
+      "publishedAt": "2026-12-01T19:00:00.000Z",
+      "mustRead": false,
+      "author": "Bohan Lyu et al.",
+      "codeUrl": "https://github.com/imbernoulli/fantastic-ml",
+      "codeStars": 10,
+      "brief": [
+        "- FantasticML is an expert-verified benchmark of 48 tasks drawn from active frontiers across empirical machine-learning subfields.",
+        "- Each task reproduces competing methods to re-establish its field’s frontier, with at least two relevant experts involved in every task’s design and validation.",
+        "- It offers engineers a more field-grounded way to assess research agents; the reported frontier LLMs outperform human state of the art on nearly every task."
+      ]
+    },
+    {
+      "id": "paper-2612-04228",
+      "headline": "Synchro generates synchronized video views through shared memory",
+      "originalTitle": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
+      "url": "https://huggingface.co/papers/2612.04228",
+      "source": "papers",
+      "sourceLabel": "Hugging Face Papers",
+      "kind": "paper",
+      "points": 10,
+      "topic": "ai",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "Synchro uses view-time autoregression, sparse attention and distillation to generate up to four views in real time with a 1.3B-parameter backbone. Its shared-context design and reported runtime make it relevant to engineers building long-rollout video models.",
+      "publishedAt": "2026-12-01T19:00:00.000Z",
+      "mustRead": false,
+      "author": "Zun Wang et al.",
+      "brief": [
+        "- Synchro is a video world model that unifies single-player, multi-player and source-video exploration through view-time autoregression.",
+        "- It generates one video chunk at a time using shared memory of given and generated observations, with sparse view-time attention for memory retrieval.",
+        "- A 1.3B-backbone model can generate up to four views in real time, supporting long-rollout, cross-view video generation."
+      ]
+    },
+    {
+      "id": "lobsters-qinm2c",
+      "headline": "Ephyra uses coding agents to improve test generators and find three long-lived bugs",
+      "originalTitle": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
+      "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
+      "source": "lobsters",
+      "sourceLabel": "Lobsters",
+      "discussionUrl": "https://lobste.rs/s/qinm2c/ephyra_new_agentic_property_based",
+      "discussions": [
+        {
+          "label": "Lobsters",
+          "url": "https://lobste.rs/s/qinm2c/ephyra_new_agentic_property_based",
+          "comments": 0,
+          "points": 4
+        }
+      ],
+      "kind": "tool",
+      "readMinutes": 11,
+      "points": 4,
+      "comments": 0,
+      "topic": "agents",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "Coding agents wrote and improved property-based test generators that found bugs in OCaml, PostgreSQL and SQLite, including a 24-year-old memory-safety bug and a 13-year-old database-corruption bug. The approach offers a concrete way to evaluate agents for software testing.",
+      "publishedAt": "2026-12-03T19:21:28.224Z",
+      "mustRead": false,
+      "brief": [
+        "- Ephyra is an open-source library for agentic property-based testing, where engineers define rules and generators try random inputs to break them.",
+        "- Coding agents use test-execution feedback to write and improve generators; experiments across 26 popular systems found 535 previously unknown bugs.",
+        "- The approach helps engineers verify software—including AI-written code—with maintainers confirming 373 bugs and fixing 313."
+      ]
+    },
+    {
+      "id": "blog-nvidia-dev-run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx",
+      "headline": "Groq 3 LPUs cut latency for quantum error-correction decoding",
+      "originalTitle": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+      "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
+      "source": "blog",
+      "sourceLabel": "NVIDIA Technical Blog",
+      "kind": "benchmark",
+      "readMinutes": 8,
+      "topic": "inference",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "The fixed-schedule LPUs use on-chip SRAM to run QEC decoders, with reported speedups over CPU, GPU and FPGA implementations. Predictable low latency and measured decoder trade-offs are useful signals for engineers evaluating specialized inference hardware.",
+      "publishedAt": "2026-12-02T15:10:00.000Z",
+      "mustRead": false,
+      "author": "Shane Caldwell",
+      "image": "/covers/2026-12-04/blog-nvidia-dev-run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx.webp",
+      "brief": [
+        "NVIDIA Groq 3 LPX is a rack-scale system with 256 Groq 3 LPUs designed for deterministic, low-latency inference.",
+        "LPUs use on-chip SRAM and compile-time fixed schedules; the described decoders achieve accuracy comparable to or better than CPU, GPU, and FPGA results.",
+        "Predictable low-latency decoding can support real-time quantum error correction, where response times around 10 microseconds are needed."
+      ],
+      "diagram": {
+        "caption": "The LPX topology connects compute-tray LPUs through spine connectors and the rack backplane.",
+        "nodes": [
+          {
+            "id": "tray",
+            "label": "compute tray"
+          },
+          {
+            "id": "lpus",
+            "label": "Groq 3 LPUs"
+          },
+          {
+            "id": "spine",
+            "label": "spine connectors"
+          },
+          {
+            "id": "backplane",
+            "label": "copper backplane"
+          }
+        ],
+        "edges": [
+          {
+            "from": "tray",
+            "to": "lpus",
+            "label": "contains"
+          },
+          {
+            "from": "tray",
+            "to": "spine",
+            "label": "joined by"
+          },
+          {
+            "from": "spine",
+            "to": "backplane",
+            "label": "connects"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blog-nvidia-dev-enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo",
+      "headline": "Alpamayo 2 Edge uses a 2B model for vision-guided robotic navigation",
+      "originalTitle": "Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo",
+      "url": "https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/",
+      "source": "blog",
+      "sourceLabel": "NVIDIA Technical Blog",
+      "kind": "release",
+      "readMinutes": 14,
+      "topic": "ai",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "The model predicts navigation waypoints from camera input and instructions; the excerpt reports strong benchmark results and post-training gains for humanoid and off-road tasks, including a 13% reduction in off-road minADE from a mixture-of-experts recipe. The model and training details may inform engineers building embodied AI.",
+      "publishedAt": "2026-12-03T15:00:00.000Z",
+      "mustRead": false,
+      "author": "Thomas Tian",
+      "brief": [
+        "Alpamayo 2 Edge for robotics is a 2-billion-parameter vision-language-action model for embodied navigation.",
+        "It predicts waypoints from camera observations and natural-language instructions; an SFT recipe adapts waypoint prediction using task demonstrations.",
+        "The model and adaptation recipes target navigation across different robot embodiments, environments, and driving domains."
+      ],
+      "diagram": {
+        "caption": "Camera observations and instructions feed waypoint prediction for a compatible motion controller.",
+        "nodes": [
+          {
+            "id": "camera",
+            "label": "camera observations"
+          },
+          {
+            "id": "instructions",
+            "label": "natural-language instructions"
+          },
+          {
+            "id": "model",
+            "label": "Alpamayo 2 Edge"
+          },
+          {
+            "id": "controller",
+            "label": "motion controller"
+          }
+        ],
+        "edges": [
+          {
+            "from": "camera",
+            "to": "model",
+            "label": "observations"
+          },
+          {
+            "from": "instructions",
+            "to": "model",
+            "label": "instructions"
+          },
+          {
+            "from": "model",
+            "to": "controller",
+            "label": "waypoints"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blog-nvidia-dev-combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile",
+      "headline": "CUDA 13.5 preview lets Tile kernels call SIMT libraries directly",
+      "originalTitle": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+      "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+      "source": "blog",
+      "sourceLabel": "NVIDIA Technical Blog",
+      "kind": "release",
+      "readMinutes": 14,
+      "topic": "systems",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "Tile/SIMT interoperability avoids intermediate global-memory exchanges, and a cuTile FFT using cuFFTDx and NVSHMEM performs comparably to cuFFTMp up to 64 GPUs. GPU engineers can assess a new way to combine kernel code and library calls.",
+      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "mustRead": false,
+      "author": "Dheemanth Manur",
+      "image": "/covers/2026-12-04/blog-nvidia-dev-combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile.webp",
+      "brief": [
+        "CUDA 13.5 previews Tile/SIMT interoperability, allowing tile kernels to call device functions from supported SIMT libraries.",
+        "The compiler uses library tilelib files to select implementations matching tile shapes, data types, and target GPUs.",
+        "Direct calls avoid exchanging intermediate results through global memory, letting developers combine tile code and SIMT libraries in one kernel."
+      ],
+      "diagram": {
+        "caption": "The compiler uses tilelib information to connect a tile kernel with a SIMT library function.",
+        "nodes": [
+          {
+            "id": "kernel",
+            "label": "tile kernel"
+          },
+          {
+            "id": "compiler",
+            "label": "compiler"
+          },
+          {
+            "id": "tilelib",
+            "label": "tilelib"
+          },
+          {
+            "id": "library",
+            "label": "SIMT library"
+          }
+        ],
+        "edges": [
+          {
+            "from": "kernel",
+            "to": "compiler",
+            "label": "function call"
+          },
+          {
+            "from": "compiler",
+            "to": "tilelib",
+            "label": "reads"
+          },
+          {
+            "from": "compiler",
+            "to": "library",
+            "label": "selects function"
+          }
+        ]
+      }
+    },
+    {
+      "id": "paper-2612-02632",
+      "headline": "fwDiT forwards features across diffusion steps to improve unguided generation",
+      "originalTitle": "fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding",
+      "url": "https://huggingface.co/papers/2612.02632",
+      "source": "papers",
+      "sourceLabel": "Hugging Face Papers",
+      "kind": "paper",
+      "points": 28,
+      "topic": "ai",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "Forwarding late-layer features between sampling steps cuts SiT-XL/2 unguided ImageNet FID from 8.67 to 1.74 after about two fine-tuning epochs, outperforming CFG at a matched sampling budget. The technique offers a concrete way to improve diffusion quality without relying on guidance at inference.",
+      "publishedAt": "2026-11-30T19:00:00.000Z",
+      "mustRead": false,
+      "author": "Daniel Gilo et al.",
+      "codeUrl": "https://github.com/DanielGilo/fwdit",
+      "codeStars": 4,
+      "brief": [
+        "fwDiT forwards late-layer features between diffusion sampling steps to improve unguided generation.",
+        "A trainable projector maps features for forwarding into the next model input, while a LoRA adapter on the frozen model learns to use them.",
+        "About two fine-tuning epochs reduced unguided ImageNet 256x256 FID from 8.67 to 1.74 for SiT-XL/2."
+      ],
+      "diagram": {
+        "caption": "fwDiT projects late-layer features and forwards them into the next sampling step.",
+        "nodes": [
+          {
+            "id": "features",
+            "label": "late-layer features"
+          },
+          {
+            "id": "projector",
+            "label": "trainable projector"
+          },
+          {
+            "id": "forwarded",
+            "label": "forwarded features"
+          },
+          {
+            "id": "input",
+            "label": "model's input"
+          }
+        ],
+        "edges": [
+          {
+            "from": "features",
+            "to": "projector",
+            "label": "maps"
+          },
+          {
+            "from": "projector",
+            "to": "forwarded",
+            "label": "produces"
+          },
+          {
+            "from": "forwarded",
+            "to": "input",
+            "label": "added to"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50748168",
+      "headline": "Open-weight models have launched two to six months behind proprietary peers",
+      "originalTitle": "How Far Behind Are Open-Weight Models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50748168",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50748168",
+          "comments": 415,
+          "points": 499
+        }
+      ],
+      "kind": "benchmark",
+      "points": 499,
+      "comments": 415,
+      "topic": "ai",
+      "score": 7,
+      "relevance": 3,
+      "whyRead": "Using a common progress index, the analysis finds several open-weight releases were roughly two to six months behind proprietary models at launch, with examples ranging from 71 to 175 days. The comparison offers a time-based view of the capability trade-off when choosing open weights.",
+      "publishedAt": "2026-12-03T16:22:57.000Z",
+      "mustRead": false,
+      "brief": [
+        "The analysis compares open-weight model release dates with the earlier dates when publicly available proprietary models matched or exceeded their scores.",
+        "Several flagship releases were roughly two to six months behind at launch; examples include DeepSeek-R1 at 130 days and Amazon Ergo at 175 days.",
+        "The comparison uses a common progress index, while noting that proprietary labs may have reached scores earlier with private models."
+      ]
+    },
+    {
+      "id": "hn-50736864",
+      "headline": "A year of software-factory iteration leaves 11 agents running more productively",
+      "originalTitle": "After a year of tinkering, my factory is finally running smoothly",
+      "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50736864",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50736864",
+          "comments": 417,
+          "points": 330
+        }
+      ],
+      "kind": "essay",
+      "readMinutes": 5,
+      "points": 330,
+      "comments": 417,
+      "topic": "agents",
+      "score": 7,
+      "relevance": 3,
+      "whyRead": "After rebuilding five factories, Steve Yegge says his sixth runs dozens of agents and needs 11 rather than 22 Claude Ultra subscriptions. The account offers hard-won operational perspective on agent-driven software work, though it remains anecdotal.",
+      "publishedAt": "2026-12-02T21:52:43.000Z",
+      "mustRead": false,
+      "brief": [
+        "The author describes a software factory running 11 Claude Ultra agents alongside dozens of Fable-class agents on a legacy video game.",
+        "As implementation work speeds up, many tasks wait for human decisions, approvals, or hands-on IT and DevOps work.",
+        "The account identifies human attention as a remaining constraint when agent productivity increases."
+      ]
+    },
+    {
+      "id": "hn-50747624",
+      "headline": "MiniMax-M4 combines a 1M-token context with SSD-backed KV cache offload",
+      "originalTitle": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50747624",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50747624",
+          "comments": 144,
+          "points": 400
+        }
+      ],
+      "kind": "release",
+      "points": 400,
+      "comments": 144,
+      "topic": "ai",
+      "score": 7,
+      "relevance": 3,
+      "whyRead": "The report describes a 2.74T-parameter multimodal MoE and MSA2 with MFlashKV to offload runtime KV caches to SSDs without compromising latency. Its model–system co-design offers practical serving and scaling ideas, though the weights are not yet released.",
+      "publishedAt": "2026-12-03T15:52:34.000Z",
+      "mustRead": false,
+      "brief": [
+        "MiniMax-M4 is an open-weight, natively multimodal Mixture-of-Experts model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context.",
+        "MSA2 and MFlashKV enable runtime KV caches to be offloaded directly to SSDs without compromising latency.",
+        "The SSD offload approach addresses HBM capacity constraints across diverse hardware."
+      ],
+      "diagram": {
+        "caption": "MFlashKV enables runtime KV caches to be offloaded to SSDs.",
+        "nodes": [
+          {
+            "id": "cache",
+            "label": "runtime KV caches"
+          },
+          {
+            "id": "mflashkv",
+            "label": "MFlashKV"
+          },
+          {
+            "id": "ssds",
+            "label": "SSDs"
+          }
+        ],
+        "edges": [
+          {
+            "from": "cache",
+            "to": "mflashkv",
+            "label": "offload"
+          },
+          {
+            "from": "mflashkv",
+            "to": "ssds",
+            "label": "writes to"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50745210",
+      "headline": "Adapter maps brain recordings to Qwen, producing exact sentences in 21 of 100 tests",
+      "originalTitle": "Transferring Human Thoughts into Qwen",
+      "url": "https://ruxytrace.com/research/thought-transfer/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50745210",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50745210",
+          "comments": 113,
+          "points": 209
+        }
+      ],
+      "kind": "deep-dive",
+      "readMinutes": 6,
+      "points": 209,
+      "comments": 113,
+      "topic": "ai",
+      "score": 7,
+      "relevance": 3,
+      "whyRead": "A small adapter mapped public brain recordings into Qwen2.5-7B, which produced the exact sentence for 21 of 100 test recordings; the data was not collected from a live person. The experiment offers a concrete, bounded result for engineers evaluating model-conditioning techniques.",
+      "publishedAt": "2026-12-03T13:20:42.000Z",
+      "mustRead": false,
+      "brief": [
+        "A small adapter maps implanted-electrode recordings of silently spoken sentences into Qwen2.5-7B, which then generates text.",
+        "The adapter turns recordings into 40 vectors for Qwen's layer 18; Qwen itself remains unchanged.",
+        "In 100 test recordings, 21 outputs matched word for word, and another 23 were one word off."
+      ],
+      "diagram": {
+        "caption": "Recorded brain signals pass through an adapter into Qwen, which generates text.",
+        "nodes": [
+          {
+            "id": "electrodes",
+            "label": "128 electrodes"
+          },
+          {
+            "id": "adapter",
+            "label": "Adapter"
+          },
+          {
+            "id": "qwen",
+            "label": "Qwen2.5-7B"
+          },
+          {
+            "id": "text",
+            "label": "Text"
+          }
+        ],
+        "edges": [
+          {
+            "from": "electrodes",
+            "to": "adapter",
+            "label": "recordings"
+          },
+          {
+            "from": "adapter",
+            "to": "qwen",
+            "label": "40 vectors"
+          },
+          {
+            "from": "qwen",
+            "to": "text",
+            "label": "writes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "paper-2611-36547",
+      "headline": "KEEP dynamically sparsifies MoE experts for decoding",
+      "originalTitle": "KEEP: Dynamic Expert Sparsification for Mixture-of-Experts Models",
+      "url": "https://huggingface.co/papers/2611.36547",
+      "source": "papers",
+      "sourceLabel": "Hugging Face Papers",
+      "kind": "paper",
+      "points": 13,
+      "topic": "inference",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "KEEP uses full-model prefill and an offline-calibrated predictor to choose experts for decoding, while placing them across GPU, host memory and disk so decoding avoids disk reads. The reported results push past 50% sparsity while retaining accuracy, with implications for model-serving cost and design.",
+      "publishedAt": "2026-11-25T19:00:00.000Z",
+      "mustRead": false,
+      "author": "Maximilian Kleinegger, Dan Alistarh",
+      "codeUrl": "https://github.com/IST-DASLab/keep-engine",
+      "codeStars": 0,
+      "brief": [
+        "- KEEP dynamically selects which MoE experts to retain for each request, rather than using a static pruning objective.",
+        "- It runs prefill on the full model, then uses routing information and an offline-calibrated linear predictor to choose experts for decoding.",
+        "- Dynamic selection and a serving engine that keeps decoding off disk let engineers reduce expert storage while preserving accuracy."
+      ],
+      "diagram": {
+        "caption": "KEEP predicts a request-specific expert set and places it for decoding.",
+        "nodes": [
+          {
+            "id": "full-model",
+            "label": "full model"
+          },
+          {
+            "id": "linear-predictor",
+            "label": "linear predictor"
+          },
+          {
+            "id": "kept-set",
+            "label": "kept set"
+          },
+          {
+            "id": "serving-engine",
+            "label": "serving engine"
+          },
+          {
+            "id": "gpu",
+            "label": "GPU"
+          },
+          {
+            "id": "host-memory",
+            "label": "host memory"
+          }
+        ],
+        "edges": [
+          {
+            "from": "full-model",
+            "to": "linear-predictor",
+            "label": "routing information"
+          },
+          {
+            "from": "linear-predictor",
+            "to": "kept-set",
+            "label": "selects experts"
+          },
+          {
+            "from": "kept-set",
+            "to": "serving-engine"
+          },
+          {
+            "from": "serving-engine",
+            "to": "gpu",
+            "label": "places"
+          },
+          {
+            "from": "serving-engine",
+            "to": "host-memory",
+            "label": "places"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50744609",
+      "headline": "Cloudflare targets full post-quantum encryption by 2027",
+      "originalTitle": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50744609",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50744609",
+          "comments": 404,
+          "points": 750
+        }
+      ],
+      "kind": "case-study",
+      "readMinutes": 5,
+      "points": 750,
+      "comments": 404,
+      "topic": "design",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "Cloudflare traces a decade of post-quantum work, including experiments, customer opt-in TLS, and making post-quantum TLS broadly available. Its long migration history offers useful context for planning a cryptographic transition at internet scale.",
+      "publishedAt": "2026-12-03T12:26:38.000Z",
+      "mustRead": false,
+      "image": "/covers/2026-12-04/hn-50744609.webp",
+      "brief": [
+        "- Cloudflare plans to move every system that depends on RSA or elliptic curve cryptography to post-quantum cryptography by 2027.",
+        "- It says 73% of human connections to its network already use post-quantum encryption, while still using classical certificates for authentication.",
+        "- The accelerated migration highlights the engineering work of upgrading both encryption and authentication across digital infrastructure."
+      ]
+    },
+    {
+      "id": "blog-openai-how-we-measure-alignment",
+      "headline": "OpenAI measures alignment with static evals, production behavior and red-team agents",
+      "originalTitle": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source": "blog",
+      "sourceLabel": "OpenAI",
+      "kind": "deep-dive",
+      "readMinutes": 6,
+      "topic": "agents",
+      "score": 7,
+      "relevance": 3,
+      "whyRead": "OpenAI describes three complementary approaches: static evaluations of known risks, observations in production, and agents that adversarially elicit misalignment. Their different limitations matter when designing evaluations that must generalize beyond test settings.",
+      "publishedAt": "2026-12-03T12:00:00.000Z",
+      "mustRead": false,
+      "brief": [
+        "- OpenAI describes three approaches to alignment measurement: static evaluations, observing production behavior, and adversarial testing with AI agents.",
+        "- Static evals track known failures; production observation can uncover unexpected ones; red-team agents search for serious failures routine tests may miss.",
+        "- Combining these methods gives engineers stronger evidence about alignment than relying on any single measurement approach."
+      ]
+    },
+    {
+      "id": "blog-openai-intuit",
+      "headline": "Intuit and OpenAI use NightFalcon to review cross-service security workflows",
+      "originalTitle": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "source": "blog",
+      "sourceLabel": "OpenAI",
+      "kind": "case-study",
+      "readMinutes": 5,
+      "topic": "agents",
+      "score": 7,
+      "relevance": 3,
+      "whyRead": "NightFalcon connects potential vulnerabilities across services and repositories to affected business workflows; 87% of its findings were confirmed vulnerabilities that were fixed. The workflow-level approach offers a useful pattern for applying AI to security review.",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "mustRead": false,
+      "brief": [
+        "- NightFalcon is an AI-powered security-review system built by Intuit and OpenAI to examine business workflows spanning services and repositories.",
+        "- It connects potential vulnerabilities to affected workflows so engineers can validate and fix them; Intuit reports 87% of findings were confirmed vulnerabilities that were fixed.",
+        "- Linking code-level weaknesses to business rules and permissions helps engineers investigate cross-service security gaps with relevant context and evidence."
+      ]
+    },
+    {
+      "id": "blog-openai-momentic",
+      "headline": "Momentic uses agents to test changing software workflows",
+      "originalTitle": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "source": "blog",
+      "sourceLabel": "OpenAI",
+      "kind": "case-study",
+      "readMinutes": 6,
+      "topic": "agents",
+      "score": 7,
+      "relevance": 3,
+      "whyRead": "Momentic says its agents test workflows, diagnose failures and ran more than 3.6 million customer tests from September to November 2026. Its approach is relevant to teams trying to keep verification effective as coding agents increase change volume.",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "mustRead": false,
+      "brief": [
+        "- Momentic uses AI agents to test software workflows, find bugs, diagnose failures, and maintain test suites as products change.",
+        "- Its agents identify new workflows and update tests when existing workflows change, using intent-based verification instead of interface-bound scripts.",
+        "- Self-maintaining tests can reduce the manual effort engineers spend keeping verification current as they ship code and change products."
+      ]
+    },
+    {
+      "id": "blog-gcloud-designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents",
+      "headline": "ADK custom metrics evaluate NL2SQL agents beyond exact query matches",
+      "originalTitle": "Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/",
+      "source": "blog",
+      "sourceLabel": "Google Cloud",
+      "kind": "guide",
+      "readMinutes": 12,
+      "topic": "agents",
+      "score": 7,
+      "relevance": 3,
+      "whyRead": "The guide identifies brittle exact-SQL and word-overlap checks, then presents a deterministic, domain-aware semantic SQL evaluator. Better evaluation can distinguish valid query variations from genuine failures in production data agents.",
+      "publishedAt": "2026-12-01T03:44:00.000Z",
+      "mustRead": false,
+      "author": "Rupjit Chakraborty",
+      "brief": [
+        "- The post describes custom evaluation metrics in Google's ADK for natural-language-to-SQL data agents.",
+        "- It combines tool-trajectory checks, deterministic semantic equivalence of result sets, and rubric-based review of answers.",
+        "- Domain-aware metrics help engineers avoid rejecting valid SQL variations just because query text or result-table layout differs."
+      ]
+    },
+    {
+      "id": "blog-latent-space-how-gemini-4-put-google-deepmind-back-at-the-frontier-melvin-johnson-omar-sansev",
+      "headline": "Gemini 4 post-training targets engineering work and multi-day agent tasks",
+      "originalTitle": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+      "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+      "source": "blog",
+      "sourceLabel": "Latent Space",
+      "kind": "deep-dive",
+      "topic": "agents",
+      "score": 7,
+      "relevance": 3,
+      "whyRead": "The discussion covers post-training, engineering-style review of model output, multi-day agent tasks, and feedback from more than 100,000 internal Antigravity users. These are practical angles on training and evaluating models intended to do sustained software work.",
+      "publishedAt": "2026-12-01T20:18:12.000Z",
+      "mustRead": false,
+      "author": "Latent.Space",
+      "brief": [
+        "- A conversation with Google DeepMind's Melvin Johnson and Omar Sanseviero discusses how Gemini 4 learns real engineering work.",
+        "- Topics include engineering-review grading, patches that fail mergeability despite being correct, and agents taking on multi-day tasks.",
+        "- These topics matter to engineers assessing how agents handle longer software tasks and whether their changes are ready to merge."
+      ]
+    },
+    {
+      "id": "blog-pragmatic-how-ramp-builds-with-ai",
+      "headline": "Ramp built a coding agent, automated code review and productized internal AI tools",
+      "originalTitle": "How Ramp builds with AI",
+      "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+      "source": "blog",
+      "sourceLabel": "The Pragmatic Engineer",
+      "kind": "case-study",
+      "readMinutes": 8,
+      "topic": "agents",
+      "score": 7,
+      "relevance": 3,
+      "whyRead": "Ramp’s CTO and Head of Applied AI discuss building a coding agent, automating code review and turning internal AI tools into products. The experience is directly relevant to teams deciding how to build and deploy AI-assisted engineering workflows.",
+      "publishedAt": "2026-12-02T16:56:36.000Z",
+      "mustRead": false,
+      "author": "Gergely Orosz",
+      "brief": [
+        "- Ramp's CTO and Head of Applied AI discuss its coding agent, automated code review, model routing, and internal AI tools turned into products.",
+        "- Ramp uses Inspect as a coding harness, Laminar as a managed agents platform, and Ramo Router for smart model routing.",
+        "- The discussion covers practical engineering concerns including model upgrades, spare GPU capacity, AI costs, and reviewing agent-written changes."
+      ]
+    },
+    {
+      "id": "blog-gcloud-fast-self-service-gke-scaling-to-5000-nodes",
+      "headline": "GKE lets users scale clusters to 5,000 nodes in under five minutes",
+      "originalTitle": "Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less",
+      "url": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/",
+      "source": "blog",
+      "sourceLabel": "Google Cloud",
+      "kind": "release",
+      "readMinutes": 4,
+      "topic": "infra",
+      "score": 7,
+      "relevance": 3,
+      "whyRead": "Google Cloud says GKE users can now scale to 5,000 nodes without a support ticket and in under five minutes, citing control-plane sizing improvements. The change matters for large batch and HPC workloads that need rapid elastic capacity.",
+      "publishedAt": "2026-12-03T17:00:00.000Z",
+      "mustRead": false,
+      "author": "Bo Fu, Piotr Betkier",
+      "image": "/covers/2026-12-04/blog-gcloud-fast-self-service-gke-scaling-to-5000-nodes.webp",
+      "brief": [
+        "• GKE now lets users scale a cluster to 5,000 nodes in under five minutes without a support ticket.",
+        "• Its control-plane sizing uses an eight-day scale history, and high pod throughput is enabled by default above 1,000 nodes.",
+        "• Pre-sized control planes and automatic throughput settings help HPC and batch workloads handle rapid scale-ups."
+      ],
+      "diagram": {
+        "caption": "Node and workload scale informs sizing of the GKE control-plane VMs.",
+        "nodes": [
+          {
+            "id": "nodes-workloads",
+            "label": "nodes and workloads"
+          },
+          {
+            "id": "kcp-sizing",
+            "label": "KCP sizing logic"
+          },
+          {
+            "id": "control-plane-vms",
+            "label": "control plane VMs"
+          }
+        ],
+        "edges": [
+          {
+            "from": "nodes-workloads",
+            "to": "kcp-sizing",
+            "label": "active scale"
+          },
+          {
+            "from": "kcp-sizing",
+            "to": "control-plane-vms",
+            "label": "resizes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blog-nvidia-dev-how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery",
+      "headline": "NVIDIA Mokka simulates GPU infrastructure for pre-deployment testing",
+      "originalTitle": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+      "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/",
+      "source": "blog",
+      "sourceLabel": "NVIDIA Technical Blog",
+      "kind": "guide",
+      "readMinutes": 9,
+      "topic": "infra",
+      "score": 7,
+      "relevance": 3,
+      "whyRead": "Mokka exposes simulated GPU profiles through interfaces used by tools such as DCGM and GPU Operator, letting teams test Kubernetes stacks, inject Xid errors, and exercise fleet-scale changes without GPU hardware. This offers a practical way to validate AI infrastructure before delivery.",
+      "publishedAt": "2026-12-03T17:56:44.000Z",
+      "mustRead": false,
+      "author": "Usha Kodali",
+      "brief": [
+        "• NVIDIA Mokka simulates GPUs, SuperNICs, and switch fabrics on CPU nodes for Kubernetes stack testing without NVIDIA hardware.",
+        "• It serves GPU-profile state through NVML, sysfs, device nodes, and kernel-module state for unmodified tools to use.",
+        "• Teams can validate GPU software, rehearse failures, and test fleet scale before physical hardware arrives."
+      ],
+      "diagram": {
+        "caption": "Mokka exposes simulated GPU profiles to Kubernetes tools running in the stack.",
+        "nodes": [
+          {
+            "id": "gpu-profiles",
+            "label": "GPU profiles"
+          },
+          {
+            "id": "mokka",
+            "label": "NVIDIA Mokka"
+          },
+          {
+            "id": "device-plugin",
+            "label": "device plugin"
+          },
+          {
+            "id": "dra-driver",
+            "label": "DRA driver"
+          },
+          {
+            "id": "gpu-operator",
+            "label": "GPU Operator"
+          }
+        ],
+        "edges": [
+          {
+            "from": "gpu-profiles",
+            "to": "mokka",
+            "label": "state"
+          },
+          {
+            "from": "mokka",
+            "to": "device-plugin",
+            "label": "GPU interfaces"
+          },
+          {
+            "from": "mokka",
+            "to": "dra-driver",
+            "label": "GPU interfaces"
+          },
+          {
+            "from": "mokka",
+            "to": "gpu-operator",
+            "label": "GPU interfaces"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50742379",
+      "headline": "misa77 targets faster decompression with LZ-based compression",
+      "originalTitle": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50742379",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50742379",
+          "comments": 84,
+          "points": 260
+        }
+      ],
+      "kind": "tool",
+      "readMinutes": 12,
+      "points": 260,
+      "comments": 84,
+      "topic": "systems",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "The compressor trades slower encoding for similar ratios and claims roughly 2× faster decoding at LZ4- and zstd-class levels, with constant compression memory use. Its benchmarks and safety guarantees may matter for write-once, read-many systems.",
+      "publishedAt": "2026-12-03T08:07:51.000Z",
+      "mustRead": false,
+      "brief": [
+        "• misa77 is an LZ-based compressor aimed at write-once, read-many use cases.",
+        "• Its levels offer similar compression ratios with faster decompression than comparison codecs, trading off slower compression.",
+        "• Its high decode throughput and constant compression memory use suit engineers optimizing read-heavy data systems."
+      ]
+    },
+    {
+      "id": "hn-50750276",
+      "headline": "Tailscale v1.106 adds hybrid post-quantum key exchange",
+      "originalTitle": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50750276",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50750276",
+          "comments": 48,
+          "points": 287
+        }
+      ],
+      "kind": "release",
+      "points": 287,
+      "comments": 48,
+      "topic": "security",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "Tailscale says devices on v1.106 or later automatically use a hybrid handshake to protect traffic against harvest-now, decrypt-later attacks. The rollout is a concrete example of introducing post-quantum protection in a deployed network product.",
+      "publishedAt": "2026-12-03T18:29:02.000Z",
+      "mustRead": false,
+      "image": "/covers/2026-12-04/hn-50750276.webp",
+      "brief": [
+        "• Tailscale v1.106 adds a hybrid post-quantum handshake between devices running that version or later.",
+        "• The handshake combines standard WireGuard operations with ephemeral ML-KEM-768 key agreement; older clients fall back to WireGuard.",
+        "• Hybrid keys remain safe if either cryptographic method resists attack, helping protect recorded traffic from future decryption."
+      ],
+      "diagram": {
+        "caption": "The hybrid handshake combines WireGuard and ML-KEM-768 to derive encryption keys.",
+        "nodes": [
+          {
+            "id": "wireguard",
+            "label": "WireGuard®"
+          },
+          {
+            "id": "ml-kem",
+            "label": "ML-KEM-768"
+          },
+          {
+            "id": "hybrid-handshake",
+            "label": "hybrid handshake"
+          },
+          {
+            "id": "encryption-keys",
+            "label": "encryption keys"
+          }
+        ],
+        "edges": [
+          {
+            "from": "wireguard",
+            "to": "hybrid-handshake",
+            "label": "operations"
+          },
+          {
+            "from": "ml-kem",
+            "to": "hybrid-handshake",
+            "label": "key agreement"
+          },
+          {
+            "from": "hybrid-handshake",
+            "to": "encryption-keys",
+            "label": "derives"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50746009",
+      "headline": "Nixorium manages school Linux labs from one local controller",
+      "originalTitle": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "url": "https://github.com/giovantenne/nixorium",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50746009",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50746009",
+          "comments": 47,
+          "points": 123
+        }
+      ],
+      "kind": "tool",
+      "readMinutes": 9,
+      "points": 123,
+      "comments": 47,
+      "topic": "infra",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "Nixorium uses one machine’s configuration to install and update lab PCs over a local network, even when student machines lack internet access, and restores a clean desktop at boot. It is a concrete fleet-management approach for constrained environments.",
+      "publishedAt": "2026-12-03T14:15:12.000Z",
+      "mustRead": false,
+      "brief": [
+        "• Nixorium manages a room of Linux PCs from one local controller using a shared description of the lab.",
+        "• The controller builds systems, keeps a signed package cache, and installs or updates student PCs over the local network.",
+        "• Its local-first design helps schools keep lab machines consistent without requiring Internet access on each client."
+      ],
+      "diagram": {
+        "caption": "The lab repository and controller provide cached systems and updates to student PCs.",
+        "nodes": [
+          {
+            "id": "private-repository",
+            "label": "private repository"
+          },
+          {
+            "id": "controller",
+            "label": "controller"
+          },
+          {
+            "id": "signed-cache",
+            "label": "signed package cache"
+          },
+          {
+            "id": "student-pcs",
+            "label": "student PCs"
+          }
+        ],
+        "edges": [
+          {
+            "from": "private-repository",
+            "to": "controller",
+            "label": "lab description"
+          },
+          {
+            "from": "controller",
+            "to": "signed-cache",
+            "label": "builds systems"
+          },
+          {
+            "from": "signed-cache",
+            "to": "student-pcs",
+            "label": "systems and updates"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50745806",
+      "headline": "Mistral’s Crashtral predicts vehicle crash deformation in seconds",
+      "originalTitle": "Mistral Crash Dynamics, aka Crashtral",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50745806",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50745806",
+          "comments": 12,
+          "points": 141
+        }
+      ],
+      "kind": "release",
+      "readMinutes": 14,
+      "points": 141,
+      "comments": 12,
+      "topic": "ai",
+      "score": 6,
+      "relevance": 3,
+      "whyRead": "Mistral says its physics foundation model predicts frontal-impact deformation and generalizes crash physics across vehicles; it is available as an early preview, with weights planned for January 2027. Engineers should watch for validation evidence before judging its utility in design workflows.",
+      "publishedAt": "2026-12-03T14:02:25.000Z",
+      "mustRead": false,
+      "brief": [
+        "• Mistral Crash Dynamics, or Crashtral, is a physics foundation model that predicts vehicle deformation in frontal impacts.",
+        "• It predicts full crash trajectories in seconds, generalizes across vehicles, and achieved millimeter-scale accuracy in evaluations.",
+        "• Faster predictions let engineers explore more designs before high-fidelity simulations and physical prototypes."
+      ]
+    },
+    {
+      "id": "lobsters-pyhph5",
+      "headline": "Lossy WebP can leave redaction-dependent information outside a black box",
+      "originalTitle": "Take care redacting WebP images",
+      "url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+      "source": "lobsters",
+      "sourceLabel": "Lobsters",
+      "discussionUrl": "https://lobste.rs/s/pyhph5/take_care_redacting_webp_images",
+      "discussions": [
+        {
+          "label": "Lobsters",
+          "url": "https://lobste.rs/s/pyhph5/take_care_redacting_webp_images",
+          "comments": 16,
+          "points": 118
+        }
+      ],
+      "kind": "deep-dive",
+      "points": 118,
+      "comments": 16,
+      "topic": "security",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "The piece warns that WebP lossy compression has no simple 8×8-pixel containment rule for artifacts around redacted content. Engineers handling sensitive images should not assume that covering the visible text removes all information about it.",
+      "publishedAt": "2026-12-02T07:16:08.667Z",
+      "mustRead": false,
+      "brief": [
+        "• Lossy WebP can spread information from redacted image content beyond the black box during compression.",
+        "• In the example, differences between images with different hidden words appeared across the WebP image; JPEG influence was more contained.",
+        "• Engineers sharing redacted images are advised not to use lossy WebP source material."
+      ]
+    },
+    {
+      "id": "hn-50751730",
+      "headline": "A Linux conntrack flaw can misclassify IPv6 traffic and bypass firewall rules",
+      "originalTitle": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50751730",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50751730",
+          "comments": 41,
+          "points": 89
+        }
+      ],
+      "kind": "vulnerability",
+      "points": 89,
+      "comments": 41,
+      "topic": "security",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "The kernel flaw can overflow an offset while reassembling IPv6 fragments, causing conntrack to misclassify traffic and let it bypass firewall rules. It affects a core Linux networking subsystem, so operators should check the relevant advisories and patches.",
+      "publishedAt": "2026-12-03T20:12:29.000Z",
+      "mustRead": false,
+      "brief": [
+        "• A Linux Netfilter conntrack flaw can misclassify IPv6 traffic and let it bypass firewall rules.",
+        "• Crafted IPv6 fragments with long extension headers can overflow an offset calculation, corrupting packet data during reassembly.",
+        "• Administrators should apply distribution security updates; Red Hat recommends disabling unneeded IPv6 until patches are available."
+      ],
+      "diagram": {
+        "caption": "Misclassified IPv6 traffic can pass conntrack-based firewall rules and reach restricted services.",
+        "nodes": [
+          {
+            "id": "ipv6-fragments",
+            "label": "IPv6 packet fragments"
+          },
+          {
+            "id": "conntrack",
+            "label": "conntrack"
+          },
+          {
+            "id": "firewall-rules",
+            "label": "firewall rules"
+          },
+          {
+            "id": "restricted-services",
+            "label": "restricted services"
+          }
+        ],
+        "edges": [
+          {
+            "from": "ipv6-fragments",
+            "to": "conntrack",
+            "label": "reassembled"
+          },
+          {
+            "from": "conntrack",
+            "to": "firewall-rules",
+            "label": "classified traffic"
+          },
+          {
+            "from": "firewall-rules",
+            "to": "restricted-services",
+            "label": "allowed traffic"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50750293",
+      "headline": "FLUX 3.1 targets image generation and editing in three seconds",
+      "originalTitle": "Flux 3.1 Image",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50750293",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50750293",
+          "comments": 29,
+          "points": 98
+        }
+      ],
+      "kind": "release",
+      "readMinutes": 6,
+      "points": 98,
+      "comments": 29,
+      "topic": "ai",
+      "score": 6,
+      "relevance": 3,
+      "whyRead": "Black Forest Labs says FLUX 3.1 generates and edits images in three seconds, supports multiple references, and offers licensable weights for fine-tuning. The excerpt gives product claims but no comparative benchmark to validate its speed or quality.",
+      "publishedAt": "2026-12-03T18:30:20.000Z",
+      "mustRead": false,
+      "brief": [
+        "FLUX 3.1 Image is an image-generation and editing model designed for high-volume workflows.",
+        "Mask-based edits let users mark pixels to change; the model preserves everything outside the mask.",
+        "Teams can fine-tune licensed weights on their own data and run specialized models on their own infrastructure."
+      ],
+      "diagram": {
+        "caption": "A mask and edit description guide changes to an input image.",
+        "nodes": [
+          {
+            "id": "input-image",
+            "label": "Input"
+          },
+          {
+            "id": "mask",
+            "label": "Mask"
+          },
+          {
+            "id": "flux",
+            "label": "FLUX 3.1"
+          }
+        ],
+        "edges": [
+          {
+            "from": "input-image",
+            "to": "flux",
+            "label": "image"
+          },
+          {
+            "from": "mask",
+            "to": "flux",
+            "label": "pixel limits"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50746797",
+      "headline": "Mozilla accelerates its post-quantum transition after an NSA advisory",
+      "originalTitle": "Mozilla is accelerating its post-quantum transition after NSA advisory",
+      "url": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50746797",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50746797",
+          "comments": 6,
+          "points": 54
+        }
+      ],
+      "kind": "news",
+      "readMinutes": 4,
+      "points": 54,
+      "comments": 6,
+      "topic": "security",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "Mozilla says it is speeding up post-quantum deployment and taking interim measures after an advisory about advances in classical cryptanalysis; the discovery itself remains undisclosed. Browser cryptography teams will want to track how migration plans change under uncertainty.",
+      "publishedAt": "2026-12-03T15:04:19.000Z",
+      "mustRead": false,
+      "brief": [
+        "Mozilla is accelerating its post-quantum transition after an NSA advisory about cryptanalytic advances.",
+        "Firefox already supports hybrid post-quantum TLS key exchange and will continue to prefer X25519MLKEM768 where possible.",
+        "The transition affects TLS and other Firefox uses of public-key cryptography; server support currently limits wider post-quantum use."
+      ]
+    },
+    {
+      "id": "lobsters-q0vhdo",
+      "headline": "Common programs use 0.91%–13.12% of x86 instruction classes",
+      "originalTitle": "Why x86 is unfathomably bloated",
+      "url": "https://oxetene.net/why-x86-is-unfathomably-bloated/",
+      "source": "lobsters",
+      "sourceLabel": "Lobsters",
+      "discussionUrl": "https://lobste.rs/s/q0vhdo/why_x86_is_unfathomably_bloated",
+      "discussions": [
+        {
+          "label": "Lobsters",
+          "url": "https://lobste.rs/s/q0vhdo/why_x86_is_unfathomably_bloated",
+          "comments": 14,
+          "points": 10
+        }
+      ],
+      "kind": "benchmark",
+      "points": 10,
+      "comments": 14,
+      "topic": "systems",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "Using XED’s 1,974 instruction classes, the author measures usage from 0.91% for a C hello-world program to 13.12% for LLVM. The results offer a concrete view of how much of the ISA real software exercises.",
+      "publishedAt": "2026-12-03T17:15:25.232Z",
+      "mustRead": false,
+      "brief": [
+        "An analysis counts how many x86 instruction classes appear in several common programs.",
+        "Using Intel XED, the author found that LLVM uses 259 of 1,974 instruction classes, while Hello world in C uses 0.91%.",
+        "The results inform engineers comparing instruction-set complexity and its potential power tradeoffs with ARM or RISC-V."
+      ]
+    },
+    {
+      "id": "lobsters-mtfwut",
+      "headline": "A correctness approach for modern systems software",
+      "originalTitle": "A Correctness Approach for Modern Systems Software",
+      "url": "https://brooker.co.za/blog/2026/11/30/correctness",
+      "source": "lobsters",
+      "sourceLabel": "Lobsters",
+      "discussionUrl": "https://lobste.rs/s/mtfwut/correctness_approach_for_modern_systems",
+      "discussions": [
+        {
+          "label": "Lobsters",
+          "url": "https://lobste.rs/s/mtfwut/correctness_approach_for_modern_systems",
+          "comments": 6,
+          "points": 6
+        }
+      ],
+      "kind": "essay",
+      "readMinutes": 11,
+      "points": 6,
+      "comments": 6,
+      "topic": "craft",
+      "score": 6,
+      "relevance": 3,
+      "whyRead": "The piece raises how teams can ship high-quality systems software and asks what testing and code review should look like. Those questions matter for engineers building foundational components such as databases, schedulers and object stores.",
+      "publishedAt": "2026-12-03T17:31:16.985Z",
+      "mustRead": false,
+      "brief": [
+        "The lease client is a distributed lock client backed by Aurora DSQL or DynamoDB, built as an example of correctness practices.",
+        "Its API makes lease timing assumptions explicit and offers fenced writes that enforce lock ownership without clock assumptions.",
+        "Low-level components can affect everything built on top of them, so the author argues that a higher correctness bar is worthwhile."
+      ]
+    },
+    {
+      "id": "lobsters-bjeq2x",
+      "headline": "Futhark adds an experimental WebGPU backend for browser GPU execution",
+      "originalTitle": "WebGPU - Futhark on your GPU in your browser",
+      "url": "https://futhark-lang.org/blog/2026-12-04-webgpu.html",
+      "source": "lobsters",
+      "sourceLabel": "Lobsters",
+      "discussionUrl": "https://lobste.rs/s/bjeq2x/webgpu_futhark_on_your_gpu_your_browser",
+      "discussions": [
+        {
+          "label": "Lobsters",
+          "url": "https://lobste.rs/s/bjeq2x/webgpu_futhark_on_your_gpu_your_browser",
+          "comments": 0,
+          "points": 6
+        }
+      ],
+      "kind": "deep-dive",
+      "readMinutes": 12,
+      "points": 6,
+      "comments": 0,
+      "topic": "systems",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "Futhark’s experimental WebGPU backend lets its array programs run on browser GPUs, while imposing severe restrictions on programs. The development account can help compiler and GPU-tooling engineers assess the costs of targeting WebGPU.",
+      "publishedAt": "2026-12-03T17:57:20.504Z",
+      "mustRead": false,
+      "brief": [
+        "Futhark has an experimental WebGPU backend for running its code in browsers using GPUs.",
+        "The backend builds on earlier work and supports features including floating-point values and atomic updates, but retains limitations.",
+        "It extends GPU execution of Futhark programs to browsers, while the remaining restrictions matter when choosing workloads."
+      ],
+      "diagram": {
+        "caption": "The experimental backend runs Futhark code in browsers using GPU execution.",
+        "nodes": [
+          {
+            "id": "futhark-code",
+            "label": "Futhark code"
+          },
+          {
+            "id": "webgpu-backend",
+            "label": "WebGPU backend"
+          },
+          {
+            "id": "browser",
+            "label": "browser"
+          },
+          {
+            "id": "gpu",
+            "label": "GPU"
+          }
+        ],
+        "edges": [
+          {
+            "from": "futhark-code",
+            "to": "webgpu-backend",
+            "label": "compile"
+          },
+          {
+            "from": "webgpu-backend",
+            "to": "browser",
+            "label": "run"
+          },
+          {
+            "from": "browser",
+            "to": "gpu",
+            "label": "execute"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lobsters-rwi43l",
+      "headline": "Tiny eMudhra ECDSA private keys could issue trusted web certificates",
+      "originalTitle": "How I almost found the eMudhra d=4 Private Key",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "source": "lobsters",
+      "sourceLabel": "Lobsters",
+      "discussionUrl": "https://lobste.rs/s/rwi43l/how_i_almost_found_emudhra_d_4_private_key",
+      "discussions": [
+        {
+          "label": "Lobsters",
+          "url": "https://lobste.rs/s/rwi43l/how_i_almost_found_emudhra_d_4_private_key",
+          "comments": 0,
+          "points": 5
+        }
+      ],
+      "kind": "vulnerability",
+      "readMinutes": 9,
+      "points": 5,
+      "comments": 0,
+      "topic": "security",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "The excerpt says multiple eMudhra issuing-certificate keys used dangerously small ECDSA private values, including one equal to 4, putting trusted certificate issuance at risk. The case is a reminder that key generation and validation are critical parts of the WebPKI.",
+      "publishedAt": "2026-12-03T22:33:57.804Z",
+      "mustRead": false,
+      "brief": [
+        "The eMudhra incident involved ECDSA private keys so small that one affected key was the integer 4.",
+        "The author’s badkeys tool had not detected the issue, though an earlier proposal suggested checking for small elliptic-curve key values.",
+        "Small private keys in issuing certificates can compromise the ability to issue trusted web certificates, making key scanning important."
+      ]
+    },
+    {
+      "id": "lobsters-qdmolf",
+      "headline": "Wax gives hand-written WebAssembly a Rust-like syntax and conversion toolchain",
+      "originalTitle": "Wax: A User-Friendly Syntax for WebAssembly",
+      "url": "https://tarides.com/blog/2026-11-26-wax/",
+      "source": "lobsters",
+      "sourceLabel": "Lobsters",
+      "discussionUrl": "https://lobste.rs/s/qdmolf/wax_user_friendly_syntax_for_webassembly",
+      "discussions": [
+        {
+          "label": "Lobsters",
+          "url": "https://lobste.rs/s/qdmolf/wax_user_friendly_syntax_for_webassembly",
+          "comments": 0,
+          "points": 3
+        }
+      ],
+      "kind": "tool",
+      "readMinutes": 14,
+      "points": 3,
+      "comments": 0,
+      "topic": "languages",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "Wax compiles a Rust-like syntax to the same WebAssembly instructions and converts between Wax and Wasm text and binary formats. It offers a potential way to make large bodies of hand-written Wasm, such as wasm_of_ocaml’s runtime, easier to work with.",
+      "publishedAt": "2026-12-03T22:42:18.208Z",
+      "mustRead": false,
+      "image": "/covers/2026-12-04/lobsters-qdmolf.webp",
+      "brief": [
+        "Wax is a Rust-like syntax for writing WebAssembly by hand, created in the context of the wasm_of_ocaml runtime.",
+        "Its OCaml toolchain converts between Wax and WebAssembly text and binary formats; compiling a sample Wax function produced identical bytes.",
+        "A more readable way to write Wasm can help engineers maintaining large hand-written runtimes without changing the generated instructions."
+      ],
+      "diagram": {
+        "caption": "Wax converts through its toolchain to WebAssembly text and binary formats.",
+        "nodes": [
+          {
+            "id": "wax",
+            "label": "Wax"
+          },
+          {
+            "id": "toolchain",
+            "label": "toolchain"
+          },
+          {
+            "id": "text-format",
+            "label": "text format"
+          },
+          {
+            "id": "binary-format",
+            "label": "binary format"
+          }
+        ],
+        "edges": [
+          {
+            "from": "wax",
+            "to": "toolchain",
+            "label": "convert"
+          },
+          {
+            "from": "toolchain",
+            "to": "wax",
+            "label": "convert"
+          },
+          {
+            "from": "toolchain",
+            "to": "text-format",
+            "label": "convert"
+          },
+          {
+            "from": "text-format",
+            "to": "toolchain",
+            "label": "convert"
+          },
+          {
+            "from": "toolchain",
+            "to": "binary-format",
+            "label": "convert"
+          },
+          {
+            "from": "binary-format",
+            "to": "toolchain",
+            "label": "convert"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blog-simonwillison-large-csv-imports-in-datasette-datasette-advent-day-1",
+      "headline": "Datasette streams large CSV imports through the browser in batches",
+      "originalTitle": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "source": "blog",
+      "sourceLabel": "Simon Willison",
+      "kind": "guide",
+      "topic": "data",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "Datasette streams and parses CSV or TSV files in the browser, then sends rows to its insert API in batches; a demo imports 26,000 rows in a few seconds. The approach avoids requiring a single large upload to be handled at once.",
+      "publishedAt": "2026-12-01T23:59:01.000Z",
+      "mustRead": false,
+      "brief": [
+        "Datasette now imports CSV or TSV files of any size through its browser upload tool.",
+        "Files are streamed and parsed in the browser, then sent to the Datasette insert API in batches.",
+        "Batching the upload supports large table imports without requiring the whole file to be sent as one request."
+      ],
+      "diagram": {
+        "caption": "The browser parses CSV or TSV data and sends batches to Datasette for insertion.",
+        "nodes": [
+          {
+            "id": "file",
+            "label": "CSV or TSV files"
+          },
+          {
+            "id": "browser",
+            "label": "browser"
+          },
+          {
+            "id": "insert-api",
+            "label": "Datasette insert API"
+          },
+          {
+            "id": "table",
+            "label": "Datasette table"
+          }
+        ],
+        "edges": [
+          {
+            "from": "file",
+            "to": "browser",
+            "label": "stream"
+          },
+          {
+            "from": "browser",
+            "to": "insert-api",
+            "label": "batches"
+          },
+          {
+            "from": "insert-api",
+            "to": "table",
+            "label": "insert"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blog-oldnewthing-p-112918",
+      "headline": "Windows POSIX-style delete removes a file’s directory entry before its handles close",
+      "originalTitle": "What does Windows “posix-style delete” mean, and how do I get it?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/",
+      "source": "blog",
+      "sourceLabel": "The Old New Thing",
+      "kind": "deep-dive",
+      "readMinutes": 3,
+      "topic": "systems",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "Windows’ POSIX-style delete marks a file for deletion while allowing existing handles to remain open, unlike normal deletion behavior. Understanding the distinction helps when writing software that manages files and their lifetimes.",
+      "publishedAt": "2026-12-03T15:00:00.000Z",
+      "mustRead": false,
+      "author": "Raymond Chen",
+      "brief": [
+        "POSIX-style delete removes a file’s directory entry when the handle used for deletion closes, even if other handles remain open.",
+        "Disk-space reclamation and metadata cleanup wait until the last handle closes, then run later on a background work queue.",
+        "Engineers can distinguish when a deleted file stops appearing from when its storage is actually reclaimed."
+      ]
+    },
+    {
+      "id": "blog-meta-eng-using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l",
+      "headline": "AI pushes AEGIS-128L cryptanalysis further with less data",
+      "originalTitle": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+      "url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
+      "source": "blog",
+      "sourceLabel": "Engineering at Meta",
+      "kind": "deep-dive",
+      "readMinutes": 15,
+      "topic": "security",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "Meta says its AI-assisted attacks extend beyond prior published cryptanalysis and require only a tiny fraction of the data. The result is worth tracking for engineers assessing cryptographic margins, though the excerpt gives no practical break of the cipher.",
+      "publishedAt": "2026-12-02T18:00:15.000Z",
+      "mustRead": false,
+      "brief": [
+        "AI-assisted research improved cryptanalysis of deliberately weakened AEGIS-128L, while the full-strength cipher remained secure.",
+        "One model proposed ideas, another tried to falsify them, and independent reviews rebuilt key results; surviving claims included two distinguishers.",
+        "Cross-checking AI research can expand cryptanalysis capacity and help engineers assess the safety margins of deployed cryptography."
+      ],
+      "diagram": {
+        "caption": "AI-generated cryptanalytic claims pass through falsification and independent review.",
+        "nodes": [
+          {
+            "id": "proposer",
+            "label": "One model"
+          },
+          {
+            "id": "falsifier",
+            "label": "a different model"
+          },
+          {
+            "id": "reviews",
+            "label": "independent reviews"
+          }
+        ],
+        "edges": [
+          {
+            "from": "proposer",
+            "to": "falsifier",
+            "label": "ideas"
+          },
+          {
+            "from": "falsifier",
+            "to": "reviews",
+            "label": "claims"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blog-pytorch-pytorch-foundation-projects-featured-in-the-cloud-native-ai-stack-at-kubecon-clo",
+      "headline": "PyTorch Foundation projects feature in Kubernetes AI infrastructure",
+      "originalTitle": "PyTorch Foundation Projects Featured in the Cloud Native AI Stack at KubeCon + CloudNativeCon North America 2026",
+      "url": "https://pytorch.org/blog/pytorch-foundation-projects-featured-in-the-cloud-native-ai-stack-at-kubecon-cloudnativecon-north-america-2026/",
+      "source": "blog",
+      "sourceLabel": "PyTorch",
+      "kind": "news",
+      "readMinutes": 5,
+      "topic": "infra",
+      "score": 6,
+      "relevance": 3,
+      "whyRead": "The KubeCon recap highlights projects including Kubeflow, KubeRay, vLLM and llm-d, and reports fourfold inference-traffic growth in eight months. It shows how cloud-native infrastructure is being used for production inference and agent workloads.",
+      "publishedAt": "2026-12-03T17:00:20.000Z",
+      "mustRead": false,
+      "author": "PyTorch Foundation",
+      "brief": [
+        "PyTorch Foundation projects featured in Kubernetes AI infrastructure, including Kubeflow, KubeRay, vLLM, and llm-d.",
+        "Kubeflow supports AI/ML lifecycle tasks on Kubernetes, while TorchElastic and gang scheduling connect distributed PyTorch workloads to cluster infrastructure.",
+        "These projects help engineers deploy, schedule, and scale distributed AI workloads on Kubernetes without becoming Kubernetes specialists."
+      ]
+    },
+    {
+      "id": "blog-lwn-1110270",
+      "headline": "New mathematical results challenge assumptions behind public-key cryptography",
+      "originalTitle": "[$] Asymmetric cryptography is feeling the squeeze",
+      "url": "https://lwn.net/Articles/1110270/",
+      "source": "blog",
+      "sourceLabel": "LWN.net",
+      "kind": "deep-dive",
+      "topic": "security",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "Recent work reports faster approaches to integer factorization and the discrete-logarithm problem, alongside a possible theoretical weakness in common post-quantum lattices; none presents a practical threat today. The results suggest key-size increases alone may not secure cryptography long term.",
+      "publishedAt": "2026-12-01T14:03:14.000Z",
+      "mustRead": false,
+      "author": "daroc",
+      "brief": [
+        "Asymmetric cryptography relies on problems that are easy with private information and hard without it.",
+        "Recent mathematical work suggests factorization and discrete logarithms may be easier than thought, and raises theoretical concerns for lattice encryption.",
+        "The findings pose no practical risk to current cryptosystems, but engineers should not rely on larger keys alone for long-term security."
+      ]
+    },
+    {
+      "id": "blog-trailofbits-answering-your-questions-about-anthropics-lattice-cryptography-results",
+      "headline": "Anthropic’s lattice algorithms raise questions but do not break deployed post-quantum cryptography",
+      "originalTitle": "Answering your questions about Anthropic's lattice cryptography results",
+      "url": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
+      "source": "blog",
+      "sourceLabel": "Trail of Bits",
+      "kind": "deep-dive",
+      "readMinutes": 6,
+      "topic": "security",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "Trail of Bits says the algorithms improve asymptotic performance on abstract lattice problems, with no practical attack on ML-KEM, ML-DSA or FN-DSA and no immediate action recommended. Deployers get a grounded account of what the result does—and does not—mean.",
+      "publishedAt": "2026-12-01T18:30:00.000Z",
+      "mustRead": false,
+      "brief": [
+        "Anthropic described quantum algorithms for module lattices that raise questions about lattice-based cryptography but do not break deployed schemes.",
+        "The results apply asymptotically to extremely large ring degrees; standardized schemes use fixed degrees of 256, 512, or 1024, and the attacks are not practical for stated parameters.",
+        "Deployers of ML-KEM, ML-DSA, and FN-DSA need take no immediate action, though researchers should further study the theoretical security questions."
+      ]
+    },
+    {
+      "id": "blog-gcloud-alloydb-scann-index-automatic-vector-compression",
+      "headline": "AlloyDB ScaNN compresses vector indexes during index creation",
+      "originalTitle": "Flattening PostgreSQL vector index memory with AlloyDB ScaNN",
+      "url": "https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/",
+      "source": "blog",
+      "sourceLabel": "Google Cloud",
+      "kind": "deep-dive",
+      "readMinutes": 4,
+      "topic": "inference",
+      "score": 6,
+      "relevance": 3,
+      "whyRead": "ScaNN combines dimensionality reduction and quantization to keep a compact index representation while building from raw embeddings. The approach may reduce memory and preprocessing overhead in PostgreSQL-based RAG systems.",
+      "publishedAt": "2026-12-03T17:00:00.000Z",
+      "mustRead": false,
+      "author": "Yunchao Hou, Bin Song",
+      "brief": [
+        "AlloyDB’s ScaNN index compresses vectors during index creation while retaining raw embeddings in the table.",
+        "The index applies PCA dimensionality reduction and quantization to build a compact representation for search and exact re-ranking.",
+        "Built-in compression can reduce index memory demands and avoid a separate preprocessing pipeline for vector-search systems."
+      ],
+      "diagram": {
+        "caption": "ScaNN compresses raw embeddings through PCA and quantization during index construction.",
+        "nodes": [
+          {
+            "id": "raw",
+            "label": "raw embeddings"
+          },
+          {
+            "id": "pca",
+            "label": "PCA"
+          },
+          {
+            "id": "quantization",
+            "label": "quantization"
+          },
+          {
+            "id": "index",
+            "label": "ScaNN index"
+          }
+        ],
+        "edges": [
+          {
+            "from": "raw",
+            "to": "pca",
+            "label": "dimensions"
+          },
+          {
+            "from": "pca",
+            "to": "quantization",
+            "label": "reduced vectors"
+          },
+          {
+            "from": "quantization",
+            "to": "index",
+            "label": "compact representation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blog-bytebytego-workflows-and-durable-execution-beyond",
+      "headline": "Durable execution keeps long-running workflows alive beyond a request",
+      "originalTitle": "Workflows and Durable Execution: Beyond Request-Response",
+      "url": "https://blog.bytebytego.com/p/workflows-and-durable-execution-beyond",
+      "source": "blog",
+      "sourceLabel": "ByteByteGo",
+      "kind": "guide",
+      "topic": "design",
+      "score": 6,
+      "relevance": 3,
+      "whyRead": "The guide covers workflow state machines, recovery after crashes, duplicate handling, and orchestration versus choreography. These patterns help engineers design processes that must survive dropped connections and service restarts.",
+      "publishedAt": "2026-12-03T16:30:44.000Z",
+      "mustRead": false,
+      "author": "ByteByteGo",
+      "brief": [
+        "Workflows and durable execution support processes that outlast the request-response pattern.",
+        "Long-running work can continue after an HTTP connection closes or the server handling it restarts.",
+        "Engineers can use these principles for operations such as large exports or customer setup that span several services."
+      ]
+    },
+    {
+      "id": "hn-50736464",
+      "headline": "WireGuard points to pre-shared keys as it plans a post-quantum path",
+      "originalTitle": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50736464",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50736464",
+          "comments": 224,
+          "points": 984
+        },
+        {
+          "label": "Lobsters",
+          "url": "https://lobste.rs/s/mvjmqo/post_quantum_wireguard_wireguard_v2",
+          "comments": 6,
+          "points": 83
+        }
+      ],
+      "kind": "deep-dive",
+      "points": 984,
+      "comments": 224,
+      "topic": "security",
+      "score": 6,
+      "relevance": 2,
+      "whyRead": "WireGuard’s maintainer says a securely shared 256-bit preshared key would make the connection rely on ChaCha20 rather than an asymmetric primitive. That offers a concrete mitigation for deployments concerned about cryptographic transitions.",
+      "publishedAt": "2026-12-02T21:26:00.000Z",
+      "mustRead": false,
+      "brief": [
+        "The WireGuard project is charting a post-quantum path and investigating a possible WireGuard v2.",
+        "Users can use a 256-bit pre-shared key or run one or more post-quantum key exchanges through an existing tunnel and place the result in the PSK slot.",
+        "WireGuard’s versioned-crypto design is intended to support replacing primitives as cryptanalytic progress changes security needs."
+      ]
+    },
+    {
+      "id": "hn-50749139",
+      "headline": "Rex opens its terminal and multiplexer app to everyone",
+      "originalTitle": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50749139",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50749139",
+          "comments": 227,
+          "points": 612
+        },
+        {
+          "label": "Lobsters",
+          "url": "https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone",
+          "comments": 20,
+          "points": 41
+        }
+      ],
+      "kind": "tool",
+      "readMinutes": 3,
+      "points": 612,
+      "comments": 227,
+      "topic": "languages",
+      "score": 6,
+      "relevance": 2,
+      "whyRead": "Rex is now available without an invite and combines a terminal frontend with a multiplexer backend, with macOS and iOS apps listed. Engineers evaluating terminal workflows can see what the product offers, though the announcement gives little implementation detail.",
+      "publishedAt": "2026-12-03T17:20:53.000Z",
+      "mustRead": false,
+      "brief": [
+        "• Rex combines a terminal frontend with a multiplexer backend and is now available without an invite or account.",
+        "• Sessions run on a Rex server and persist across disconnects; after updates, crashes or reboots, work resumes where it left off.",
+        "• The CLI lets agents and scripts start commands, wait, inspect terminal output, type and stream events, enabling automated workflows through APIs."
+      ],
+      "diagram": {
+        "caption": "Rex for macOS connects to a Rex Server over SSH or Tailscale.",
+        "nodes": [
+          {
+            "id": "macos",
+            "label": "Rex for macOS"
+          },
+          {
+            "id": "ssh",
+            "label": "SSH"
+          },
+          {
+            "id": "tailscale",
+            "label": "Tailscale"
+          },
+          {
+            "id": "server",
+            "label": "Rex Server"
+          }
+        ],
+        "edges": [
+          {
+            "from": "macos",
+            "to": "ssh",
+            "label": "connects over"
+          },
+          {
+            "from": "ssh",
+            "to": "server"
+          },
+          {
+            "from": "macos",
+            "to": "tailscale",
+            "label": "connects over"
+          },
+          {
+            "from": "tailscale",
+            "to": "server"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50751083",
+      "headline": "NixOS 26.11 updates thousands of packages and adds 8,486 more",
+      "originalTitle": "NixOS 26.11",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50751083",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50751083",
+          "comments": 150,
+          "points": 356
+        },
+        {
+          "label": "Lobsters",
+          "url": "https://lobste.rs/s/pqbxd3/nixos_26_11_released",
+          "comments": 9,
+          "points": 74
+        }
+      ],
+      "kind": "release",
+      "points": 356,
+      "comments": 150,
+      "topic": "systems",
+      "score": 6,
+      "relevance": 2,
+      "whyRead": "The release updates 23,965 packages, adds 8,486 and will receive security fixes for seven months. Teams using NixOS or Nixpkgs for reproducible environments should review compatibility changes and plan upgrades.",
+      "publishedAt": "2026-12-03T19:24:34.000Z",
+      "mustRead": false,
+      "brief": [
+        "• NixOS 26.11 is a new release of the Linux distribution; Nixpkgs can also be used on other Linux systems and macOS with the Nix package manager.",
+        "• Nixpkgs added 8,486 packages, updated 23,965 and removed 3,098; NixOS added 135 modules and 2,276 configuration options.",
+        "• Composable configuration modules and integration tests for distributed systems give infrastructure engineers tools for configuring and validating systems."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "blog-airbnb",
+      "label": "Airbnb Engineering",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-aws-arch",
+      "label": "AWS Architecture",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-aws-ml",
+      "label": "AWS Machine Learning",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-bair",
+      "label": "Berkeley AI Research",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-bleepingcomputer",
+      "label": "BleepingComputer",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "id": "blog-brendangregg",
+      "label": "Brendan Gregg",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-brooker",
+      "label": "Marc Brooker",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-bytebytego",
+      "label": "ByteByteGo",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "id": "blog-chip-huyen",
+      "label": "Chip Huyen",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-chipsandcheese",
+      "label": "Chips and Cheese",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-cloudflare",
+      "label": "Cloudflare Blog",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "id": "blog-deepmind",
+      "label": "Google DeepMind",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "id": "blog-discord",
+      "label": "Discord Engineering",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-dropbox",
+      "label": "Dropbox Tech",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-duckdb",
+      "label": "DuckDB",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "id": "blog-eugene-yan",
+      "label": "Eugene Yan",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-figma",
+      "label": "Figma Engineering",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "id": "blog-fly",
+      "label": "Fly.io",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-gcloud",
+      "label": "Google Cloud",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "id": "blog-github-eng",
+      "label": "GitHub Engineering",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "id": "blog-github-security",
+      "label": "GitHub Security",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "id": "blog-go-blog",
+      "label": "Go Blog",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-google-research",
+      "label": "Google Research",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "id": "blog-hamel",
+      "label": "Hamel Husain",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-highscalability",
+      "label": "High Scalability",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-huggingface",
+      "label": "Hugging Face",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "id": "blog-import-ai",
+      "label": "Import AI",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-infoq",
+      "label": "InfoQ",
+      "status": "ok",
+      "count": 15
+    },
+    {
+      "id": "blog-interconnects",
+      "label": "Interconnects",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "id": "blog-janestreet",
+      "label": "Jane Street Tech",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-jvns",
+      "label": "Julia Evans",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-karpathy",
+      "label": "Andrej Karpathy",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-krebs",
+      "label": "Krebs on Security",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-kubernetes",
+      "label": "Kubernetes",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-latent-space",
+      "label": "Latent Space",
+      "status": "ok",
+      "count": 9
+    },
+    {
+      "id": "blog-lethain",
+      "label": "Will Larson",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-lilianweng",
+      "label": "Lilian Weng",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-lobsters-security",
+      "label": "Lobsters (security)",
+      "status": "ok",
+      "count": 9
+    },
+    {
+      "id": "blog-lobsters-tags",
+      "label": "Lobsters (AI, distributed, performance)",
+      "status": "ok",
+      "count": 18
+    },
+    {
+      "id": "blog-lucumr",
+      "label": "Armin Ronacher",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-lwn",
+      "label": "LWN.net",
+      "status": "ok",
+      "count": 15
+    },
+    {
+      "id": "blog-martinfowler",
+      "label": "Martin Fowler",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-meta-eng",
+      "label": "Engineering at Meta",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-mozilla-hacks",
+      "label": "Mozilla Hacks",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-msr",
+      "label": "Microsoft Research",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-msrc",
+      "label": "Microsoft Security Response Center",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-murat",
+      "label": "Metadata (Murat Demirbas)",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-netflix",
+      "label": "Netflix TechBlog",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-nvidia-dev",
+      "label": "NVIDIA Technical Blog",
+      "status": "ok",
+      "count": 11
+    },
+    {
+      "id": "blog-oldnewthing",
+      "label": "The Old New Thing",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "id": "blog-openai",
+      "label": "OpenAI",
+      "status": "ok",
+      "count": 14
+    },
+    {
+      "id": "blog-pinterest-eng",
+      "label": "Pinterest Engineering",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-planetscale",
+      "label": "PlanetScale",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-portswigger",
+      "label": "PortSwigger Research",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "id": "blog-postgres-weekly",
+      "label": "Postgres Weekly",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-pragmatic",
+      "label": "The Pragmatic Engineer",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "id": "blog-projectzero",
+      "label": "Google Project Zero",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-pytorch",
+      "label": "PyTorch",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "id": "blog-raschka",
+      "label": "Sebastian Raschka",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-rust-blog",
+      "label": "Rust Blog",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-semianalysis",
+      "label": "SemiAnalysis",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-shopify-eng",
+      "label": "Shopify Engineering",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "id": "blog-simonwillison",
+      "label": "Simon Willison",
+      "status": "ok",
+      "count": 18
+    },
+    {
+      "id": "blog-slack-eng",
+      "label": "Slack Engineering",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-socket",
+      "label": "Socket",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "id": "blog-stripe",
+      "label": "Stripe Engineering",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "id": "blog-therecord",
+      "label": "The Record",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "id": "blog-trailofbits",
+      "label": "Trail of Bits",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-unit42",
+      "label": "Unit 42",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "id": "blog-v8",
+      "label": "V8",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-webkit",
+      "label": "WebKit",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-wiz",
+      "label": "Wiz",
+      "status": "ok",
+      "count": 7
+    },
+    {
+      "id": "github",
+      "label": "GitHub (new repositories)",
+      "status": "ok",
+      "count": 30
+    },
+    {
+      "id": "hf-models",
+      "label": "Hugging Face trending models",
+      "status": "ok",
+      "count": 18
+    },
+    {
+      "id": "hf-papers",
+      "label": "Hugging Face Daily Papers",
+      "status": "ok",
+      "count": 24
+    },
+    {
+      "id": "hn",
+      "label": "Hacker News",
+      "status": "ok",
+      "count": 135
+    },
+    {
+      "id": "hn-search",
+      "label": "Hacker News (AI and systems search)",
+      "status": "ok",
+      "count": 65
+    },
+    {
+      "id": "lobsters",
+      "label": "Lobsters",
+      "status": "ok",
+      "count": 25
+    },
+    {
+      "id": "release-claude-code",
+      "label": "Claude Code releases",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "release-langgraph",
+      "label": "LangGraph releases",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "release-llama-cpp",
+      "label": "llama.cpp releases",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "release-mcp-spec",
+      "label": "Model Context Protocol releases",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "release-ollama",
+      "label": "Ollama releases",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "release-openai-agents",
+      "label": "OpenAI Agents SDK releases",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "release-sglang",
+      "label": "SGLang releases",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "release-tensorrt-llm",
+      "label": "TensorRT-LLM releases",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "release-transformers",
+      "label": "Transformers releases",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "release-vllm",
+      "label": "vLLM releases",
+      "status": "empty",
+      "count": 0
+    }
+  ]
+}
