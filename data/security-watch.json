@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-04T08:41:02.512Z",
+  "updatedAt": "2026-12-05T00:10:37.487Z",
   "kev": [
+    {
+      "cve": "CVE-2026-80326",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "dateAdded": "2026-12-04",
+      "dueDate": "2026-12-07",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326"
+    },
+    {
+      "cve": "CVE-2026-80325",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "dateAdded": "2026-12-04",
+      "dueDate": "2026-12-07",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
+    },
+    {
+      "cve": "CVE-2026-139934",
+      "vendor": "Microsoft",
+      "product": "Azure API Management (APIM)",
+      "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "dateAdded": "2026-12-04",
+      "dueDate": "2026-12-07",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934"
+    },
     {
       "cve": "CVE-2026-87887",
       "vendor": "Acronis",
@@ -370,39 +400,18 @@
       "dueDate": "2026-11-24",
       "ransomware": false,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111793"
-    },
-    {
-      "cve": "CVE-2026-111560",
-      "vendor": "Barracuda Networks",
-      "product": "Multiple Products",
-      "name": "Barracuda Networks Multiple Products OS Command Injection Vulnerability",
-      "dateAdded": "2026-11-10",
-      "dueDate": "2026-11-13",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111560"
-    },
-    {
-      "cve": "CVE-2026-123218",
-      "vendor": "IBM",
-      "product": "Aspera Faspex",
-      "name": "IBM Aspera Faspex Incorrect Authorization Vulnerability",
-      "dateAdded": "2026-11-09",
-      "dueDate": "2026-11-12",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123218"
-    },
-    {
-      "cve": "CVE-2026-123158",
-      "vendor": "OpenBSD",
-      "product": "OpenSSH",
-      "name": "OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability",
-      "dateAdded": "2026-11-09",
-      "dueDate": "2026-11-12",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123158"
     }
   ],
   "advisories": [
+    {
+      "id": "GHSA-vm84-8c4p-64hx",
+      "cve": "CVE-2026-68548",
+      "summary": "Algernon: Authorization bypass on case-insensitive filesystems",
+      "ecosystem": "go",
+      "packageName": "github.com/xyproto/algernon",
+      "publishedAt": "2026-12-04T21:14:58.000Z",
+      "url": "https://github.com/advisories/GHSA-vm84-8c4p-64hx"
+    },
     {
       "id": "GHSA-vxjw-gv4f-vq58",
       "cve": "CVE-2026-65840",
