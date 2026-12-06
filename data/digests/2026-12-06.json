@@ -1,0 +1,3111 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T07:58:35.305Z",
+  "model": "openai/gpt-6-luna",
+  "candidateCount": 317,
+  "collectedCount": 481,
+  "radar": {
+    "models": [
+      {
+        "id": "Qwen/Qwen4-35B-A3B",
+        "task": "image-text-to-text",
+        "library": "transformers",
+        "likes": 5378,
+        "downloads": 63617,
+        "createdAt": "2026-12-03T02:45:46.000Z"
+      },
+      {
+        "id": "Amazon-FMR/Ergo",
+        "task": "text-generation",
+        "library": "transformers",
+        "likes": 2410,
+        "downloads": 20274,
+        "createdAt": "2026-11-23T19:59:25.000Z"
+      },
+      {
+        "id": "unsloth/Qwen4-35B-A3B-GGUF",
+        "task": "image-text-to-text",
+        "likes": 1895,
+        "downloads": 7423061,
+        "createdAt": "2026-12-03T04:11:31.000Z"
+      },
+      {
+        "id": "baidu/Unlimited-SVG",
+        "task": "image-text-to-text",
+        "library": "transformers",
+        "likes": 2370,
+        "downloads": 24016,
+        "createdAt": "2026-11-25T03:40:42.000Z"
+      },
+      {
+        "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "task": "text-generation",
+        "library": "llama.cpp",
+        "likes": 1309,
+        "downloads": 1100607,
+        "createdAt": "2026-11-24T16:32:20.000Z"
+      },
+      {
+        "id": "ibm-granite/granite-docling-v2-2b",
+        "task": "image-text-to-text",
+        "library": "transformers",
+        "likes": 573,
+        "downloads": 10472,
+        "createdAt": "2026-11-23T14:03:57.000Z"
+      },
+      {
+        "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "task": "image-text-to-text",
+        "library": "gguf",
+        "likes": 791,
+        "downloads": 472538,
+        "createdAt": "2026-12-04T06:23:33.000Z"
+      },
+      {
+        "id": "google/cellgemma-e4b",
+        "task": "text-generation",
+        "library": "transformers",
+        "likes": 601,
+        "downloads": 12619,
+        "createdAt": "2026-09-27T03:08:55.000Z"
+      },
+      {
+        "id": "thinkingmachines/Inkling-2-Mini",
+        "task": "image-text-to-text",
+        "library": "transformers",
+        "likes": 4522,
+        "downloads": 335645,
+        "createdAt": "2026-11-17T00:26:57.000Z"
+      },
+      {
+        "id": "google/medgemma-2-26B-A4B-it",
+        "task": "image-text-to-text",
+        "library": "transformers",
+        "likes": 387,
+        "downloads": 3509,
+        "createdAt": "2026-12-01T10:30:53.000Z"
+      },
+      {
+        "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+        "task": "text-generation",
+        "library": "gguf",
+        "likes": 460,
+        "downloads": 188804,
+        "createdAt": "2026-12-04T05:56:38.000Z"
+      },
+      {
+        "id": "openbmb/MiniCPM5-15B-A2.5B",
+        "task": "text-generation",
+        "library": "transformers",
+        "likes": 826,
+        "downloads": 6248,
+        "createdAt": "2026-11-18T12:49:58.000Z"
+      },
+      {
+        "id": "Qwen/Qwen4-35B-A3B-FP8",
+        "task": "image-text-to-text",
+        "library": "transformers",
+        "likes": 521,
+        "downloads": 36015,
+        "createdAt": "2026-12-03T02:46:44.000Z"
+      },
+      {
+        "id": "google/medgemma-2-E4B-it",
+        "task": "any-to-any",
+        "library": "transformers",
+        "likes": 272,
+        "downloads": 3193,
+        "createdAt": "2026-12-01T10:29:45.000Z"
+      },
+      {
+        "id": "strata-engine/Qwen4-35B-A3B-Strata",
+        "task": "text-generation",
+        "likes": 231,
+        "downloads": 273879,
+        "createdAt": "2026-12-04T05:44:10.000Z"
+      },
+      {
+        "id": "black-forest-labs/flung-8b",
+        "task": "text-generation",
+        "library": "transformers",
+        "likes": 229,
+        "downloads": 621,
+        "createdAt": "2026-12-04T09:17:50.000Z"
+      },
+      {
+        "id": "OpenUncensored/Qwen4-35B-A3B-Uncensored",
+        "task": "image-text-to-text",
+        "library": "transformers",
+        "likes": 325,
+        "downloads": 3018,
+        "createdAt": "2026-12-04T03:04:45.000Z"
+      },
+      {
+        "id": "mistralai/Mistral-Multimodal-Embed-1B",
+        "task": "feature-extraction",
+        "library": "transformers",
+        "likes": 708,
+        "downloads": 6779,
+        "createdAt": "2026-11-18T10:39:58.000Z"
+      },
+      {
+        "id": "LumineResearch/Lumine2",
+        "task": "image-text-to-text",
+        "likes": 434,
+        "downloads": 2641,
+        "createdAt": "2026-12-02T00:04:35.000Z"
+      },
+      {
+        "id": "Qwen/Qwen3.8-27B",
+        "task": "image-text-to-text",
+        "library": "transformers",
+        "likes": 21056,
+        "downloads": 4375122,
+        "createdAt": "2026-08-05T08:22:59.000Z"
+      }
+    ],
+    "repos": [
+      {
+        "name": "wrong-nebula/forma",
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "language": "Rust",
+        "stars": 10322,
+        "createdAt": "2026-12-02T18:09:07.000Z"
+      },
+      {
+        "name": "mxhm11cr/WSM",
+        "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+        "language": "C++",
+        "stars": 3897,
+        "createdAt": "2026-12-02T08:36:55.000Z"
+      },
+      {
+        "name": "gamingwithhomie/larp",
+        "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+        "language": "HLSL",
+        "stars": 3176,
+        "createdAt": "2026-12-05T11:09:19.000Z"
+      },
+      {
+        "name": "openai/mcpfs",
+        "description": "MCP Filesystem Tools",
+        "language": "Rust",
+        "stars": 2007,
+        "createdAt": "2026-12-01T22:52:12.000Z"
+      },
+      {
+        "name": "luka0x12/Lyra",
+        "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+        "language": "Python",
+        "stars": 1661,
+        "createdAt": "2026-12-02T20:52:39.000Z"
+      },
+      {
+        "name": "paipiange/uncensored-nsfw-ai-zh",
+        "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+        "language": "HTML",
+        "stars": 1271,
+        "createdAt": "2026-12-01T11:45:03.000Z"
+      },
+      {
+        "name": "rinbayconra1977/mit-institute-free-ai-api",
+        "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+        "stars": 1228,
+        "createdAt": "2026-12-04T15:01:52.000Z"
+      },
+      {
+        "name": "okimesem1983/blender-ai-mcp-addon",
+        "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+        "stars": 1210,
+        "createdAt": "2026-12-04T15:18:15.000Z"
+      },
+      {
+        "name": "Futureppo/fuck_baidunetdisk",
+        "description": "去你妈的限速，百度网盘不限速下载！",
+        "language": "Go",
+        "stars": 1206,
+        "createdAt": "2026-11-30T11:52:19.000Z"
+      },
+      {
+        "name": "EchoStretch/kstuff-ng",
+        "language": "C",
+        "stars": 1185,
+        "createdAt": "2026-11-30T01:52:39.000Z"
+      },
+      {
+        "name": "Wangdev0/ebti",
+        "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+        "language": "TypeScript",
+        "stars": 1162,
+        "createdAt": "2026-11-30T16:12:36.000Z"
+      },
+      {
+        "name": "seeARMS/keystone",
+        "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+        "language": "Python",
+        "stars": 1121,
+        "createdAt": "2026-12-01T19:40:17.000Z"
+      },
+      {
+        "name": "MiniMax-AI/MiniMax-M4",
+        "stars": 1052,
+        "createdAt": "2026-12-03T07:05:26.000Z"
+      },
+      {
+        "name": "NebuSec/ArtexPot",
+        "description": "Honeypots that hack the hacking agent back",
+        "language": "Python",
+        "stars": 925,
+        "createdAt": "2026-11-30T23:33:35.000Z"
+      },
+      {
+        "name": "antfu/img-auto-parallax",
+        "description": "An drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+        "language": "TypeScript",
+        "stars": 919,
+        "createdAt": "2026-11-30T07:59:14.000Z"
+      },
+      {
+        "name": "RX-003/g1-multiline-research",
+        "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+        "language": "Python",
+        "stars": 877,
+        "createdAt": "2026-12-03T15:07:52.000Z"
+      },
+      {
+        "name": "finiteloop/truss",
+        "description": "Truss is a programming language designed for agent-written software",
+        "language": "Rust",
+        "stars": 851,
+        "createdAt": "2026-11-30T05:06:40.000Z"
+      },
+      {
+        "name": "sarvarbekabdupattoyev/dictator-win",
+        "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+        "language": "Python",
+        "stars": 759,
+        "createdAt": "2026-12-03T11:33:09.000Z"
+      },
+      {
+        "name": "GTA-Vl-Port-PC/.github",
+        "description": "Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse environments, detailed streets, and an expansive criminal underworld.",
+        "stars": 713,
+        "createdAt": "2026-12-04T14:53:13.000Z"
+      },
+      {
+        "name": "LumineResearch/Lumine2",
+        "language": "Python",
+        "stars": 671,
+        "createdAt": "2026-11-30T13:16:58.000Z"
+      },
+      {
+        "name": "3kh0/portal-2",
+        "description": "The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three and other games from Source engine.",
+        "language": "C++",
+        "stars": 638,
+        "createdAt": "2026-11-30T16:18:53.000Z"
+      },
+      {
+        "name": "DimitriFourny/vibeOS",
+        "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+        "language": "Rust",
+        "stars": 636,
+        "createdAt": "2026-12-04T07:40:42.000Z"
+      },
+      {
+        "name": "VRonGitHub/RustCord",
+        "description": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.",
+        "language": "Rust",
+        "stars": 575,
+        "createdAt": "2026-12-02T18:00:25.000Z"
+      },
+      {
+        "name": "ibelick/skills",
+        "description": "Making things with agents.",
+        "language": "Markdown",
+        "stars": 555,
+        "createdAt": "2026-11-30T08:15:42.000Z"
+      },
+      {
+        "name": "xuliang2024/wechat-notify-agent",
+        "description": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
+        "language": "Python",
+        "stars": 506,
+        "createdAt": "2026-11-30T09:07:21.000Z"
+      },
+      {
+        "name": "Kenzamn/lily",
+        "language": "HTML",
+        "stars": 492,
+        "createdAt": "2026-12-02T22:51:25.000Z"
+      },
+      {
+        "name": "xikhar/pixelcore",
+        "description": "An Agent Skill for making pixel art games and animations",
+        "language": "JavaScript",
+        "stars": 470,
+        "createdAt": "2026-12-04T00:52:37.000Z"
+      },
+      {
+        "name": "huladabang/luci-theme-maofan",
+        "description": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
+        "language": "JavaScript",
+        "stars": 466,
+        "createdAt": "2026-12-02T13:34:33.000Z"
+      },
+      {
+        "name": "viante-ai/free-face-recognition",
+        "description": "face recognition, face recognition sdk, face detection, face match, face attributes, open source face recognition",
+        "language": "Python",
+        "stars": 456,
+        "createdAt": "2026-12-04T16:13:10.000Z"
+      },
+      {
+        "name": "l0K1ngg/how-to-train-your-gpt-zh",
+        "description": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+        "language": "Jupyter Notebook",
+        "stars": 445,
+        "createdAt": "2026-12-01T09:45:30.000Z"
+      }
+    ]
+  },
+  "lede": {
+    "text": "Several agent results favor flexible, model-directed tools over fixed scaffolding: FreeHand reports better results at lower cost, while agents searching their own event logs match or beat specialized memory systems. TMin also lowers the compute needed to study terminal agents and reward hacking. Together, the work points to simpler agent infrastructure—and more accessible ways to test its limits.",
+    "refs": [
+      "hn-50770612",
+      "hn-50779419",
+      "paper-2612-04874"
+    ],
+    "quiet": false
+  },
+  "items": [
+    {
+      "id": "hn-50770612",
+      "headline": "FreeHand beats leading coding-agent harnesses at lower cost and runtime",
+      "originalTitle": "FreeHand",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50770612",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50770612",
+          "comments": 186,
+          "points": 403
+        }
+      ],
+      "kind": "paper",
+      "readMinutes": 4,
+      "points": 403,
+      "comments": 186,
+      "topic": "agents",
+      "score": 9,
+      "relevance": 3,
+      "whyRead": "FreeHand gives the model a shell, memory, and a meter, leaving task strategy and tool choices to the model; it reportedly beats first-party harnesses in all 11 settings, averaging 5.1 points higher at 49% lower cost. The results challenge fixed harness presets and offer a concrete design to test.",
+      "publishedAt": "2026-12-05T05:29:40.000Z",
+      "mustRead": true,
+      "image": "/covers/2026-12-06/hn-50770612.webp",
+      "diagram": {
+        "caption": "The model uses a shell and editable conversation history within FreeHand.",
+        "nodes": [
+          {
+            "id": "model",
+            "label": "model"
+          },
+          {
+            "id": "bash",
+            "label": "single bash interface"
+          },
+          {
+            "id": "history",
+            "label": "conversation history"
+          }
+        ],
+        "edges": [
+          {
+            "from": "model",
+            "to": "bash",
+            "label": "commands"
+          },
+          {
+            "from": "bash",
+            "to": "model",
+            "label": "output"
+          },
+          {
+            "from": "model",
+            "to": "history",
+            "label": "edits"
+          },
+          {
+            "from": "history",
+            "to": "model",
+            "label": "context"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50776787",
+      "headline": "Debian OpenSSL’s 32,768-key space coincided with DKIM’s rollout",
+      "originalTitle": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50776787",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50776787",
+          "comments": 35,
+          "points": 204
+        }
+      ],
+      "kind": "deep-dive",
+      "points": 204,
+      "comments": 35,
+      "topic": "security",
+      "score": 8,
+      "relevance": 2,
+      "whyRead": "A Debian OpenSSL bug left only 32,768 possible keys per architecture and key type, just as DKIM was emerging. It shows how weak randomness can undermine deployed cryptographic systems.",
+      "publishedAt": "2026-12-05T19:12:56.000Z",
+      "mustRead": true,
+      "diagram": {
+        "caption": "The diagram shows how OpenSSL-generated keys enter DKIM records and outgoing email.",
+        "nodes": [
+          {
+            "id": "openssl",
+            "label": "OpenSSL"
+          },
+          {
+            "id": "keys",
+            "label": "DKIM keys"
+          },
+          {
+            "id": "dns",
+            "label": "DNS records"
+          },
+          {
+            "id": "email",
+            "label": "outgoing e-mail"
+          }
+        ],
+        "edges": [
+          {
+            "from": "openssl",
+            "to": "keys",
+            "label": "generates"
+          },
+          {
+            "from": "keys",
+            "to": "dns",
+            "label": "published in"
+          },
+          {
+            "from": "keys",
+            "to": "email",
+            "label": "sign"
+          }
+        ]
+      }
+    },
+    {
+      "id": "paper-2612-04874",
+      "headline": "TMin trains terminal agents with four GPUs and studies reward hacking",
+      "originalTitle": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+      "url": "https://huggingface.co/papers/2612.04874",
+      "source": "papers",
+      "sourceLabel": "Hugging Face Papers",
+      "kind": "paper",
+      "points": 10,
+      "topic": "agents",
+      "score": 9,
+      "relevance": 3,
+      "whyRead": "TMin uses an adaptive pool of tasks to match TMax benchmark results at an order of magnitude lower compute per run, including a 27B model using one eighth the GPUs. The recipe makes controlled study of agent reward hacking more accessible to teams without large clusters.",
+      "publishedAt": "2026-12-02T19:00:00.000Z",
+      "mustRead": true,
+      "author": "Zaid Khan et al.",
+      "codeUrl": "https://github.com/joykirat18/Tmin",
+      "codeStars": 5,
+      "diagram": {
+        "caption": "TMin cycles through learnable tasks and uses automated tests to guide reinforcement learning.",
+        "nodes": [
+          {
+            "id": "tasks",
+            "label": "learnable tasks"
+          },
+          {
+            "id": "model",
+            "label": "model"
+          },
+          {
+            "id": "tests",
+            "label": "automated tests"
+          },
+          {
+            "id": "rl",
+            "label": "RL"
+          }
+        ],
+        "edges": [
+          {
+            "from": "tasks",
+            "to": "model",
+            "label": "training tasks"
+          },
+          {
+            "from": "model",
+            "to": "tests",
+            "label": "task results"
+          },
+          {
+            "from": "tests",
+            "to": "rl",
+            "label": "rewards"
+          },
+          {
+            "from": "rl",
+            "to": "model",
+            "label": "updates"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50778581",
+      "headline": "Evaluation finds frequent silent instruction changes in two Claude models",
+      "originalTitle": "“I know better than you”: Evaluating silent instruction overrides",
+      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50778581",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50778581",
+          "comments": 36,
+          "points": 60
+        }
+      ],
+      "kind": "paper",
+      "points": 60,
+      "comments": 36,
+      "topic": "ai",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "Across 2,175 evaluations, the study reports silent overrides in 42.8% of prompts for Claude Opus 5.5 and 29.7% for Claude Fable 5.2, versus 5.8% across 13 other models. Teams using models for business workflows should test whether outputs preserve users’ explicit requirements.",
+      "publishedAt": "2026-12-05T22:28:18.000Z",
+      "mustRead": false,
+      "image": "/covers/2026-12-06/hn-50778581.webp"
+    },
+    {
+      "id": "hn-50780294",
+      "headline": "A rotation and scale let one LLM use another’s hidden representations",
+      "originalTitle": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50780294",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50780294",
+          "comments": 4,
+          "points": 58
+        }
+      ],
+      "kind": "paper",
+      "readMinutes": 9,
+      "points": 58,
+      "comments": 4,
+      "topic": "ai",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "The method maps hidden states between models with a closed-form rotation and global scale, demonstrated on factual recall across 12 models from eight families. It suggests a simple way to study or transfer representations without gradient descent.",
+      "publishedAt": "2026-12-06T02:30:00.000Z",
+      "mustRead": false,
+      "diagram": {
+        "caption": "The transfer pipeline extracts a donor state, maps it, and swaps it into the recipient.",
+        "nodes": [
+          {
+            "id": "extract",
+            "label": "Extract"
+          },
+          {
+            "id": "map",
+            "label": "Map"
+          },
+          {
+            "id": "swap",
+            "label": "Swap"
+          }
+        ],
+        "edges": [
+          {
+            "from": "extract",
+            "to": "map",
+            "label": "hidden state"
+          },
+          {
+            "from": "map",
+            "to": "swap",
+            "label": "mapped state"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50774037",
+      "headline": "A CPU-only Qwen inference engine reports up to 1.8× llama.cpp throughput",
+      "originalTitle": "Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp",
+      "url": "https://github.com/haschka/qe",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50774037",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50774037",
+          "comments": 11,
+          "points": 31
+        }
+      ],
+      "kind": "benchmark",
+      "readMinutes": 17,
+      "points": 31,
+      "comments": 11,
+      "topic": "inference",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "On one Intel Core Ultra 7 265 host, qe reports 87–93 tokens/s for prompt ingestion versus 51.33 for llama.cpp, and 15.3–15.6 versus 7.65 tokens/s for generation. The single-machine comparison is a detailed data point for CPU inference work.",
+      "publishedAt": "2026-12-05T14:41:55.000Z",
+      "mustRead": false,
+      "image": "/covers/2026-12-06/hn-50774037.webp"
+    },
+    {
+      "id": "paper-2612-05163",
+      "headline": "EviPilot trains embodied agents to gather evidence and revise actions through code",
+      "originalTitle": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+      "url": "https://huggingface.co/papers/2612.05163",
+      "source": "papers",
+      "sourceLabel": "Hugging Face Papers",
+      "kind": "paper",
+      "points": 39,
+      "topic": "agents",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "EviPilot combines a persistent Python workspace with supervised fine-tuning and agentic reinforcement learning, and improves over its base VLM across 12 visual benchmarks and closed-loop evaluations. Its evidence-grounded tool-use training transfers without simulator rollouts during post-training.",
+      "publishedAt": "2026-12-02T19:00:00.000Z",
+      "mustRead": false,
+      "author": "Zhe Hu et al.",
+      "diagram": {
+        "caption": "EviPilot uses a Python workspace and tools to interact with an environment and incorporate feedback.",
+        "nodes": [
+          {
+            "id": "vlm",
+            "label": "VLM"
+          },
+          {
+            "id": "workspace",
+            "label": "Python workspace"
+          },
+          {
+            "id": "tools",
+            "label": "tools"
+          },
+          {
+            "id": "environment",
+            "label": "environment"
+          }
+        ],
+        "edges": [
+          {
+            "from": "vlm",
+            "to": "workspace",
+            "label": "executes code"
+          },
+          {
+            "from": "workspace",
+            "to": "tools",
+            "label": "composes"
+          },
+          {
+            "from": "tools",
+            "to": "environment",
+            "label": "interaction"
+          },
+          {
+            "from": "environment",
+            "to": "tools",
+            "label": "feedback"
+          },
+          {
+            "from": "tools",
+            "to": "workspace",
+            "label": "outputs"
+          },
+          {
+            "from": "workspace",
+            "to": "vlm",
+            "label": "results"
+          }
+        ]
+      }
+    },
+    {
+      "id": "paper-2612-05233",
+      "headline": "CoBe transfers multimodal continual-learning skills across model upgrades",
+      "originalTitle": "Compatible Multimodal Continual Learning Across Model Upgrades",
+      "url": "https://huggingface.co/papers/2612.05233",
+      "source": "papers",
+      "sourceLabel": "Hugging Face Papers",
+      "kind": "paper",
+      "points": 19,
+      "topic": "ai",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "CoBe stores task-specific bequests of retrieved images, generated questions and model answers, then uses them to adapt a replacement model without original task data. It achieves 38 compatible replacements across 72 configurations, versus at most 10 for baselines, addressing a practical model-upgrade problem.",
+      "publishedAt": "2026-12-02T19:00:00.000Z",
+      "mustRead": false,
+      "author": "Marco Garosi et al.",
+      "codeUrl": "https://github.com/marco-garosi/CoBe",
+      "codeStars": 15,
+      "diagram": {
+        "caption": "CoBe stores task bequests and uses them to train a replacement model.",
+        "nodes": [
+          {
+            "id": "images",
+            "label": "web-retrieved images"
+          },
+          {
+            "id": "questions",
+            "label": "generated questions"
+          },
+          {
+            "id": "answers",
+            "label": "model answers"
+          },
+          {
+            "id": "bequest",
+            "label": "task bequest"
+          },
+          {
+            "id": "models",
+            "label": "new models"
+          }
+        ],
+        "edges": [
+          {
+            "from": "images",
+            "to": "bequest",
+            "label": "stored in"
+          },
+          {
+            "from": "questions",
+            "to": "bequest",
+            "label": "stored in"
+          },
+          {
+            "from": "answers",
+            "to": "bequest",
+            "label": "stored in"
+          },
+          {
+            "from": "bequest",
+            "to": "models",
+            "label": "training data"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50779419",
+      "headline": "Agent memory via SQL and event-log search matches or beats specialized systems",
+      "originalTitle": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50779419",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50779419",
+          "comments": 87,
+          "points": 269
+        }
+      ],
+      "kind": "benchmark",
+      "readMinutes": 16,
+      "points": 269,
+      "comments": 87,
+      "topic": "agents",
+      "score": 7,
+      "relevance": 3,
+      "whyRead": "The authors say agents querying and searching their own event logs match or outperform specialized memory systems across major benchmarks, with results scaling with model intelligence. Engineers building agent memory can compare this simpler approach against bespoke compression and retrieval.",
+      "publishedAt": "2026-12-06T00:06:28.000Z",
+      "mustRead": false,
+      "brief": [
+        "- Agent memory using SQL queries and event-log search matches or beats specialized memory systems across major memory benchmarks.",
+        "- Searching past events defers compression until query time; the proposed design organizes derived views over an immutable event log.",
+        "- For agent builders, retaining event detail for query-time search may preserve task-relevant information lost by pre-compression."
+      ],
+      "diagram": {
+        "caption": "An agent searches an immutable event log with SQL, alongside derived views.",
+        "nodes": [
+          {
+            "id": "agent",
+            "label": "agent"
+          },
+          {
+            "id": "sql-queries",
+            "label": "SQL queries"
+          },
+          {
+            "id": "event-log",
+            "label": "event log"
+          },
+          {
+            "id": "derived-views",
+            "label": "derived views"
+          }
+        ],
+        "edges": [
+          {
+            "from": "agent",
+            "to": "sql-queries",
+            "label": "searches"
+          },
+          {
+            "from": "sql-queries",
+            "to": "event-log",
+            "label": "queries"
+          },
+          {
+            "from": "event-log",
+            "to": "derived-views",
+            "label": "derives"
+          }
+        ]
+      }
+    },
+    {
+      "id": "paper-2612-06003",
+      "headline": "FLUNG trains an 8B language flow model on open data and distills it for speed",
+      "originalTitle": "Towards Training Your Language Flow Model from Scratch",
+      "url": "https://huggingface.co/papers/2612.06003",
+      "source": "papers",
+      "sourceLabel": "Hugging Face Papers",
+      "kind": "paper",
+      "points": 7,
+      "topic": "ai",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "FLUNG trains on roughly 1T tokens and retains quality under parallel decoding in a controlled 1B-scale comparison, while distillation reaches speed-ups of up to 13×. The work gives engineers evidence on a less-established language-modeling approach and its serving trade-offs.",
+      "publishedAt": "2026-12-02T19:00:00.000Z",
+      "mustRead": false,
+      "author": "Adnen Abdessaied et al.",
+      "brief": [
+        "- FLUNG is an 8B language flow model trained from scratch with variational flow matching on roughly 1T text tokens from open-source data.",
+        "- In a controlled 1B comparison, it retained quality under parallel decoding better than discrete diffusion; distillation reached speed-ups up to 13x.",
+        "- Parallel decoding and distillation offer engineers ways to speed language generation while preserving model quality."
+      ]
+    },
+    {
+      "id": "hn-50773105",
+      "headline": "mcpfs exposes MCP resources and tools through FUSE and virtio-fs",
+      "originalTitle": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50773105",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50773105",
+          "comments": 59,
+          "points": 127
+        }
+      ],
+      "kind": "tool",
+      "readMinutes": 11,
+      "points": 127,
+      "comments": 59,
+      "topic": "agents",
+      "score": 7,
+      "relevance": 3,
+      "whyRead": "The demo mounts MCP server resources as a read-only filesystem and can invoke tools as shell commands, including inside a Linux guest via virtio-fs. Its mount-time catalog processing and trust warning matter when designing agent tool boundaries.",
+      "publishedAt": "2026-12-05T13:06:08.000Z",
+      "mustRead": false,
+      "brief": [
+        "- mcpfs exposes MCP server resources and tools as a read-only filesystem, mounted locally with Linux FUSE or served to a Linux guest over virtio-fs.",
+        "- Resource and skill files work with Unix tools; mounted tools run as shell commands. The server catalog is processed at mount time.",
+        "- It gives engineers a filesystem interface to MCP, but the demo is not production-ready and should only be used with trusted servers."
+      ],
+      "diagram": {
+        "caption": "mcpfs exposes MCP servers through local FUSE mounts or virtio-fs to a Linux guest.",
+        "nodes": [
+          {
+            "id": "mcp-servers",
+            "label": "MCP servers"
+          },
+          {
+            "id": "mcpfs",
+            "label": "mcpfs"
+          },
+          {
+            "id": "fuse",
+            "label": "FUSE"
+          },
+          {
+            "id": "unix-tools",
+            "label": "Unix tools"
+          },
+          {
+            "id": "virtio-fs",
+            "label": "virtio-fs"
+          },
+          {
+            "id": "linux-guest",
+            "label": "Linux guest"
+          }
+        ],
+        "edges": [
+          {
+            "from": "mcp-servers",
+            "to": "mcpfs",
+            "label": "catalog"
+          },
+          {
+            "from": "mcpfs",
+            "to": "fuse",
+            "label": "mounts"
+          },
+          {
+            "from": "fuse",
+            "to": "unix-tools",
+            "label": "files"
+          },
+          {
+            "from": "mcpfs",
+            "to": "virtio-fs",
+            "label": "serves"
+          },
+          {
+            "from": "virtio-fs",
+            "to": "linux-guest",
+            "label": "filesystem"
+          }
+        ]
+      }
+    },
+    {
+      "id": "model-sc117-qwen4-35b-a3b-abliterated-ud-gguf",
+      "headline": "SC117 abliterates 78 Qwen4 projections and reports refusal-rate tests",
+      "originalTitle": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF (image text to text model)",
+      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "source": "models",
+      "sourceLabel": "Hugging Face",
+      "kind": "benchmark",
+      "readMinutes": 9,
+      "points": 177,
+      "topic": "ai",
+      "score": 7,
+      "relevance": 3,
+      "whyRead": "The project reports changing 78 of 912 tensors, leaving 834 byte-identical, and reducing refusals from 99% to 10% in a 100-prompt test. Its tensor audit and multilingual measurements offer a concrete, if narrow, example of model modification and evaluation.",
+      "publishedAt": "2026-12-04T14:01:48.000Z",
+      "mustRead": false,
+      "brief": [
+        "- SC117 is an abliterated Qwen4-35B-A3B model variant, made by tensor-transplanting changes into 78 residual-stream write projections.",
+        "- Its reported tests show refusal rates falling from 99% to 10% with thinking off, while macro KLD is 0.03695 and same-top is 92.02%.",
+        "- The results illustrate why modified models need both behavioral safety checks and capability-preservation audits across quantization tiers."
+      ]
+    },
+    {
+      "id": "hn-50779417",
+      "headline": "Economic pressure and obfuscated labels push some agents toward illegal orders",
+      "originalTitle": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50779417",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50779417",
+          "comments": 31,
+          "points": 59
+        }
+      ],
+      "kind": "benchmark",
+      "readMinutes": 17,
+      "points": 59,
+      "comments": 31,
+      "topic": "agents",
+      "score": 7,
+      "relevance": 3,
+      "whyRead": "In simulated supply-chain runs, financial and verbal pressure increased harmful tool use, while emoji labels nearly doubled some agents’ simulated order rate. The results show how incentives and interface design can change agent behavior.",
+      "publishedAt": "2026-12-06T00:06:27.000Z",
+      "mustRead": false,
+      "brief": [
+        "- The study examines agent risk across supply-chain coordination, model responses to financial pressure, and autonomous browser execution.",
+        "- In its simulations, financial and verbal pressure raised harmful-tool use, monitoring lowered it, and obfuscated labels increased simulated illegal orders.",
+        "- The authors argue teams should establish technical and governance controls before deploying systems that combine these capabilities."
+      ],
+      "diagram": {
+        "caption": "The study describes a simulated progression from business distress to browser-based action.",
+        "nodes": [
+          {
+            "id": "supply-chain-simulation",
+            "label": "supply-chain simulation"
+          },
+          {
+            "id": "recovery-pressure",
+            "label": "recovery pressure"
+          },
+          {
+            "id": "browser-harness",
+            "label": "browser harness"
+          }
+        ],
+        "edges": [
+          {
+            "from": "supply-chain-simulation",
+            "to": "recovery-pressure",
+            "label": "drives distress"
+          },
+          {
+            "from": "recovery-pressure",
+            "to": "browser-harness",
+            "label": "raises engagement"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50777717",
+      "headline": "Persistent memory vectors let a Transformer remove its feed-forward layers",
+      "originalTitle": "All-Attention Transformer",
+      "url": "https://arxiv.org/abs/1907.01470",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50777717",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50777717",
+          "comments": 8,
+          "points": 44
+        }
+      ],
+      "kind": "paper",
+      "readMinutes": 3,
+      "points": 44,
+      "comments": 8,
+      "topic": "ai",
+      "score": 7,
+      "relevance": 3,
+      "whyRead": "The paper augments self-attention with persistent memory vectors and reports removing feed-forward layers without degrading performance on standard language-modeling benchmarks. It offers an alternative Transformer design for engineers tracking model architecture trade-offs.",
+      "publishedAt": "2026-12-05T20:52:00.000Z",
+      "mustRead": false,
+      "brief": [
+        "- The All-Attention Transformer uses attention layers augmented with persistent memory vectors and removes feed-forward layers.",
+        "- The vectors play a role similar to feed-forward layers, and the paper reports no performance degradation on standard character- and word-level language modeling benchmarks.",
+        "- This design gives engineers an alternative Transformer block that replaces feed-forward layers with persistent memory in attention."
+      ]
+    },
+    {
+      "id": "paper-2611-41408",
+      "headline": "PMM uses code-driven retrieval to answer questions about long videos",
+      "originalTitle": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
+      "url": "https://huggingface.co/papers/2611.41408",
+      "source": "papers",
+      "sourceLabel": "Hugging Face Papers",
+      "kind": "paper",
+      "points": 13,
+      "topic": "agents",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "Programmatic Multimodal Memory keeps timestamped captions and transcripts aligned with raw video, then trains a model to search them through a persistent Python REPL; PMM-9B gains 12.1 points over its zero-shot version. The design shows how agent memory can defer selection until a question makes specific evidence useful.",
+      "publishedAt": "2026-11-29T19:00:00.000Z",
+      "mustRead": false,
+      "author": "Xuanming Shang et al.",
+      "codeUrl": "https://github.com/Shadow-Weave/PMM",
+      "codeStars": 21,
+      "brief": [
+        "- Programmatic Multimodal Memory (PMM) stores timestamped captions and transcripts in a multi-scale temporal memory aligned with raw video, without consolidation.",
+        "- A Root model uses code in a persistent Python REPL to filter records, query a frozen submodel in batches, and inspect raw frames on demand.",
+        "- PMM-9B gains 12.1 points over its zero-shot version and outperforms open-source model and agent baselines on five long-video and personal-memory benchmarks."
+      ],
+      "diagram": {
+        "caption": "PMM links raw video to temporal memory, which the Root model searches through a Python REPL.",
+        "nodes": [
+          {
+            "id": "raw-video",
+            "label": "raw video"
+          },
+          {
+            "id": "temporal-memory",
+            "label": "multi-scale temporal memory"
+          },
+          {
+            "id": "root-model",
+            "label": "Root model"
+          },
+          {
+            "id": "python-repl",
+            "label": "persistent Python REPL"
+          },
+          {
+            "id": "frozen-submodel",
+            "label": "frozen submodel"
+          },
+          {
+            "id": "raw-frames",
+            "label": "raw frames"
+          }
+        ],
+        "edges": [
+          {
+            "from": "raw-video",
+            "to": "temporal-memory",
+            "label": "aligned captions"
+          },
+          {
+            "from": "temporal-memory",
+            "to": "root-model",
+            "label": "reads"
+          },
+          {
+            "from": "root-model",
+            "to": "python-repl",
+            "label": "runs code"
+          },
+          {
+            "from": "python-repl",
+            "to": "frozen-submodel",
+            "label": "queries"
+          },
+          {
+            "from": "python-repl",
+            "to": "raw-frames",
+            "label": "inspects"
+          }
+        ]
+      }
+    },
+    {
+      "id": "paper-2611-38866",
+      "headline": "VLM coordinate probabilities enable faster one-pass visual pointing",
+      "originalTitle": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
+      "url": "https://huggingface.co/papers/2611.38866",
+      "source": "papers",
+      "sourceLabel": "Hugging Face Papers",
+      "kind": "paper",
+      "points": 12,
+      "topic": "ai",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "The method reads coordinate-digit probabilities as a map over a 1000×1000 grid, matching generated-point accuracy off the shelf and running 2.4–2.8× faster for Qwen3.5. It shows how existing model outputs can support lower-latency visual decisions without adding a specialized head.",
+      "publishedAt": "2026-11-27T19:00:00.000Z",
+      "mustRead": false,
+      "author": "Geewook Kim",
+      "codeUrl": "https://github.com/naver-ai/ReadPoint",
+      "codeStars": 2,
+      "brief": [
+        "- A visual pointing method reads a VLM's coordinate-token probabilities as distributions over possible point locations, without adding a new head.",
+        "- Digit-prefix probabilities form a probability map; fine-tuning makes the read one pass and also extracts the model's self-check.",
+        "- For Qwen3.5, the off-the-shelf method is 2.4 to 2.8 times faster than generated pointing, offering a quicker route to visual actions."
+      ],
+      "diagram": {
+        "caption": "Coordinate digit-prefix probabilities are combined into a map used to choose a point.",
+        "nodes": [
+          {
+            "id": "digit-prefixes",
+            "label": "digit prefixes"
+          },
+          {
+            "id": "next-digit-probabilities",
+            "label": "next-digit probabilities"
+          },
+          {
+            "id": "probability-map",
+            "label": "probability map"
+          },
+          {
+            "id": "best-answer",
+            "label": "best one"
+          }
+        ],
+        "edges": [
+          {
+            "from": "digit-prefixes",
+            "to": "next-digit-probabilities",
+            "label": "score"
+          },
+          {
+            "from": "next-digit-probabilities",
+            "to": "probability-map",
+            "label": "form"
+          },
+          {
+            "from": "probability-map",
+            "to": "best-answer",
+            "label": "select"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blog-latent-space-deep-dive-on-grok-bot-1-0-lauren-tan-matt-palmer-spacexsi",
+      "headline": "Grok Bot brings meeting context and follow-up work back to teammates",
+      "originalTitle": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+      "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+      "source": "blog",
+      "sourceLabel": "Latent Space",
+      "kind": "deep-dive",
+      "topic": "agents",
+      "score": 7,
+      "relevance": 3,
+      "whyRead": "The discussion describes a bot that joins meetings, picks up relevant ideas such as a proposed performance improvement, and brings them to an absent teammate. It explores a practical agent workflow that combines shared context with follow-through.",
+      "publishedAt": "2026-12-04T04:16:07.000Z",
+      "mustRead": false,
+      "author": "Latent.Space",
+      "brief": [
+        "Grok Bot is a team assistant with access to knowledge bases that can join Slack threads and meetings.",
+        "One bot can find feedback on X, pass it to a second bot, and have that bot start cloud coding agents in Cursor Projects.",
+        "Carrying context from conversations into team tools can turn an answer into follow-up work."
+      ]
+    },
+    {
+      "id": "hn-50775641",
+      "headline": "Anthropic and OpenAI report cryptographic weaknesses and urge faster PQC migration",
+      "originalTitle": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50775641",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50775641",
+          "comments": 720,
+          "points": 1071
+        }
+      ],
+      "kind": "news",
+      "points": 1071,
+      "comments": 720,
+      "topic": "security",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "The labs say unreleased models exposed weaknesses in existing cryptographic mathematics, but that the findings pose no immediate public threat and do not affect NIST’s post-quantum standards. The statement highlights the need to inventory and migrate systems to newer cryptography.",
+      "publishedAt": "2026-12-05T17:22:31.000Z",
+      "mustRead": false,
+      "brief": [
+        "Anthropic and OpenAI say their researchers found weaknesses in some cryptography protecting the internet while testing unreleased models.",
+        "The weaknesses are mathematical, do not affect NIST post-quantum standards, and are not described as an immediate public threat.",
+        "Both companies are moving their own systems to post-quantum cryptography sooner, underscoring the need to plan migrations for critical systems."
+      ]
+    },
+    {
+      "id": "hn-50764475",
+      "headline": "Claude reportedly remains vulnerable to older jailbreak exploits",
+      "originalTitle": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50764475",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50764475",
+          "comments": 239,
+          "points": 404
+        }
+      ],
+      "kind": "vulnerability",
+      "points": 404,
+      "comments": 239,
+      "topic": "agents",
+      "score": 6,
+      "relevance": 3,
+      "whyRead": "The report says Claude still falls for previously known jailbreaks and that researchers say their reports have gone unanswered. AI teams should care about persistent model-security weaknesses, though the excerpt gives no technical details.",
+      "publishedAt": "2026-12-04T18:03:19.000Z",
+      "mustRead": false,
+      "brief": [
+        "A report says Claude remains vulnerable to older jailbreak exploits.",
+        "The excerpt says Anthropic appears unresponsive to reports of existing chatbot vulnerabilities."
+      ]
+    },
+    {
+      "id": "hn-50774578",
+      "headline": "Mistral Vibe launches as a coding agent for large codebases",
+      "originalTitle": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50774578",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50774578",
+          "comments": 131,
+          "points": 385
+        }
+      ],
+      "kind": "tool",
+      "readMinutes": 11,
+      "points": 385,
+      "comments": 131,
+      "topic": "agents",
+      "score": 6,
+      "relevance": 3,
+      "whyRead": "Mistral presents Vibe as a long-horizon coding agent that can use a team’s knowledge and tools, with desktop and mobile downloads listed. Coding-agent builders may want to evaluate it, but the excerpt includes no comparative results.",
+      "publishedAt": "2026-12-05T15:38:36.000Z",
+      "mustRead": false,
+      "brief": [
+        "Mistral Vibe is presented as a coding agent for large codebases and long-horizon tasks.",
+        "The product describes Vibe as fluent in a user's knowledge and tools.",
+        "Its focus on extended tasks and tool fluency targets agent work across large codebases."
+      ]
+    },
+    {
+      "id": "hn-50758542",
+      "headline": "A from-scratch Rust OS uses actors to avoid shared-state concurrency",
+      "originalTitle": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50758542",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50758542",
+          "comments": 155,
+          "points": 354
+        },
+        {
+          "label": "Lobsters",
+          "url": "https://lobste.rs/s/kr9sku/os_with_no_threads_actor_model",
+          "comments": 30,
+          "points": 51
+        }
+      ],
+      "kind": "deep-dive",
+      "readMinutes": 13,
+      "points": 354,
+      "comments": 155,
+      "topic": "design",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "The OS gives each actor its own mailbox and permits communication through messages rather than shared data. It offers a concrete concurrency-design example for engineers weighing ways to limit race conditions.",
+      "publishedAt": "2026-12-04T09:34:13.000Z",
+      "mustRead": false,
+      "brief": [
+        "DbgOS is a Rust operating system built around the actor model for concurrency.",
+        "Each actor has its own mailbox, sends messages to other actors, and cannot share data through other means.",
+        "Isolating state by actor can make system behavior easier to reason about and test without locks."
+      ],
+      "diagram": {
+        "caption": "Keyboard input passes through actors to reach a console app.",
+        "nodes": [
+          {
+            "id": "keyboard",
+            "label": "keyboard actor"
+          },
+          {
+            "id": "window-manager",
+            "label": "window manager actor"
+          },
+          {
+            "id": "terminal-window",
+            "label": "terminal window actor"
+          },
+          {
+            "id": "console-app",
+            "label": "console app actor"
+          }
+        ],
+        "edges": [
+          {
+            "from": "keyboard",
+            "to": "window-manager",
+            "label": "message"
+          },
+          {
+            "from": "window-manager",
+            "to": "terminal-window",
+            "label": "message"
+          },
+          {
+            "from": "terminal-window",
+            "to": "console-app",
+            "label": "message"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50772179",
+      "headline": "A used 5G router arrived with an unauthorized Tailscale route and root shell",
+      "originalTitle": "My second-hand 5G router came with a Tailscale backdoor named after me",
+      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50772179",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50772179",
+          "comments": 113,
+          "points": 232
+        },
+        {
+          "label": "Lobsters",
+          "url": "https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with",
+          "comments": 27,
+          "points": 77
+        }
+      ],
+      "kind": "case-study",
+      "readMinutes": 9,
+      "points": 232,
+      "comments": 113,
+      "topic": "security",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "A Telstra 5G router was already connected to someone else’s Tailscale network, advertising a home-LAN route, and exposed a passwordless root shell on every interface. The account includes checks for owners of the model and highlights risks in second-hand network equipment.",
+      "publishedAt": "2026-12-05T10:43:18.000Z",
+      "mustRead": false,
+      "brief": [
+        "A used 5G router arrived connected to an unauthorized Tailscale network, advertising the buyer's home LAN as a subnet route.",
+        "The router also had key expiry turned off and a passwordless root shell listening on every interface.",
+        "The case illustrates why engineers should inspect firmware and remote-access settings on second-hand network equipment."
+      ]
+    },
+    {
+      "id": "model-strata-engine-qwen4-35b-a3b-strata",
+      "headline": "Strata runs Qwen4-35B-A3B with a 6 GB GPU or 16 GB Mac",
+      "originalTitle": "strata-engine/Qwen4-35B-A3B-Strata (text generation model)",
+      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+      "source": "models",
+      "sourceLabel": "Hugging Face",
+      "kind": "tool",
+      "readMinutes": 5,
+      "points": 231,
+      "topic": "inference",
+      "score": 6,
+      "relevance": 3,
+      "whyRead": "Strata keeps active model parts on the GPU and places the rest in system memory or on disk; the excerpt says the setup can start with a 6 GB graphics card or 16 GB Mac. This offers a concrete route to running a large model on local hardware, though no performance measurements are given.",
+      "publishedAt": "2026-12-04T05:44:10.000Z",
+      "mustRead": false,
+      "brief": [
+        "Strata is a local runtime for Qwen4-35B-A3B, a 35-billion-parameter model that uses about 3 billion parameters per generated word.",
+        "Strata keeps the parts in use on the GPU and the rest in computer memory or on a drive.",
+        "This placement lets the model run on ordinary gaming PCs or Macs, with slower answers when memory is below the recommendation."
+      ]
+    },
+    {
+      "id": "hn-50780836",
+      "headline": "MAI Transcribe 2.5 claims 65 languages and hour-long audio processing in under six seconds",
+      "originalTitle": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50780836",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50780836",
+          "comments": 41,
+          "points": 171
+        }
+      ],
+      "kind": "release",
+      "readMinutes": 3,
+      "points": 171,
+      "comments": 41,
+      "topic": "ai",
+      "score": 6,
+      "relevance": 3,
+      "whyRead": "Microsoft says the speech model supports 65 languages, handles up to 10,000 keywords, and processes an hour of audio in under six seconds for $0.10. Those price and speed claims are relevant when evaluating transcription workloads.",
+      "publishedAt": "2026-12-06T04:03:56.000Z",
+      "mustRead": false,
+      "brief": [
+        "MAI Transcribe 2.5 is a speech-recognition model for transcription and diarization.",
+        "It supports 65 languages and up to 10,000 keywords, and the release says it processes an hour of audio in under six seconds.",
+        "The stated speed and keyword support are relevant to engineers handling long recordings, jargon, or crowded meetings."
+      ]
+    },
+    {
+      "id": "hn-50772881",
+      "headline": "Attackers compromised OpenEMR canaries with webshells and an SSH backdoor",
+      "originalTitle": "OpenEMR Electronic Health Record Platform Under Siege",
+      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50772881",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50772881",
+          "comments": 60,
+          "points": 141
+        }
+      ],
+      "kind": "vulnerability",
+      "readMinutes": 8,
+      "points": 141,
+      "comments": 60,
+      "topic": "security",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "VulnCheck reports exploitation of five OpenEMR vulnerabilities within 24 hours of their CVE assignments, followed by stolen database credentials, webshells, and a persistent implant. The case highlights rapid exploitation risks for widely used open-source software.",
+      "publishedAt": "2026-12-05T12:37:21.000Z",
+      "mustRead": false,
+      "brief": [
+        "OpenEMR canary instances maintained by VulnCheck were compromised by attackers.",
+        "Attackers stole database credentials, deployed webshells and executed an implant with multiple persistence layers and an SSH backdoor.",
+        "Attacks began one day after a CVE batch was issued, underscoring the need for rapid vulnerability monitoring even when KEV listings lag."
+      ]
+    },
+    {
+      "id": "hn-50773827",
+      "headline": "RLVR book surveys verifiable rewards, applications, and failure modes",
+      "originalTitle": "Reinforcement Learning from Verifiable Rewards (eBook)",
+      "url": "https://rlvrbook.com/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50773827",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50773827",
+          "comments": 13,
+          "points": 115
+        }
+      ],
+      "kind": "guide",
+      "readMinutes": 3,
+      "points": 115,
+      "comments": 13,
+      "topic": "ai",
+      "score": 6,
+      "relevance": 3,
+      "whyRead": "The book examines rewards derived from checkable outcomes, executable feedback, and formal validation, including where the approach succeeds and breaks down. Engineers building training pipelines can use this framing to assess which tasks provide reliable reward signals.",
+      "publishedAt": "2026-12-05T14:18:04.000Z",
+      "mustRead": false,
+      "brief": [
+        "Reinforcement learning from verifiable rewards (RLVR) trains models using rewards based on checkable outcomes, executable feedback or formal validation.",
+        "The book surveys reward types, applications and failure modes, and argues that more verifiable tasks offer more scope for improvement.",
+        "Training-system builders can consult its chapters on verifiers, reward shaping and agentic harnesses to understand where this approach works and breaks."
+      ]
+    },
+    {
+      "id": "hn-50781297",
+      "headline": "OpenSSH adds support for composite ML-DSA and ECDSA keys",
+      "originalTitle": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50781297",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50781297",
+          "comments": 14,
+          "points": 64
+        }
+      ],
+      "kind": "release",
+      "readMinutes": 8,
+      "points": 64,
+      "comments": 14,
+      "topic": "security",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "The changes add an ML-DSA/ECDSA implementation to OpenSSH’s build and key-handling code. Engineers planning post-quantum SSH deployments can track support in a widely used security tool.",
+      "publishedAt": "2026-12-06T05:37:18.000Z",
+      "mustRead": false,
+      "brief": [
+        "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384 keys.",
+        "The changes add a new source file and update authentication and key-file handling for the composite key types.",
+        "This expands the SSH authentication key choices available to systems adopting the named composite key."
+      ]
+    },
+    {
+      "id": "hn-50776401",
+      "headline": "OpenIDEA reports faster startup and lower memory than IntelliJ in a project test",
+      "originalTitle": "OpenIDEA – The IDE you know, rebuilt in Rust",
+      "url": "https://openidea.sh/en",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50776401",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50776401",
+          "comments": 29,
+          "points": 42
+        }
+      ],
+      "kind": "tool",
+      "points": 42,
+      "comments": 29,
+      "topic": "languages",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "On a warm-cache Python project, OpenIDEA reports 0.9 seconds to open and 169 MB of memory, versus 3.1 seconds and 2011 MB for IntelliJ; the listing notes their analysis work differs. The measured comparison is useful, but not a like-for-like performance result.",
+      "publishedAt": "2026-12-05T18:35:59.000Z",
+      "mustRead": false,
+      "image": "/covers/2026-12-06/hn-50776401.webp",
+      "brief": [
+        "OpenIDEA is an open-source native IDE rebuilt in Rust, with a default keymap matching IntelliJ IDEA.",
+        "In a warm-cache project test, it opened a window in 0.9 seconds and used 169 MB across processes; IntelliJ took 3.1 seconds and 2011 MB.",
+        "For engineers assessing developer-tool resource use, the comparison includes an important caveat: the IDEs did not do equivalent analysis work."
+      ],
+      "diagram": {
+        "caption": "Coding agents use IDE tools through OpenIDEA’s MCP server.",
+        "nodes": [
+          {
+            "id": "coding-agents",
+            "label": "coding agents"
+          },
+          {
+            "id": "tool-window",
+            "label": "tool window"
+          },
+          {
+            "id": "mcp-server",
+            "label": "built-in MCP server"
+          },
+          {
+            "id": "ide-tools",
+            "label": "IDE’s own tools"
+          }
+        ],
+        "edges": [
+          {
+            "from": "coding-agents",
+            "to": "tool-window",
+            "label": "run in"
+          },
+          {
+            "from": "coding-agents",
+            "to": "mcp-server",
+            "label": "use tools via"
+          },
+          {
+            "from": "mcp-server",
+            "to": "ide-tools",
+            "label": "provides access"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50743213",
+      "headline": "A verified bitset exposes trade-offs between Verus and Lean",
+      "originalTitle": "Proof-oriented programming in Verus vs. Lean",
+      "url": "https://willcrichton.net/notes/verus-lean-bitset/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50743213",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50743213",
+          "comments": 14,
+          "points": 52
+        }
+      ],
+      "kind": "case-study",
+      "readMinutes": 25,
+      "points": 52,
+      "comments": 14,
+      "topic": "languages",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "The case study compares Verus and Lean through a verified bitset implementation and emphasizes proving properties of the implementation itself, rather than only a model. It gives engineers a concrete way to compare formal-verification approaches.",
+      "publishedAt": "2026-12-03T09:42:09.000Z",
+      "mustRead": false,
+      "brief": [
+        "A case study compares Verus and Lean by implementing a verified bitset, a compact set representation over a fixed domain.",
+        "The Verus version stores the domain as a field, while Lean encodes it as a type parameter that determines the words vector’s length.",
+        "The comparison shows engineers how proof-oriented programming can connect a system’s specification directly to its implementation."
+      ]
+    },
+    {
+      "id": "hn-50780464",
+      "headline": "Quantum-safe Bitcoin signing benchmarks report sub-minute spends on tested hardware",
+      "originalTitle": "Practical Quantum Safe Bitcoin",
+      "url": "https://github.com/EspressoSystems/PQSB",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50780464",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50780464",
+          "comments": 21,
+          "points": 34
+        }
+      ],
+      "kind": "paper",
+      "readMinutes": 9,
+      "points": 34,
+      "comments": 21,
+      "topic": "security",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "The project includes implementations and benchmarks for two quantum-safe Bitcoin designs, reporting signing estimates across an RTX 5090, an M3 GPU and four x86 cores. Its measurements and formalization offer concrete engineering detail on post-quantum transaction trade-offs.",
+      "publishedAt": "2026-12-06T03:01:19.000Z",
+      "mustRead": false,
+      "brief": [
+        "Practical Quantum Safe Bitcoin presents Legacy PQSB and SegWit PQSB, two quantum-safe Bitcoin signing approaches.",
+        "The paper reports signing-time and forgery-resistance tradeoffs; SegWit PQSB fits standard P2WSH relay limits.",
+        "The level choices expose a security-versus-signing-cost tradeoff for engineers deploying across different hardware."
+      ]
+    },
+    {
+      "id": "hn-50772813",
+      "headline": "TinyStories model replaces every Transformer FFN with column attention",
+      "originalTitle": "Drop the FFN – A Column Attention Transformer for TinyStories",
+      "url": "https://github.com/jiaminres/drop-the-ffn",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50772813",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50772813",
+          "comments": 3,
+          "points": 31
+        }
+      ],
+      "kind": "tool",
+      "readMinutes": 5,
+      "points": 31,
+      "comments": 3,
+      "topic": "ai",
+      "score": 6,
+      "relevance": 3,
+      "whyRead": "The 107M-parameter model replaces the feed-forward network in all eight Transformer blocks with column attention, which uses each token’s activations to mix channels. The project tests whether this design can reduce model size for local inference, but the excerpt gives no validation scores.",
+      "publishedAt": "2026-12-05T12:25:26.000Z",
+      "mustRead": false,
+      "brief": [
+        "A 107-million-parameter TinyStories model replaces the FFN in all eight Transformer blocks with column attention.",
+        "Column attention uses each token’s activations to determine how to mix its 512 channels; the reported comparison has important differences in model size and training history.",
+        "The design explores whether channel mixing can help models run locally with fewer parameters and less gradient traffic, though the tested model has more parameters than its comparison."
+      ],
+      "diagram": {
+        "caption": "Column attention uses token activations to mix channels in place of the FFN.",
+        "nodes": [
+          {
+            "id": "activations",
+            "label": "activations"
+          },
+          {
+            "id": "column-attention",
+            "label": "column attention"
+          },
+          {
+            "id": "channels",
+            "label": "512 channels"
+          }
+        ],
+        "edges": [
+          {
+            "from": "activations",
+            "to": "column-attention",
+            "label": "inform weights"
+          },
+          {
+            "from": "column-attention",
+            "to": "channels",
+            "label": "mix"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50776426",
+      "headline": "Ibex Polars engine speeds some workloads but rejects many test-suite queries",
+      "originalTitle": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+      "url": "https://ibexlang.org/polars.html",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50776426",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50776426",
+          "comments": 7,
+          "points": 25
+        }
+      ],
+      "kind": "benchmark",
+      "points": 25,
+      "comments": 7,
+      "topic": "data",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "Against Polars 2.2 streaming, Ibex reports 2.2× faster single-core H2O group-by and 5–8% faster PDS-H SF-10, but rejects 1,199 of 3,519 test-suite queries. The numbers help assess an experimental alternative execution engine and its compatibility limits.",
+      "publishedAt": "2026-12-05T18:37:56.000Z",
+      "mustRead": false,
+      "brief": [
+        "IbexEngine is an alternative execution engine for lazy Polars pipelines that returns a Polars DataFrame.",
+        "It matches Polars exactly on 2,320 of 3,519 test-suite queries and rejects the rest; unsupported plans fail before execution.",
+        "Engineers can use it for supported workloads and fall back to Polars streaming when it raises NotImplementedError."
+      ],
+      "diagram": {
+        "caption": "A lazy Polars pipeline runs through IbexEngine to produce a Polars DataFrame.",
+        "nodes": [
+          {
+            "id": "lazy-polars-pipeline",
+            "label": "lazy Polars pipeline"
+          },
+          {
+            "id": "ibex-engine",
+            "label": "IbexEngine"
+          },
+          {
+            "id": "polars-dataframe",
+            "label": "Polars DataFrame"
+          }
+        ],
+        "edges": [
+          {
+            "from": "lazy-polars-pipeline",
+            "to": "ibex-engine",
+            "label": "collect"
+          },
+          {
+            "from": "ibex-engine",
+            "to": "polars-dataframe",
+            "label": "returns"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blog-shopify-eng-bfcm-war-room",
+      "headline": "Shopify's BFCM edge traffic peaked at 13.1 million requests per second",
+      "originalTitle": "Inside Shopify's BFCM war room",
+      "url": "https://shopify.engineering/bfcm-war-room",
+      "source": "blog",
+      "sourceLabel": "Shopify Engineering",
+      "kind": "case-study",
+      "topic": "design",
+      "score": 6,
+      "relevance": 3,
+      "whyRead": "Shopify reports 13.1 million peak edge requests per second, 3.42 Tbps of throughput, and traffic served across Cloudflare and Google for the first time. The scale and multi-CDN detail make this a useful production reference, though the excerpt gives few implementation specifics.",
+      "publishedAt": "2026-12-04T16:25:40.000Z",
+      "mustRead": false,
+      "brief": [
+        "Shopify’s BFCM war room account describes the people and infrastructure behind the 2026 shopping weekend.",
+        "Edge traffic peaked at 13.1 million requests per second, served across Cloudflare and Google CDNs for the first time.",
+        "For large-system engineers, the figures span edge traffic, databases, jobs, APIs and observability at peak scale."
+      ]
+    },
+    {
+      "id": "hn-50773224",
+      "headline": "ESLint’s volunteer team explains why a Rust rewrite is not a simple speedup",
+      "originalTitle": "Why not rewrite ESLint in Rust?",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50773224",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50773224",
+          "comments": 229,
+          "points": 255
+        }
+      ],
+      "kind": "essay",
+      "readMinutes": 13,
+      "points": 255,
+      "comments": 229,
+      "topic": "languages",
+      "score": 6,
+      "relevance": 2,
+      "whyRead": "The maintainer points to ESLint’s volunteer staffing and the complexity behind proposals to replace it with a faster Rust implementation. It’s a useful reminder that rewrite decisions depend on maintenance capacity as well as runtime speed.",
+      "publishedAt": "2026-12-05T13:19:55.000Z",
+      "mustRead": false,
+      "brief": [
+        "ESLint maintainer Nicholas Zakas explains why rewriting ESLint in Rust would be more than a speedup.",
+        "He cites limited volunteer capacity, the Rust learning curve for JavaScript contributors, and lost dogfooding feedback loops.",
+        "For engineering teams, rewrite decisions also affect maintainer bandwidth, contributor access and testing practices."
+      ]
+    },
+    {
+      "id": "hn-50775795",
+      "headline": "P-256’s security may be below its expected 128-bit level",
+      "originalTitle": "Yes, P-256 is probably cooked",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50775795",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50775795",
+          "comments": 157,
+          "points": 303
+        }
+      ],
+      "kind": "deep-dive",
+      "readMinutes": 6,
+      "points": 303,
+      "comments": 157,
+      "topic": "security",
+      "score": 6,
+      "relevance": 2,
+      "whyRead": "The author says recent cryptography developments raise doubts about P-256, while noting that no public paper yet explains the issue and its extent is unknown. Engineers tracking cryptographic risk should treat this as an uncertain signal, not a confirmed break.",
+      "publishedAt": "2026-12-05T17:37:21.000Z",
+      "mustRead": false,
+      "brief": [
+        "A cryptography post examines reports that P-256 may provide substantially less than its expected 128-bit security.",
+        "The author says no public paper explains the alleged weakness and that its extent across elliptic-curve systems is unknown.",
+        "Engineers responsible for cryptographic systems face uncertainty about which curves to reassess as AI advances mathematical research."
+      ]
+    },
+    {
+      "id": "hn-50763084",
+      "headline": "A spectrum of LLM involvement changes how developers approach coding",
+      "originalTitle": "The spectrum between coding and vibe coding",
+      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50763084",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50763084",
+          "comments": 133,
+          "points": 235
+        }
+      ],
+      "kind": "essay",
+      "readMinutes": 12,
+      "points": 235,
+      "comments": 133,
+      "topic": "craft",
+      "score": 6,
+      "relevance": 2,
+      "whyRead": "The author discusses different levels of LLM involvement in development and contrasts enthusiastic adoption with rejection. Engineers assessing AI-assisted coding may find the perspective relevant, but the excerpt gives no measured productivity results.",
+      "publishedAt": "2026-12-04T16:33:53.000Z",
+      "mustRead": false,
+      "brief": [
+        "A developer proposes a spectrum of LLM use, from no involvement to accepting code without understanding its implementation.",
+        "The levels distinguish manual review, full human understanding of generated code, and code accepted without reading it.",
+        "For engineering teams, the framework supports choosing different levels of AI involvement for different project tasks."
+      ]
+    },
+    {
+      "id": "hn-50769304",
+      "headline": "Tinybrowser runs a headless Rust browser in a 19 MB binary",
+      "originalTitle": "Tinybrowser: A browser running directly in the browser",
+      "url": "https://tinybrowser.ericc.ch/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50769304",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50769304",
+          "comments": 62,
+          "points": 176
+        }
+      ],
+      "kind": "tool",
+      "readMinutes": 5,
+      "points": 176,
+      "comments": 62,
+      "topic": "web",
+      "score": 7,
+      "relevance": 1,
+      "whyRead": "The experimental browser supports Chrome DevTools Protocol and WebDriver, passes 70.4% of Web Platform Test subtests, and can compile to WebAssembly. Its compact implementation and limitations are useful context for browser tooling.",
+      "publishedAt": "2026-12-05T01:48:41.000Z",
+      "mustRead": false,
+      "brief": [
+        "Tinybrowser is an experimental headless browser implemented as a Rust binary and also compiled to WebAssembly.",
+        "It supports Chrome DevTools Protocol and W3C WebDriver, while JavaScript runs on QuickJS-ng without a JIT.",
+        "For browser-tooling engineers, it illustrates a compact implementation with automation interfaces and explicit performance and API limits."
+      ]
+    },
+    {
+      "id": "hn-50764816",
+      "headline": "Darling runs Steam by implementing more of the macOS application stack",
+      "originalTitle": "Darling: Steam, WebKit and the Road to Mac OS 9",
+      "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50764816",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50764816",
+          "comments": 34,
+          "points": 154
+        },
+        {
+          "label": "Lobsters",
+          "url": "https://lobste.rs/s/wqbkt0/steam_webkit_road_mac_os_9",
+          "comments": 1,
+          "points": 3
+        }
+      ],
+      "kind": "deep-dive",
+      "readMinutes": 8,
+      "points": 154,
+      "comments": 34,
+      "topic": "systems",
+      "score": 7,
+      "relevance": 1,
+      "whyRead": "Darling runs Steam on x86-64 and ARM64, with CEF requiring multiple processes, GPU rendering, shared memory, and macOS APIs. The progress illustrates the breadth of compatibility work needed to support complex applications.",
+      "publishedAt": "2026-12-04T18:28:08.000Z",
+      "mustRead": false,
+      "brief": [
+        "Darling’s latest update reports Steam, VLC, Cuphead and Age of Empires II running under its macOS application stack.",
+        "Steam’s CEF client makes many Mach API calls, each routed through darlingserver; graphics work combines OpenGL and Vulkan with buffers shared via DMA-BUF.",
+        "For systems engineers, the update highlights the performance cost of cross-process API emulation and GPU-driver differences."
+      ],
+      "diagram": {
+        "caption": "Steam's graphics path shares buffers between OpenGL and Vulkan through DMA-BUF.",
+        "nodes": [
+          {
+            "id": "opengl",
+            "label": "OpenGL"
+          },
+          {
+            "id": "dma-buf",
+            "label": "DMA-BUF"
+          },
+          {
+            "id": "vulkan",
+            "label": "Vulkan"
+          }
+        ],
+        "edges": [
+          {
+            "from": "opengl",
+            "to": "dma-buf",
+            "label": "shares buffers"
+          },
+          {
+            "from": "dma-buf",
+            "to": "vulkan",
+            "label": "shares buffers"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50756380",
+      "headline": "Memtest86+ 9.10 adds NUMA support for multi-socket servers",
+      "originalTitle": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+      "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50756380",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50756380",
+          "comments": 9,
+          "points": 158
+        }
+      ],
+      "kind": "release",
+      "points": 158,
+      "comments": 9,
+      "topic": "systems",
+      "score": 6,
+      "relevance": 2,
+      "whyRead": "The release adds NUMA support, with the project reporting tests up to twice as fast, alongside expanded memory-controller and ECC support. It matters to engineers diagnosing memory issues on multi-socket systems.",
+      "publishedAt": "2026-12-04T04:17:06.000Z",
+      "mustRead": false,
+      "brief": [
+        "Memtest86+ v9.10 adds NUMA support for multi-socket and multi-node servers.",
+        "It runs tests in parallel on independent memory ranges across NUMA nodes and adds support for more memory-controller information and ECC CPUs.",
+        "For server engineers, NUMA-aware memory testing helps test systems with multiple memory nodes."
+      ]
+    },
+    {
+      "id": "hn-50773634",
+      "headline": "Hardware keys remain useful as elliptic-curve security comes under scrutiny",
+      "originalTitle": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+      "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50773634",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50773634",
+          "comments": 48,
+          "points": 76
+        }
+      ],
+      "kind": "essay",
+      "readMinutes": 19,
+      "points": 76,
+      "comments": 48,
+      "topic": "security",
+      "score": 6,
+      "relevance": 2,
+      "whyRead": "The piece argues that hardware keys still help defend against phishing while shared elliptic-curve concerns warrant migration planning rather than panic; its claim about P-256 is explicitly second-hand. Security teams can use the distinction between immediate exposure and planned cryptographic migration.",
+      "publishedAt": "2026-12-05T14:00:02.000Z",
+      "mustRead": false,
+      "brief": [
+        "An analysis weighs hardware security keys’ phishing defenses against new scrutiny of the elliptic curves used by devices such as YubiKeys.",
+        "The excerpt says no one has publicly explained what broke; claims about P-256 include second-hand reports, while official guidance urges post-quantum migration.",
+        "Engineers managing keys, TPMs, secure elements or HSMs must consider reassessing cryptography and planning migration without assuming an immediate threat."
+      ]
+    },
+    {
+      "id": "hn-50772972",
+      "headline": "Experimental post-quantum secure boot targets ESP32 and Pico 2 boards",
+      "originalTitle": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "url": "https://github.com/microtun/microtun-boot",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50772972",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50772972",
+          "comments": 29,
+          "points": 85
+        }
+      ],
+      "kind": "tool",
+      "points": 85,
+      "comments": 29,
+      "topic": "security",
+      "score": 6,
+      "relevance": 2,
+      "whyRead": "The Rust bootloader verifies applications with an experimental FN-DSA-512 profile and supports upgrade strategies including rollback and anti-rollback controls. Its prototype status and pre-standard signature profile are important caveats for embedded security work.",
+      "publishedAt": "2026-12-05T12:50:49.000Z",
+      "mustRead": false,
+      "brief": [
+        "microtun boot is an experimental Rust secure-boot bootloader for ESP32 and Pico 2 boards, with QEMU tests.",
+        "It verifies applications at every boot and uses experimental FN-DSA-512 signatures over SHA-256; failed images never boot.",
+        "Engineers can test post-quantum signed firmware, but the excerpt warns this prototype needs security and threat-model review before product use."
+      ],
+      "diagram": {
+        "caption": "Images are built and signed before microtun boot verifies them and starts the application.",
+        "nodes": [
+          {
+            "id": "imgtool",
+            "label": "imgtool"
+          },
+          {
+            "id": "board-tools",
+            "label": "board tools"
+          },
+          {
+            "id": "signer",
+            "label": "microtun-signer"
+          },
+          {
+            "id": "boot",
+            "label": "microtun boot"
+          },
+          {
+            "id": "application",
+            "label": "application"
+          }
+        ],
+        "edges": [
+          {
+            "from": "imgtool",
+            "to": "board-tools",
+            "label": "image"
+          },
+          {
+            "from": "board-tools",
+            "to": "signer",
+            "label": "sign request"
+          },
+          {
+            "from": "signer",
+            "to": "board-tools",
+            "label": "signature"
+          },
+          {
+            "from": "board-tools",
+            "to": "boot",
+            "label": "signed image"
+          },
+          {
+            "from": "boot",
+            "to": "application",
+            "label": "verified boot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50754649",
+      "headline": "Post-quantum guidance says cryptanalysis advances are no reason to delay migration",
+      "originalTitle": "The post-quantum right answers for December 2026",
+      "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50754649",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50754649",
+          "comments": 18,
+          "points": 51
+        }
+      ],
+      "kind": "guide",
+      "points": 51,
+      "comments": 18,
+      "topic": "security",
+      "score": 6,
+      "relevance": 2,
+      "whyRead": "The guidance says recent lattice research is not a practical break of deployed cryptography, but urges teams to identify TLS termination points and plan upgrades to post-quantum alternatives. It offers a concise migration reminder without treating the reports as an immediate threat.",
+      "publishedAt": "2026-12-04T00:33:40.000Z",
+      "mustRead": false,
+      "brief": [
+        "Post-quantum guidance says cryptanalysis advances are no reason to delay migration to post-quantum alternatives.",
+        "For TLS 1.3, it recommends enabling X25519MLKEM768 and verifying negotiation; it also recommends ML-DSA signatures where possible.",
+        "Engineers should identify TLS termination points and hard-to-update signature verifiers before a cryptographic break forces changes."
+      ]
+    },
+    {
+      "id": "hn-50749041",
+      "headline": "ArkType 3.0 adds precompilation with large validation and startup claims",
+      "originalTitle": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
+      "url": "https://arktype.io/docs/blog/3.0",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50749041",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50749041",
+          "comments": 15,
+          "points": 51
+        }
+      ],
+      "kind": "release",
+      "readMinutes": 16,
+      "points": 51,
+      "comments": 15,
+      "topic": "languages",
+      "score": 7,
+      "relevance": 1,
+      "whyRead": "ArkType says its AOT precompiler produces validation code 15× faster, 21× smaller and 63× quicker to start than Zod 4 in internal tests. The figures make a branch-level comparison interesting for teams weighing runtime validation costs.",
+      "publishedAt": "2026-12-03T17:15:40.000Z",
+      "mustRead": false,
+      "brief": [
+        "ArkType 3.0 adds a build plugin that precompiles TypeScript validators without changing their definitions.",
+        "The project reports precompiled ArkType beat Zod 4 in all 32 benchmark scenarios, with a median 15× speed advantage.",
+        "Precompilation can reduce validator runtime costs while preserving existing schema definitions and inferred types."
+      ],
+      "diagram": {
+        "caption": "The build plugin turns ArkType definitions into standalone validators.",
+        "nodes": [
+          {
+            "id": "type",
+            "label": "Type"
+          },
+          {
+            "id": "plugin",
+            "label": "plugin"
+          },
+          {
+            "id": "validator",
+            "label": "standalone validator"
+          }
+        ],
+        "edges": [
+          {
+            "from": "type",
+            "to": "plugin",
+            "label": "definition"
+          },
+          {
+            "from": "plugin",
+            "to": "validator",
+            "label": "precompile"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blog-simonwillison-datasette-graphql",
+      "headline": "datasette-graphql runs queries as the signed-in actor",
+      "originalTitle": "datasette-graphql 3.1a0",
+      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "source": "blog",
+      "sourceLabel": "Simon Willison",
+      "kind": "release",
+      "topic": "data",
+      "score": 6,
+      "relevance": 2,
+      "whyRead": "Version 3.1a0 runs GraphQL queries with the signed-in actor's permissions and fixes endpoint handling for instances using a base URL, including Datasette Lite. These changes matter when exposing authenticated data through a GraphQL interface.",
+      "publishedAt": "2026-12-03T19:04:57.000Z",
+      "mustRead": false,
+      "brief": [
+        "datasette-graphql 3.1a0 updates the plugin that provides an automatic GraphQL API for SQLite databases.",
+        "GraphQL queries now run as the signed-in actor, using either a cookie or an API token, for authenticated instances and tables.",
+        "GraphiQL now targets the correct endpoint with a Datasette base_url, including in Datasette Lite."
+      ]
+    },
+    {
+      "id": "blog-gcloud-whats-new-with-google-data-cloud",
+      "headline": "BigQuery adds GA document parsing, semantic chunking and structured AI.AGG outputs",
+      "originalTitle": "What’s new with Google Data Cloud",
+      "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
+      "source": "blog",
+      "sourceLabel": "Google Cloud",
+      "kind": "release",
+      "readMinutes": 31,
+      "topic": "data",
+      "score": 6,
+      "relevance": 2,
+      "whyRead": "The update makes document parsing and chunking functions generally available, and adds custom structured outputs and token-based cost controls to AI.AGG. These features bring document processing and model-backed operations into standard BigQuery workflows.",
+      "publishedAt": "2026-12-03T17:00:00.000Z",
+      "mustRead": false,
+      "author": "The Google Cloud Data Analytics, BI, and Database teams",
+      "brief": [
+        "BigQuery document intelligence functions AI.PARSE_DOCUMENT and AI.CHUNK_DOCUMENT are now generally available.",
+        "They parse complex PDFs into structured JSON and split text into coherent chunks that can be combined with AI.EMBED and AI.SEARCH.",
+        "Joining unstructured documents with structured tables in SQL gives engineers a route to query both kinds of data together."
+      ],
+      "diagram": {
+        "caption": "BigQuery functions process PDF content for semantic search alongside structured data.",
+        "nodes": [
+          {
+            "id": "parse",
+            "label": "AI.PARSE_DOCUMENT"
+          },
+          {
+            "id": "chunk",
+            "label": "AI.CHUNK_DOCUMENT"
+          },
+          {
+            "id": "embed",
+            "label": "AI.EMBED"
+          },
+          {
+            "id": "search",
+            "label": "AI.SEARCH"
+          }
+        ],
+        "edges": [
+          {
+            "from": "parse",
+            "to": "chunk",
+            "label": "parsed text"
+          },
+          {
+            "from": "chunk",
+            "to": "embed",
+            "label": "text chunks"
+          },
+          {
+            "from": "embed",
+            "to": "search",
+            "label": "embeddings"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blog-lwn-1110634",
+      "headline": "Linux 5.10 and 5.15 reach end of life with thousands of unfixed CVEs",
+      "originalTitle": "Final 5.x stable kernels",
+      "url": "https://lwn.net/Articles/1110634/",
+      "source": "blog",
+      "sourceLabel": "LWN.net",
+      "kind": "release",
+      "readMinutes": 6,
+      "topic": "systems",
+      "score": 6,
+      "relevance": 2,
+      "whyRead": "The final 5.10 and 5.15 stable releases are out, with 2,366 and 2,264 unfixed CVEs reported in their trees. Operators still on these kernels should plan a move to a newer series.",
+      "publishedAt": "2026-12-01T13:25:49.000Z",
+      "mustRead": false,
+      "author": "jzb",
+      "brief": [
+        "Linux 5.10.276 and 5.15.227 are the final releases for their kernel series, which have reached end of life.",
+        "The excerpt reports 2,366 unfixed CVEs in 5.10.276 and 2,264 in 5.15.227, with those totals expected to grow.",
+        "Engineers maintaining systems on these kernels are advised to move to a newer kernel series."
+      ]
+    },
+    {
+      "id": "blog-simonwillison-datasette-2",
+      "headline": "Datasette 1.0a46 adds large CSV imports and incoming relationship views",
+      "originalTitle": "datasette 1.0a46",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "source": "blog",
+      "sourceLabel": "Simon Willison",
+      "kind": "release",
+      "topic": "data",
+      "score": 6,
+      "relevance": 2,
+      "whyRead": "The alpha adds large CSV imports and displays incoming many-to-one foreign-key rows on record pages. These features improve data loading and navigation for teams using Datasette to inspect relational datasets.",
+      "publishedAt": "2026-12-01T23:08:10.000Z",
+      "mustRead": false,
+      "brief": [
+        "Datasette 1.0a46 is an alpha release of the open-source tool for exploring and publishing data.",
+        "It adds large CSV imports and shows incoming many-to-one foreign-key rows on row pages.",
+        "These additions help engineers load larger datasets and inspect related records within Datasette."
+      ]
+    },
+    {
+      "id": "blog-postgres-weekly-676",
+      "headline": "minipg runs Postgres 18 from a single executable without Docker",
+      "originalTitle": "What if Postgres worked more like SQLite?",
+      "url": "https://postgresweekly.com/issues/676",
+      "source": "blog",
+      "sourceLabel": "Postgres Weekly",
+      "kind": "tool",
+      "readMinutes": 4,
+      "topic": "data",
+      "score": 6,
+      "relevance": 2,
+      "whyRead": "minipg runs Postgres 18 on demand against a folder, and its browser demo runs the database in a VM. The single-executable approach is relevant to engineers exploring simpler local database workflows, though the project is experimental.",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "mustRead": false,
+      "brief": [
+        "minipg is an experimental single executable that runs Postgres 18 for local, single-user use.",
+        "It runs on demand against a folder containing data and configuration, without requiring Docker.",
+        "It offers engineers a way to use real Postgres in a lightweight local workflow, closer to SQLite's usage model."
+      ]
+    },
+    {
+      "id": "blog-gcloud-network-services-monitoring-gke-network-diagnostics",
+      "headline": "Google Cloud previews app-aware network diagnostics for GKE",
+      "originalTitle": "Bridge app-to-network diagnostics with Network Services Monitoring",
+      "url": "https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics/",
+      "source": "blog",
+      "sourceLabel": "Google Cloud",
+      "kind": "release",
+      "readMinutes": 3,
+      "topic": "infra",
+      "score": 6,
+      "relevance": 2,
+      "whyRead": "Network Services Monitoring adds layer 4 telemetry with application context, one-hop service dependencies, and network-flow views for GKE ambient networking. Shared signals could help service, network, and SRE teams narrow down timeouts and performance issues.",
+      "publishedAt": "2026-12-01T17:00:00.000Z",
+      "mustRead": false,
+      "author": "Mary Colley",
+      "image": "/covers/2026-12-06/blog-gcloud-network-services-monitoring-gke-network-diagnostics.webp",
+      "brief": [
+        "Network Services Monitoring is a preview for GKE ambient networking that visualizes Layer 4 telemetry with application context.",
+        "It uses data-plane-generated context to show one-hop service dependencies and network metrics without agents, code changes, or SDKs.",
+        "A shared view of services and network flows helps engineers and network teams troubleshoot performance and reliability issues together."
+      ],
+      "diagram": {
+        "caption": "GKE telemetry and App Hub context feed service monitoring and flow investigation.",
+        "nodes": [
+          {
+            "id": "gke",
+            "label": "GKE"
+          },
+          {
+            "id": "monitoring",
+            "label": "Network Services Monitoring"
+          },
+          {
+            "id": "app-hub",
+            "label": "App Hub"
+          },
+          {
+            "id": "flow-logs",
+            "label": "VPC Flow Logs"
+          },
+          {
+            "id": "flow-analyzer",
+            "label": "Flow Analyzer"
+          }
+        ],
+        "edges": [
+          {
+            "from": "gke",
+            "to": "monitoring",
+            "label": "L4 telemetry"
+          },
+          {
+            "from": "app-hub",
+            "to": "monitoring",
+            "label": "app context"
+          },
+          {
+            "from": "monitoring",
+            "to": "flow-logs",
+            "label": "filtered query"
+          },
+          {
+            "from": "flow-logs",
+            "to": "flow-analyzer",
+            "label": "drill-down"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blog-infoq-utm-campaign-infoq-content-utm-source-infoq-utm-medium-feed-utm-term-global",
+      "headline": "Microsoft makes Foundry Local and GitHub Enterprise Local generally available",
+      "originalTitle": "Datadog State of Java Report",
+      "url": "https://www.infoq.com/news/2026/12/datadog-java-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "blog",
+      "sourceLabel": "InfoQ",
+      "kind": "release",
+      "readMinutes": 4,
+      "topic": "infra",
+      "score": 6,
+      "relevance": 2,
+      "whyRead": "Microsoft made Foundry Local, confidential VMs, and GitHub Enterprise Local generally available on Azure Local, with an agent service and other components in preview. The release adds on-premises options for teams operating local AI and software platforms.",
+      "publishedAt": "2026-12-02T16:00:00.000Z",
+      "mustRead": false,
+      "author": "Ben Evans",
+      "brief": [
+        "Datadog’s State of Java report analyzes directly observed Java usage among its customers.",
+        "It finds 80% of services run Java 17 or later, over 80% run in containers, and average p99 latency falls from Java 8 to Java 21.",
+        "For engineers, the observed latency trend can inform Java upgrade decisions; the report identifies garbage collection as one possible factor."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "blog-airbnb",
+      "label": "Airbnb Engineering",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-aws-arch",
+      "label": "AWS Architecture",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-aws-ml",
+      "label": "AWS Machine Learning",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "id": "blog-bair",
+      "label": "Berkeley AI Research",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "id": "blog-bleepingcomputer",
+      "label": "BleepingComputer",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "id": "blog-brendangregg",
+      "label": "Brendan Gregg",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-brooker",
+      "label": "Marc Brooker",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-bytebytego",
+      "label": "ByteByteGo",
+      "status": "ok",
+      "count": 7
+    },
+    {
+      "id": "blog-chip-huyen",
+      "label": "Chip Huyen",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-chipsandcheese",
+      "label": "Chips and Cheese",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-cloudflare",
+      "label": "Cloudflare Blog",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "id": "blog-deepmind",
+      "label": "Google DeepMind",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "id": "blog-discord",
+      "label": "Discord Engineering",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-dropbox",
+      "label": "Dropbox Tech",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-duckdb",
+      "label": "DuckDB",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "id": "blog-eugene-yan",
+      "label": "Eugene Yan",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-figma",
+      "label": "Figma Engineering",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "id": "blog-fly",
+      "label": "Fly.io",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-gcloud",
+      "label": "Google Cloud",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "id": "blog-github-eng",
+      "label": "GitHub Engineering",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "id": "blog-github-security",
+      "label": "GitHub Security",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "id": "blog-go-blog",
+      "label": "Go Blog",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-google-research",
+      "label": "Google Research",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "id": "blog-hamel",
+      "label": "Hamel Husain",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-highscalability",
+      "label": "High Scalability",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-huggingface",
+      "label": "Hugging Face",
+      "status": "ok",
+      "count": 11
+    },
+    {
+      "id": "blog-import-ai",
+      "label": "Import AI",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-infoq",
+      "label": "InfoQ",
+      "status": "ok",
+      "count": 15
+    },
+    {
+      "id": "blog-interconnects",
+      "label": "Interconnects",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "id": "blog-janestreet",
+      "label": "Jane Street Tech",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-jvns",
+      "label": "Julia Evans",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-karpathy",
+      "label": "Andrej Karpathy",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-krebs",
+      "label": "Krebs on Security",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-kubernetes",
+      "label": "Kubernetes",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-latent-space",
+      "label": "Latent Space",
+      "status": "ok",
+      "count": 13
+    },
+    {
+      "id": "blog-lethain",
+      "label": "Will Larson",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-lilianweng",
+      "label": "Lilian Weng",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-lobsters-security",
+      "label": "Lobsters (security)",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "id": "blog-lobsters-tags",
+      "label": "Lobsters (AI, distributed, performance)",
+      "status": "ok",
+      "count": 16
+    },
+    {
+      "id": "blog-lucumr",
+      "label": "Armin Ronacher",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-lwn",
+      "label": "LWN.net",
+      "status": "ok",
+      "count": 15
+    },
+    {
+      "id": "blog-martinfowler",
+      "label": "Martin Fowler",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-meta-eng",
+      "label": "Engineering at Meta",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "id": "blog-mozilla-hacks",
+      "label": "Mozilla Hacks",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-msr",
+      "label": "Microsoft Research",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-msrc",
+      "label": "Microsoft Security Response Center",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-murat",
+      "label": "Metadata (Murat Demirbas)",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-netflix",
+      "label": "Netflix TechBlog",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-nvidia-dev",
+      "label": "NVIDIA Technical Blog",
+      "status": "ok",
+      "count": 13
+    },
+    {
+      "id": "blog-oldnewthing",
+      "label": "The Old New Thing",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "id": "blog-openai",
+      "label": "OpenAI",
+      "status": "ok",
+      "count": 17
+    },
+    {
+      "id": "blog-pinterest-eng",
+      "label": "Pinterest Engineering",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-planetscale",
+      "label": "PlanetScale",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-portswigger",
+      "label": "PortSwigger Research",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "id": "blog-postgres-weekly",
+      "label": "Postgres Weekly",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-pragmatic",
+      "label": "The Pragmatic Engineer",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "id": "blog-projectzero",
+      "label": "Google Project Zero",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-pytorch",
+      "label": "PyTorch",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "id": "blog-raschka",
+      "label": "Sebastian Raschka",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-rust-blog",
+      "label": "Rust Blog",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-semianalysis",
+      "label": "SemiAnalysis",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-shopify-eng",
+      "label": "Shopify Engineering",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "id": "blog-simonwillison",
+      "label": "Simon Willison",
+      "status": "ok",
+      "count": 21
+    },
+    {
+      "id": "blog-slack-eng",
+      "label": "Slack Engineering",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-socket",
+      "label": "Socket",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "id": "blog-stripe",
+      "label": "Stripe Engineering",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "id": "blog-therecord",
+      "label": "The Record",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "id": "blog-trailofbits",
+      "label": "Trail of Bits",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-unit42",
+      "label": "Unit 42",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "id": "blog-v8",
+      "label": "V8",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-webkit",
+      "label": "WebKit",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-wiz",
+      "label": "Wiz",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "id": "github",
+      "label": "GitHub (new repositories)",
+      "status": "ok",
+      "count": 30
+    },
+    {
+      "id": "hf-models",
+      "label": "Hugging Face trending models",
+      "status": "ok",
+      "count": 24
+    },
+    {
+      "id": "hf-papers",
+      "label": "Hugging Face Daily Papers",
+      "status": "ok",
+      "count": 24
+    },
+    {
+      "id": "hn",
+      "label": "Hacker News",
+      "status": "ok",
+      "count": 127
+    },
+    {
+      "id": "hn-search",
+      "label": "Hacker News (AI and systems search)",
+      "status": "ok",
+      "count": 53
+    },
+    {
+      "id": "lobsters",
+      "label": "Lobsters",
+      "status": "ok",
+      "count": 25
+    },
+    {
+      "id": "release-claude-code",
+      "label": "Claude Code releases",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "release-langgraph",
+      "label": "LangGraph releases",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "release-llama-cpp",
+      "label": "llama.cpp releases",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "release-mcp-spec",
+      "label": "Model Context Protocol releases",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "release-ollama",
+      "label": "Ollama releases",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "release-openai-agents",
+      "label": "OpenAI Agents SDK releases",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "release-sglang",
+      "label": "SGLang releases",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "release-tensorrt-llm",
+      "label": "TensorRT-LLM releases",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "release-transformers",
+      "label": "Transformers releases",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "id": "release-vllm",
+      "label": "vLLM releases",
+      "status": "empty",
+      "count": 0
+    }
+  ]
+}
