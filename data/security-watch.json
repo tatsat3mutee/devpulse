@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-05T00:10:37.487Z",
+  "updatedAt": "2026-12-08T05:25:52.581Z",
   "kev": [
+    {
+      "cve": "CVE-2026-145693",
+      "vendor": "Microsoft",
+      "product": "Exchange Server",
+      "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+      "dateAdded": "2026-12-07",
+      "dueDate": "2026-12-10",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
+    },
     {
       "cve": "CVE-2026-80326",
       "vendor": "Ping Identity",
@@ -390,19 +400,27 @@
       "dueDate": "2026-11-13",
       "ransomware": false,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116606"
-    },
-    {
-      "cve": "CVE-2026-111793",
-      "vendor": "Openwave Messaging Limited",
-      "product": "Webtop Media Transcoder",
-      "name": "Openwave Messaging Limited Webtop Media Transcoder Incorrect Resource Transfer Between Spheres Vulnerability",
-      "dateAdded": "2026-11-10",
-      "dueDate": "2026-11-24",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111793"
     }
   ],
   "advisories": [
+    {
+      "id": "GHSA-h9jm-vfr6-ppcp",
+      "cve": "CVE-2026-64854",
+      "summary": "Versity Gateway: Pre-auth LDAP filter injection via access-key-id allows blind extraction of user secret keys",
+      "ecosystem": "go",
+      "packageName": "github.com/versity/versitygw",
+      "publishedAt": "2026-12-07T22:48:48.000Z",
+      "url": "https://github.com/advisories/GHSA-h9jm-vfr6-ppcp"
+    },
+    {
+      "id": "GHSA-rh46-vc3j-w2w3",
+      "cve": "CVE-2026-104088",
+      "summary": "OpenBao - Internal Operation Dispatching Leads to Token Creation",
+      "ecosystem": "go",
+      "packageName": "github.com/openbao/openbao",
+      "publishedAt": "2026-12-07T20:15:04.000Z",
+      "url": "https://github.com/advisories/GHSA-rh46-vc3j-w2w3"
+    },
     {
       "id": "GHSA-vm84-8c4p-64hx",
       "cve": "CVE-2026-68548",
@@ -447,69 +465,6 @@
       "packageName": "websocket-driver",
       "publishedAt": "2026-12-01T18:20:33.000Z",
       "url": "https://github.com/advisories/GHSA-v36f-rjg3-3v46"
-    },
-    {
-      "id": "GHSA-ghv9-86vm-4v8m",
-      "cve": "CVE-2026-137199",
-      "summary": "cross-spawn: Command injection on Windows when spawning batch files",
-      "ecosystem": "npm",
-      "packageName": "cross-spawn",
-      "publishedAt": "2026-12-01T02:58:48.000Z",
-      "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m"
-    },
-    {
-      "id": "GHSA-7c2r-jhm9-43vf",
-      "cve": "CVE-2026-135388",
-      "summary": "Pion DTLS: DTLS handshake signature scheme confusion allows peer impersonation",
-      "ecosystem": "go",
-      "packageName": "github.com/pion/dtls/v3",
-      "publishedAt": "2026-11-30T21:51:12.000Z",
-      "url": "https://github.com/advisories/GHSA-7c2r-jhm9-43vf"
-    },
-    {
-      "id": "GHSA-3r7g-mq96-7hhc",
-      "cve": "CVE-2026-134019",
-      "summary": "PyTables: Remote code execution via auto-unpickled HDF5 attributes",
-      "ecosystem": "pip",
-      "packageName": "tables",
-      "publishedAt": "2026-11-30T21:47:58.000Z",
-      "url": "https://github.com/advisories/GHSA-3r7g-mq96-7hhc"
-    },
-    {
-      "id": "GHSA-cp55-wmv6-wxpp",
-      "cve": "CVE-2026-94567",
-      "summary": "NukeViet CMS: Stored XSS via internal DTD entities in SVG uploads",
-      "ecosystem": "composer",
-      "packageName": "nukeviet/nukeviet",
-      "publishedAt": "2026-11-30T21:03:40.000Z",
-      "url": "https://github.com/advisories/GHSA-cp55-wmv6-wxpp"
-    },
-    {
-      "id": "GHSA-f8rf-rcrx-h6r9",
-      "cve": "CVE-2026-137189",
-      "summary": "Jupyter MCP Server: Host-header spoof bypasses the CVE-2026-77359/GHSA-9x8x-crjq-g64h fix",
-      "ecosystem": "pip",
-      "packageName": "jupyter-mcp-server",
-      "publishedAt": "2026-11-30T20:39:44.000Z",
-      "url": "https://github.com/advisories/GHSA-f8rf-rcrx-h6r9"
-    },
-    {
-      "id": "GHSA-662q-v5rm-78gm",
-      "cve": "CVE-2026-94565",
-      "summary": "NukeViet CMS: Unauthenticated Stored XSS in the Contact Module",
-      "ecosystem": "composer",
-      "packageName": "nukeviet/nukeviet",
-      "publishedAt": "2026-11-30T20:33:42.000Z",
-      "url": "https://github.com/advisories/GHSA-662q-v5rm-78gm"
-    },
-    {
-      "id": "GHSA-vx8c-f5hh-c8pf",
-      "cve": "CVE-2026-137182",
-      "summary": "Tinyauth: Nginx authentication bypass via spoofed X-Original-URL header",
-      "ecosystem": "go",
-      "packageName": "github.com/tinyauthapp/tinyauth",
-      "publishedAt": "2026-11-30T18:03:20.000Z",
-      "url": "https://github.com/advisories/GHSA-vx8c-f5hh-c8pf"
     }
   ]
 }
