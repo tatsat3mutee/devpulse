@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T05:25:52.581Z",
+  "updatedAt": "2026-12-09T02:54:53.677Z",
   "kev": [
     {
       "cve": "CVE-2026-145693",
@@ -404,6 +404,24 @@
   ],
   "advisories": [
     {
+      "id": "GHSA-qmhq-mh7j-xr7c",
+      "cve": "CVE-2026-126837",
+      "summary": "MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain",
+      "ecosystem": "npm",
+      "packageName": "mongodb",
+      "publishedAt": "2026-12-08T23:20:41.000Z",
+      "url": "https://github.com/advisories/GHSA-qmhq-mh7j-xr7c"
+    },
+    {
+      "id": "GHSA-2grc-qr7q-6m36",
+      "cve": "CVE-2026-82401",
+      "summary": "Gogs: Arbitrary file write via git diff --output argument injection in DiffBinary",
+      "ecosystem": "go",
+      "packageName": "gogs.io/gogs",
+      "publishedAt": "2026-12-08T19:30:28.000Z",
+      "url": "https://github.com/advisories/GHSA-2grc-qr7q-6m36"
+    },
+    {
       "id": "GHSA-h9jm-vfr6-ppcp",
       "cve": "CVE-2026-64854",
       "summary": "Versity Gateway: Pre-auth LDAP filter injection via access-key-id allows blind extraction of user secret keys",
@@ -447,24 +465,6 @@
       "packageName": "github.com/pion/dtls/v2",
       "publishedAt": "2026-12-03T01:50:44.000Z",
       "url": "https://github.com/advisories/GHSA-hhpj-h56m-9f2p"
-    },
-    {
-      "id": "GHSA-pf93-24xc-xgxc",
-      "cve": "CVE-2026-140016",
-      "summary": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
-      "ecosystem": "rubygems",
-      "packageName": "websocket-driver",
-      "publishedAt": "2026-12-01T18:21:15.000Z",
-      "url": "https://github.com/advisories/GHSA-pf93-24xc-xgxc"
-    },
-    {
-      "id": "GHSA-v36f-rjg3-3v46",
-      "cve": "CVE-2026-140004",
-      "summary": "websocket-driver: Message corruption and denial of service triggered by crafted client message",
-      "ecosystem": "npm",
-      "packageName": "websocket-driver",
-      "publishedAt": "2026-12-01T18:20:33.000Z",
-      "url": "https://github.com/advisories/GHSA-v36f-rjg3-3v46"
     }
   ]
 }
