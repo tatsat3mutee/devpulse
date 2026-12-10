@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-09T02:54:53.677Z",
+  "updatedAt": "2026-12-10T07:06:56.807Z",
   "kev": [
+    {
+      "cve": "CVE-2026-52910",
+      "vendor": "Linux",
+      "product": "Kernel",
+      "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "dateAdded": "2026-12-09",
+      "dueDate": "2026-12-12",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
+    },
+    {
+      "cve": "CVE-2026-23871",
+      "vendor": "Meta Platforms",
+      "product": "WhatsApp",
+      "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "dateAdded": "2026-12-09",
+      "dueDate": "2026-12-23",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
+    },
+    {
+      "cve": "CVE-2026-145717",
+      "vendor": "F5",
+      "product": "BIG-IP APM",
+      "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+      "dateAdded": "2026-12-09",
+      "dueDate": "2026-12-12",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
+    },
+    {
+      "cve": "CVE-2026-144435",
+      "vendor": "F5",
+      "product": "AI Guardrails and Red Team",
+      "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+      "dateAdded": "2026-12-09",
+      "dueDate": "2026-12-23",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
+    },
+    {
+      "cve": "CVE-2026-142748",
+      "vendor": "Microsoft",
+      "product": ".NET Framework",
+      "name": "Microsoft .NET Framework Code Injection Vulnerability",
+      "dateAdded": "2026-12-09",
+      "dueDate": "2026-12-12",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+    },
+    {
+      "cve": "CVE-2026-131530",
+      "vendor": "Cisco",
+      "product": "Secure Email Gateway",
+      "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+      "dateAdded": "2026-12-09",
+      "dueDate": "2026-12-12",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530"
+    },
     {
       "cve": "CVE-2026-145693",
       "vendor": "Microsoft",
@@ -340,69 +400,99 @@
       "dueDate": "2026-12-01",
       "ransomware": false,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115731"
-    },
-    {
-      "cve": "CVE-2026-123039",
-      "vendor": "Check Point",
-      "product": "Multiple Products",
-      "name": "Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability",
-      "dateAdded": "2026-11-13",
-      "dueDate": "2026-11-16",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123039"
-    },
-    {
-      "cve": "CVE-2026-114713",
-      "vendor": "UnrealIRCd",
-      "product": "UnrealIRCd",
-      "name": "UnrealIRCd Improper Neutralization of Delimiters Vulnerability",
-      "dateAdded": "2026-11-13",
-      "dueDate": "2026-11-16",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114713"
-    },
-    {
-      "cve": "CVE-2026-20320",
-      "vendor": "Cisco",
-      "product": "BroadWorks",
-      "name": "Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability",
-      "dateAdded": "2026-11-10",
-      "dueDate": "2026-11-24",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20320"
-    },
-    {
-      "cve": "CVE-2026-125350",
-      "vendor": "Google",
-      "product": "Chromium",
-      "name": "Google Chromium Use-After-Free Vulnerability",
-      "dateAdded": "2026-11-10",
-      "dueDate": "2026-11-24",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125350"
-    },
-    {
-      "cve": "CVE-2026-124194",
-      "vendor": "Microsoft",
-      "product": "Office",
-      "name": "Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability",
-      "dateAdded": "2026-11-10",
-      "dueDate": "2026-11-24",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124194"
-    },
-    {
-      "cve": "CVE-2026-116606",
-      "vendor": "Barracuda Networks",
-      "product": "Barracuda Email Security Gateway (ESG)",
-      "name": "Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "dateAdded": "2026-11-10",
-      "dueDate": "2026-11-13",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116606"
     }
   ],
   "advisories": [
+    {
+      "id": "GHSA-hgm3-wq4h-8vvq",
+      "cve": "CVE-2026-129245",
+      "summary": "GeoServer: Unauthenticated remote command execution via WFS stored query chain",
+      "ecosystem": "maven",
+      "packageName": "org.geoserver:gs-main",
+      "publishedAt": "2026-12-09T23:01:05.000Z",
+      "url": "https://github.com/advisories/GHSA-hgm3-wq4h-8vvq"
+    },
+    {
+      "id": "GHSA-7h2h-f5h3-mjg5",
+      "cve": "CVE-2026-129311",
+      "summary": "Enclave: Sandbox escape through host-realm functions behind the membrane in @enclave-vm/core",
+      "ecosystem": "npm",
+      "packageName": "@enclave-vm/core",
+      "publishedAt": "2026-12-09T22:54:18.000Z",
+      "url": "https://github.com/advisories/GHSA-7h2h-f5h3-mjg5"
+    },
+    {
+      "id": "GHSA-m9x7-h9px-p447",
+      "cve": "CVE-2026-95856",
+      "summary": "CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner",
+      "ecosystem": "npm",
+      "packageName": "@circleci/mcp-server-circleci",
+      "publishedAt": "2026-12-09T22:41:41.000Z",
+      "url": "https://github.com/advisories/GHSA-m9x7-h9px-p447"
+    },
+    {
+      "id": "GHSA-jwj7-74jh-p5c4",
+      "cve": "CVE-2026-95855",
+      "summary": "CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT",
+      "ecosystem": "npm",
+      "packageName": "@circleci/mcp-server-circleci",
+      "publishedAt": "2026-12-09T22:41:15.000Z",
+      "url": "https://github.com/advisories/GHSA-jwj7-74jh-p5c4"
+    },
+    {
+      "id": "GHSA-45f2-5q3r-xgg6",
+      "cve": "CVE-2026-110796",
+      "summary": "ZITADEL: Unauthenticated account takeover via passkey enrollment on Login V1 and Login V2",
+      "ecosystem": "go",
+      "packageName": "github.com/zitadel/zitadel",
+      "publishedAt": "2026-12-09T19:50:49.000Z",
+      "url": "https://github.com/advisories/GHSA-45f2-5q3r-xgg6"
+    },
+    {
+      "id": "GHSA-738m-7888-jfv8",
+      "cve": "CVE-2026-110801",
+      "summary": "ZITADEL: Unauthenticated Account Pre-Hijacking via Forged External Identity Provider Callback in Login V1",
+      "ecosystem": "go",
+      "packageName": "github.com/zitadel/zitadel",
+      "publishedAt": "2026-12-09T19:50:36.000Z",
+      "url": "https://github.com/advisories/GHSA-738m-7888-jfv8"
+    },
+    {
+      "id": "GHSA-r2vf-x7cg-3g52",
+      "cve": "CVE-2026-103934",
+      "summary": "Enclave: Protection Mechanism Failure in @enclave-vm/core",
+      "ecosystem": "npm",
+      "packageName": "@enclave-vm/core",
+      "publishedAt": "2026-12-09T19:38:10.000Z",
+      "url": "https://github.com/advisories/GHSA-r2vf-x7cg-3g52"
+    },
+    {
+      "id": "GHSA-6mpw-63xj-mghh",
+      "cve": "CVE-2026-85283",
+      "summary": "Enclave: Sandbox Escape - return-value sanitizer leaks host callback via Proxy .map()",
+      "ecosystem": "npm",
+      "packageName": "enclave-vm",
+      "publishedAt": "2026-12-09T19:28:04.000Z",
+      "url": "https://github.com/advisories/GHSA-6mpw-63xj-mghh"
+    },
+    {
+      "id": "GHSA-grmc-r8vw-226r",
+      "cve": "CVE-2026-85282",
+      "summary": "Enclave: Sandbox Escape - callTool().then() leaks unwrapped host Promise",
+      "ecosystem": "npm",
+      "packageName": "enclave-vm",
+      "publishedAt": "2026-12-09T19:27:28.000Z",
+      "url": "https://github.com/advisories/GHSA-grmc-r8vw-226r"
+    },
+    {
+      "id": "GHSA-hw87-7mx2-47cw",
+      "cve": "CVE-2024-35233",
+      "summary": "GeoServer: ImageMosaic Remote Code Execution vulnerability via file upload",
+      "ecosystem": "maven",
+      "packageName": "org.geoserver:gs-restconfig",
+      "publishedAt": "2026-12-09T19:22:31.000Z",
+      "url": "https://github.com/advisories/GHSA-hw87-7mx2-47cw"
+    },
     {
       "id": "GHSA-qmhq-mh7j-xr7c",
       "cve": "CVE-2026-126837",
@@ -456,15 +546,6 @@
       "packageName": "github.com/getfider/fider",
       "publishedAt": "2026-12-03T17:24:13.000Z",
       "url": "https://github.com/advisories/GHSA-vxjw-gv4f-vq58"
-    },
-    {
-      "id": "GHSA-hhpj-h56m-9f2p",
-      "cve": "CVE-2026-135389",
-      "summary": "Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching",
-      "ecosystem": "go",
-      "packageName": "github.com/pion/dtls/v2",
-      "publishedAt": "2026-12-03T01:50:44.000Z",
-      "url": "https://github.com/advisories/GHSA-hhpj-h56m-9f2p"
     }
   ]
 }
