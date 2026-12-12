@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-11T00:40:18.496Z",
+  "updatedAt": "2026-12-12T08:26:29.339Z",
   "kev": [
+    {
+      "cve": "CVE-2026-140097",
+      "vendor": "Vite",
+      "product": "Vite",
+      "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+      "dateAdded": "2026-12-11",
+      "dueDate": "2026-12-14",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+    },
     {
       "cve": "CVE-2026-147577",
       "vendor": "Fortinet",
@@ -390,19 +400,43 @@
       "dueDate": "2026-11-23",
       "ransomware": false,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-42884"
-    },
-    {
-      "cve": "CVE-2026-90817",
-      "vendor": "Vanderbilt University",
-      "product": "Research Electronic Data Capture (REDCap)",
-      "name": "Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability",
-      "dateAdded": "2026-11-18",
-      "dueDate": "2026-11-21",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90817"
     }
   ],
   "advisories": [
+    {
+      "id": "GHSA-hmvv-g278-4x95",
+      "summary": "Convex-dev/auth: Account takeover via verification-code brute force",
+      "ecosystem": "npm",
+      "packageName": "@convex-dev/auth",
+      "publishedAt": "2026-12-12T00:16:36.000Z",
+      "url": "https://github.com/advisories/GHSA-hmvv-g278-4x95"
+    },
+    {
+      "id": "GHSA-xgmw-vgg5-rr4v",
+      "summary": "Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability",
+      "ecosystem": "nuget",
+      "packageName": "Microsoft.NETCore.App.Runtime.win-arm64",
+      "publishedAt": "2026-12-11T22:35:41.000Z",
+      "url": "https://github.com/advisories/GHSA-xgmw-vgg5-rr4v"
+    },
+    {
+      "id": "GHSA-4jrm-58g5-fxfv",
+      "cve": "CVE-2026-135352",
+      "summary": "MsQuic use-after-free in NEWCONNECTIONID processing allows remote code execution",
+      "ecosystem": "nuget",
+      "packageName": "microsoft.native.quic.msquic.schannel",
+      "publishedAt": "2026-12-11T22:35:09.000Z",
+      "url": "https://github.com/advisories/GHSA-4jrm-58g5-fxfv"
+    },
+    {
+      "id": "GHSA-xv5j-cwgj-22r4",
+      "cve": "CVE-2026-95858",
+      "summary": "CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass)",
+      "ecosystem": "npm",
+      "packageName": "@circleci/mcp-server-circleci",
+      "publishedAt": "2026-12-11T22:26:20.000Z",
+      "url": "https://github.com/advisories/GHSA-xv5j-cwgj-22r4"
+    },
     {
       "id": "GHSA-r7g8-78wq-m666",
       "cve": "CVE-2026-63631",
@@ -539,6 +573,14 @@
       "url": "https://github.com/advisories/GHSA-2grc-qr7q-6m36"
     },
     {
+      "id": "GHSA-g4r6-w5jw-q3j6",
+      "summary": "Duplicate Advisory: Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability",
+      "ecosystem": "nuget",
+      "packageName": "microsoft.native.quic.msquic.schannel",
+      "publishedAt": "2026-12-08T18:37:29.000Z",
+      "url": "https://github.com/advisories/GHSA-g4r6-w5jw-q3j6"
+    },
+    {
       "id": "GHSA-h9jm-vfr6-ppcp",
       "cve": "CVE-2026-64854",
       "summary": "Versity Gateway: Pre-auth LDAP filter injection via access-key-id allows blind extraction of user secret keys",
@@ -555,15 +597,6 @@
       "packageName": "github.com/openbao/openbao",
       "publishedAt": "2026-12-07T20:15:04.000Z",
       "url": "https://github.com/advisories/GHSA-rh46-vc3j-w2w3"
-    },
-    {
-      "id": "GHSA-vm84-8c4p-64hx",
-      "cve": "CVE-2026-68548",
-      "summary": "Algernon: Authorization bypass on case-insensitive filesystems",
-      "ecosystem": "go",
-      "packageName": "github.com/xyproto/algernon",
-      "publishedAt": "2026-12-04T21:14:58.000Z",
-      "url": "https://github.com/advisories/GHSA-vm84-8c4p-64hx"
     }
   ]
 }
