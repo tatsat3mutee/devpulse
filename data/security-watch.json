@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T08:26:29.339Z",
+  "updatedAt": "2026-12-14T23:25:45.590Z",
   "kev": [
     {
       "cve": "CVE-2026-140097",
@@ -404,6 +404,22 @@
   ],
   "advisories": [
     {
+      "id": "GHSA-v5f6-vr9p-5pr6",
+      "summary": "Convex Auth v1: Account takeover with phone sign-in",
+      "ecosystem": "npm",
+      "packageName": "@convex-dev/auth",
+      "publishedAt": "2026-12-14T16:22:22.000Z",
+      "url": "https://github.com/advisories/GHSA-v5f6-vr9p-5pr6"
+    },
+    {
+      "id": "GHSA-8294-qrgq-r2pw",
+      "summary": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
+      "ecosystem": "npm",
+      "packageName": "@convex-dev/auth",
+      "publishedAt": "2026-12-14T16:20:54.000Z",
+      "url": "https://github.com/advisories/GHSA-8294-qrgq-r2pw"
+    },
+    {
       "id": "GHSA-hmvv-g278-4x95",
       "summary": "Convex-dev/auth: Account takeover via verification-code brute force",
       "ecosystem": "npm",
@@ -579,24 +595,6 @@
       "packageName": "microsoft.native.quic.msquic.schannel",
       "publishedAt": "2026-12-08T18:37:29.000Z",
       "url": "https://github.com/advisories/GHSA-g4r6-w5jw-q3j6"
-    },
-    {
-      "id": "GHSA-h9jm-vfr6-ppcp",
-      "cve": "CVE-2026-64854",
-      "summary": "Versity Gateway: Pre-auth LDAP filter injection via access-key-id allows blind extraction of user secret keys",
-      "ecosystem": "go",
-      "packageName": "github.com/versity/versitygw",
-      "publishedAt": "2026-12-07T22:48:48.000Z",
-      "url": "https://github.com/advisories/GHSA-h9jm-vfr6-ppcp"
-    },
-    {
-      "id": "GHSA-rh46-vc3j-w2w3",
-      "cve": "CVE-2026-104088",
-      "summary": "OpenBao - Internal Operation Dispatching Leads to Token Creation",
-      "ecosystem": "go",
-      "packageName": "github.com/openbao/openbao",
-      "publishedAt": "2026-12-07T20:15:04.000Z",
-      "url": "https://github.com/advisories/GHSA-rh46-vc3j-w2w3"
     }
   ]
 }
