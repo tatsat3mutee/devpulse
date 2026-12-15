@@ -1,0 +1,3401 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T19:50:05.929Z",
+  "model": "openai/gpt-6-luna",
+  "candidateCount": 319,
+  "collectedCount": 526,
+  "radar": {
+    "models": [
+      {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "task": "image-text-to-text",
+        "library": "transformers",
+        "likes": 2742,
+        "downloads": 22018,
+        "createdAt": "2026-12-12T15:40:56.000Z"
+      },
+      {
+        "id": "Qwen/Qwen4-35B-A3B",
+        "task": "image-text-to-text",
+        "library": "transformers",
+        "likes": 9866,
+        "downloads": 331870,
+        "createdAt": "2026-12-03T02:45:46.000Z"
+      },
+      {
+        "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "task": "image-text-to-text",
+        "library": "gguf",
+        "likes": 3790,
+        "downloads": 12116254,
+        "createdAt": "2026-12-04T06:23:33.000Z"
+      },
+      {
+        "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "task": "image-text-to-text",
+        "library": "gguf",
+        "likes": 2241,
+        "downloads": 4766974,
+        "createdAt": "2026-12-05T18:27:15.000Z"
+      },
+      {
+        "id": "unsloth/Qwen4-35B-A3B-GGUF",
+        "task": "image-text-to-text",
+        "likes": 3980,
+        "downloads": 31858394,
+        "createdAt": "2026-12-03T04:11:31.000Z"
+      },
+      {
+        "id": "Nanbeige/Nanbeige4.3-3B",
+        "task": "text-generation",
+        "library": "transformers",
+        "likes": 1555,
+        "downloads": 14787,
+        "createdAt": "2026-12-08T01:40:01.000Z"
+      },
+      {
+        "id": "ukisai/Swift-Qwen4-35B-A3B",
+        "task": "image-text-to-text",
+        "library": "transformers",
+        "likes": 535,
+        "downloads": 4050,
+        "createdAt": "2026-12-07T18:55:29.000Z"
+      },
+      {
+        "id": "CohereLabs/cohere-transcribe-2.0",
+        "task": "automatic-speech-recognition",
+        "library": "transformers",
+        "likes": 1073,
+        "downloads": 33259,
+        "createdAt": "2026-12-04T16:26:20.000Z"
+      },
+      {
+        "id": "thinkingmachines/Inkling-2-Mini-Base",
+        "task": "image-text-to-text",
+        "library": "transformers",
+        "likes": 413,
+        "downloads": 5783,
+        "createdAt": "2026-12-09T21:59:57.000Z"
+      },
+      {
+        "id": "Cloudflare/clef-2",
+        "task": "image-text-to-text",
+        "library": "transformers",
+        "likes": 372,
+        "downloads": 2170,
+        "createdAt": "2026-12-08T22:06:42.000Z"
+      },
+      {
+        "id": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+        "task": "image-text-to-text",
+        "likes": 559,
+        "downloads": 1241772,
+        "createdAt": "2026-12-07T23:56:07.000Z"
+      },
+      {
+        "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+        "task": "image-text-to-text",
+        "library": "gguf",
+        "likes": 1275,
+        "downloads": 6740275,
+        "createdAt": "2026-12-04T14:01:48.000Z"
+      },
+      {
+        "id": "BILGEM-AI/Bilge-9B-base",
+        "task": "text-generation",
+        "library": "transformers",
+        "likes": 527,
+        "downloads": 5710,
+        "createdAt": "2026-07-17T13:46:01.000Z"
+      },
+      {
+        "id": "baidu/Unlimited-SVG",
+        "task": "image-text-to-text",
+        "library": "transformers",
+        "likes": 3338,
+        "downloads": 44080,
+        "createdAt": "2026-11-25T03:40:42.000Z"
+      },
+      {
+        "id": "strata-engine/Qwen4-35B-A3B-Strata",
+        "task": "text-generation",
+        "likes": 1108,
+        "downloads": 2022576,
+        "createdAt": "2026-12-04T05:44:10.000Z"
+      },
+      {
+        "id": "thinkingmachines/Inkling-2-Mini",
+        "task": "image-text-to-text",
+        "library": "transformers",
+        "likes": 4478,
+        "downloads": 499565,
+        "createdAt": "2026-11-17T00:26:57.000Z"
+      },
+      {
+        "id": "Amazon-FMR/Ergo",
+        "task": "text-generation",
+        "library": "transformers",
+        "likes": 3215,
+        "downloads": 58692,
+        "createdAt": "2026-11-23T19:59:25.000Z"
+      },
+      {
+        "id": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+        "task": "image-text-to-text",
+        "library": "transformers",
+        "likes": 352,
+        "downloads": 1966,
+        "createdAt": "2026-12-14T12:56:12.000Z"
+      },
+      {
+        "id": "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB",
+        "task": "text-generation",
+        "library": "trellis",
+        "likes": 368,
+        "downloads": 107592,
+        "createdAt": "2026-12-05T06:58:02.000Z"
+      },
+      {
+        "id": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+        "task": "image-text-to-text",
+        "likes": 208,
+        "downloads": 32508,
+        "createdAt": "2026-12-14T13:00:05.000Z"
+      }
+    ],
+    "repos": [
+      {
+        "name": "tiann/iDroid",
+        "description": "Open an app. You're in iOS.",
+        "language": "C++",
+        "stars": 13863,
+        "createdAt": "2026-12-09T12:52:57.000Z"
+      },
+      {
+        "name": "51bodila/all-uncensored-ai",
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+        "language": "Python",
+        "stars": 6967,
+        "createdAt": "2026-12-10T16:25:28.000Z"
+      },
+      {
+        "name": "walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "language": "Python",
+        "stars": 5143,
+        "createdAt": "2026-12-15T00:03:35.000Z"
+      },
+      {
+        "name": "51bodila/quant-trading-math",
+        "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+        "language": "Python",
+        "stars": 3975,
+        "createdAt": "2026-12-09T22:03:13.000Z"
+      },
+      {
+        "name": "Misakago/langcore-live2d-studio",
+        "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+        "language": "TypeScript",
+        "stars": 3426,
+        "createdAt": "2026-12-09T12:17:22.000Z"
+      },
+      {
+        "name": "RitOnchain/awesome-free-ai-apis",
+        "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+        "language": "Python",
+        "stars": 2934,
+        "createdAt": "2026-12-10T15:21:20.000Z"
+      },
+      {
+        "name": "ACE-Music/ACE-Music-V1-Flash",
+        "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+        "language": "Python",
+        "stars": 2656,
+        "createdAt": "2026-12-11T04:21:45.000Z"
+      },
+      {
+        "name": "anomalyco/blood",
+        "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+        "stars": 2033,
+        "createdAt": "2026-12-12T01:26:58.000Z"
+      },
+      {
+        "name": "petergpt/cpp-3d-styles",
+        "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+        "language": "C++",
+        "stars": 1934,
+        "createdAt": "2026-12-11T16:31:45.000Z"
+      },
+      {
+        "name": "anomalyco/tear",
+        "description": "Deterministic simulation and model-based testing. Verify your code.",
+        "language": "TypeScript",
+        "stars": 1885,
+        "createdAt": "2026-12-10T17:27:35.000Z"
+      },
+      {
+        "name": "facebookresearch/universal-brain",
+        "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+        "language": "Jupyter Notebook",
+        "stars": 1670,
+        "createdAt": "2026-12-09T09:17:43.000Z"
+      },
+      {
+        "name": "warpdotdev/open-factory-spec",
+        "description": "Open Factory Spec is an open, declarative specification for building software factories.",
+        "stars": 1392,
+        "createdAt": "2026-12-09T22:12:08.000Z"
+      },
+      {
+        "name": "maobao-ai/banana3-25d-parallax",
+        "description": "Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer & 5 camera presets.",
+        "language": "Python",
+        "stars": 1281,
+        "createdAt": "2026-12-09T16:31:18.000Z"
+      },
+      {
+        "name": "51bodila/awesome-chatgpt-trading",
+        "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+        "language": "Python",
+        "stars": 1112,
+        "createdAt": "2026-12-11T21:31:11.000Z"
+      },
+      {
+        "name": "huami1314/Facet",
+        "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+        "language": "Swift",
+        "stars": 983,
+        "createdAt": "2026-12-12T11:38:12.000Z"
+      },
+      {
+        "name": "lostfnm/hotd0g",
+        "language": "Objective-C",
+        "stars": 981,
+        "createdAt": "2026-12-11T20:58:48.000Z"
+      },
+      {
+        "name": "ShintoKosei/Opusetta",
+        "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+        "language": "Kotlin",
+        "stars": 981,
+        "createdAt": "2026-12-11T22:53:47.000Z"
+      },
+      {
+        "name": "zhenbai123/GPT-code-video-skills",
+        "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+        "language": "Python",
+        "stars": 920,
+        "createdAt": "2026-12-12T08:03:30.000Z"
+      },
+      {
+        "name": "erick-hj010/vpngate-auto-sub",
+        "description": "把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新＋IP 排位＋自动换班",
+        "language": "Python",
+        "stars": 908,
+        "createdAt": "2026-12-09T15:29:28.000Z"
+      },
+      {
+        "name": "Jaksenc/icon-design",
+        "description": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+        "language": "Python",
+        "stars": 870,
+        "createdAt": "2026-12-09T23:07:50.000Z"
+      },
+      {
+        "name": "future-agi/omega",
+        "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+        "language": "TypeScript",
+        "stars": 830,
+        "createdAt": "2026-12-10T07:24:56.000Z"
+      },
+      {
+        "name": "seek0999v2/Polaris",
+        "description": "Free Fortnite companion app for Windows: today's item shop, a map of every chest and NPC, sprites, Infinite odds and patch changes read from the game files. No sign-in needed.",
+        "language": "JavaScript",
+        "stars": 812,
+        "createdAt": "2026-12-10T09:14:48.000Z"
+      },
+      {
+        "name": "cayden970207/nb3-pixel-character-craft",
+        "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+        "language": "Python",
+        "stars": 807,
+        "createdAt": "2026-12-13T03:00:55.000Z"
+      },
+      {
+        "name": "hejingzhouai/geminidock",
+        "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+        "language": "Python",
+        "stars": 799,
+        "createdAt": "2026-12-12T03:51:51.000Z"
+      },
+      {
+        "name": "O2eg/prompt-and-agent-engineering",
+        "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+        "language": "Python",
+        "stars": 760,
+        "createdAt": "2026-12-10T21:52:25.000Z"
+      },
+      {
+        "name": "SamG-Coder/ProcThreeTree",
+        "language": "JavaScript",
+        "stars": 735,
+        "createdAt": "2026-12-11T20:35:36.000Z"
+      },
+      {
+        "name": "saadkamal/opensky",
+        "description": "An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex.",
+        "language": "JavaScript",
+        "stars": 722,
+        "createdAt": "2026-12-14T22:23:08.000Z"
+      },
+      {
+        "name": "lovisdotio/cloud-lab",
+        "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+        "language": "JavaScript",
+        "stars": 719,
+        "createdAt": "2026-12-12T17:49:42.000Z"
+      },
+      {
+        "name": "Exploit-Garbage/Plumb",
+        "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+        "language": "Python",
+        "stars": 686,
+        "createdAt": "2026-12-12T12:06:44.000Z"
+      },
+      {
+        "name": "xsser/agx",
+        "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+        "language": "Python",
+        "stars": 636,
+        "createdAt": "2026-12-12T09:11:12.000Z"
+      }
+    ]
+  },
+  "lede": {
+    "text": "Today’s systems stories center on reshaping work around bottlenecks. LoopServe schedules inside tokens, NexTron keeps persistent training state in host RAM, and Dataflow changes how shuffle and state commits are handled. Across inference, training, and streaming, the common thread is redesigning scheduling and data movement to use resources more effectively.",
+    "refs": [
+      "paper-2612-20507",
+      "paper-2612-20313",
+      "blog-gcloud-how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits"
+    ],
+    "quiet": false
+  },
+  "items": [
+    {
+      "id": "paper-2612-20507",
+      "headline": "LoopServe raises looped-model GPU utilization to 77–90%",
+      "originalTitle": "LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity",
+      "url": "https://huggingface.co/papers/2612.20507",
+      "source": "papers",
+      "sourceLabel": "Hugging Face Papers",
+      "kind": "paper",
+      "points": 11,
+      "topic": "inference",
+      "score": 9,
+      "relevance": 3,
+      "whyRead": "LoopServe adds an intra-token scheduling layer and coordinated control, dispatch, and 2D KV handling; it reports 1.69× geomean capacity over fixed-depth vLLM in one setting. The results show how serving systems may need to schedule inside a token for adaptive-depth models.",
+      "publishedAt": "2026-12-12T19:00:00.000Z",
+      "mustRead": true,
+      "author": "Sukmin Cho et al.",
+      "brief": [
+        "LoopServe serves looped language models by scheduling work at intra-token loop-step granularity.",
+        "A Step Layer beneath the Token Layer coordinates shared Step State, host control, bucketed dispatch, and 2D KV translation.",
+        "The system raises active-kernel GPU time to 77–90% and increases capacity over unmodified fixed-depth vLLM."
+      ],
+      "diagram": {
+        "caption": "LoopServe coordinates token and step layers through host control and shared step state.",
+        "nodes": [
+          {
+            "id": "token-layer",
+            "label": "Token Layer"
+          },
+          {
+            "id": "step-layer",
+            "label": "Step Layer"
+          },
+          {
+            "id": "step-state",
+            "label": "Step State"
+          },
+          {
+            "id": "control-core",
+            "label": "Control Core"
+          },
+          {
+            "id": "wave-dispatch",
+            "label": "bucketed wave dispatch"
+          }
+        ],
+        "edges": [
+          {
+            "from": "token-layer",
+            "to": "step-layer",
+            "label": "token work"
+          },
+          {
+            "from": "control-core",
+            "to": "wave-dispatch",
+            "label": "coordinates"
+          },
+          {
+            "from": "wave-dispatch",
+            "to": "step-layer",
+            "label": "dispatches steps"
+          },
+          {
+            "from": "step-layer",
+            "to": "step-state",
+            "label": "reads and writes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50894740",
+      "headline": "Peach simulates iOS and Android by rebuilding platform frameworks",
+      "originalTitle": "Simulating iOS and Android",
+      "url": "https://peachsim.com/why",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50894740",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50894740",
+          "comments": 33,
+          "points": 251
+        }
+      ],
+      "kind": "deep-dive",
+      "readMinutes": 43,
+      "points": 251,
+      "comments": 33,
+      "topic": "design",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "Peach compiles unmodified apps against its own implementations of iOS and Android frameworks; the excerpt reports 130 apps running unchanged and 305 screens within 1% of iOS 27. Its framework-layer approach and measured compatibility make it a useful case study in building an alternative platform simulator.",
+      "publishedAt": "2026-12-14T18:45:56.000Z",
+      "mustRead": true,
+      "image": "/covers/2026-12-15/hn-50894740.webp",
+      "brief": [
+        "Peach is a clean-room iOS and Android simulator that runs unmodified apps compiled from source.",
+        "Apps call Peach implementations of platform frameworks, and a native C++ engine renders them.",
+        "Its shared framework layer lets fixes to behavior such as keyboard avoidance benefit both Swift and React Native apps."
+      ],
+      "diagram": {
+        "caption": "Apps use Peach framework implementations, which are rendered by its C++ engine.",
+        "nodes": [
+          {
+            "id": "apps",
+            "label": "apps"
+          },
+          {
+            "id": "uikit",
+            "label": "UIKit"
+          },
+          {
+            "id": "engine",
+            "label": "C++ engine"
+          }
+        ],
+        "edges": [
+          {
+            "from": "apps",
+            "to": "uikit",
+            "label": "framework calls"
+          },
+          {
+            "from": "uikit",
+            "to": "engine",
+            "label": "rendering"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50890071",
+      "headline": "TLA+ models for Rails concurrency must match code and reproduce in Ruby tests",
+      "originalTitle": "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails",
+      "url": "https://github.com/rafaelfranca/rails-formal",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50890071",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50890071",
+          "comments": 20,
+          "points": 63
+        }
+      ],
+      "kind": "deep-dive",
+      "readMinutes": 6,
+      "points": 63,
+      "comments": 20,
+      "topic": "design",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "The project maps model actions to Rails methods, pins models to Rails commits, and requires Ruby tests to reproduce findings. That approach offers a concrete way to keep formal concurrency checks tied to production code.",
+      "publishedAt": "2026-12-14T14:00:42.000Z",
+      "mustRead": true,
+      "image": "/covers/2026-12-15/hn-50890071.webp",
+      "brief": [
+        "Rails-formal uses TLA+ models checked with TLC to examine concurrent designs in Ruby on Rails.",
+        "Each model maps actions to Ruby methods, and findings count only after a Ruby test reproduces them on real code.",
+        "Pinning models to Rails commits and replaying findings in tests helps engineers verify that formal results match implementation behavior."
+      ],
+      "diagram": {
+        "caption": "Models are checked with TLC, while Ruby tests validate findings against real code.",
+        "nodes": [
+          {
+            "id": "model",
+            "label": "model"
+          },
+          {
+            "id": "tlc",
+            "label": "TLC"
+          },
+          {
+            "id": "ruby-test",
+            "label": "Ruby test"
+          },
+          {
+            "id": "ruby-code",
+            "label": "Ruby code"
+          }
+        ],
+        "edges": [
+          {
+            "from": "model",
+            "to": "tlc",
+            "label": "checked by"
+          },
+          {
+            "from": "model",
+            "to": "ruby-test",
+            "label": "finding"
+          },
+          {
+            "from": "ruby-test",
+            "to": "ruby-code",
+            "label": "reproduces on"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50902486",
+      "headline": "Anthropic reports 43,000 agents running on its internal platform",
+      "originalTitle": "Evidence from Scaling Agents at Anthropic",
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50902486",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50902486",
+          "comments": 7,
+          "points": 25
+        }
+      ],
+      "kind": "case-study",
+      "readMinutes": 26,
+      "points": 25,
+      "comments": 7,
+      "topic": "agents",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "By October 2026, Anthropic’s most-used internal platform had about 43,000 agents running at once, compared with about 5,300 employees; roughly three-quarters of agents worked in teams of 10 or more. The account offers a rare look at agent-team use inside an AI company.",
+      "publishedAt": "2026-12-15T08:52:19.000Z",
+      "mustRead": false,
+      "image": "/covers/2026-12-15/hn-50902486.webp",
+      "brief": [
+        "Anthropic reports using large teams of Claude agents across research, product development, and other work.",
+        "Its tests found larger teams reached a given performance level faster, while smaller teams could eventually match them with enough time.",
+        "The reported speed-versus-time tradeoff gives engineers evidence to weigh agent-team size against compute and task duration."
+      ]
+    },
+    {
+      "id": "paper-2612-20313",
+      "headline": "NexTron moves persistent training state to host RAM to ease GPU memory limits",
+      "originalTitle": "NexTron: Next-Generation Training Engine for Frontier Models",
+      "url": "https://huggingface.co/papers/2612.20313",
+      "source": "papers",
+      "sourceLabel": "Hugging Face Papers",
+      "kind": "paper",
+      "points": 34,
+      "topic": "design",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "NexTron keeps persistent model states in host RAM and the active working set in GPU memory; it reports up to 54.9% MFU and 97.5% of linear throughput for MoE training across 224 H100s. The results make its memory and data-movement design relevant to teams scaling large-model training.",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "mustRead": false,
+      "author": "Zhengqing Yuan et al.",
+      "brief": [
+        "NexTron is a GPU-agnostic training engine that keeps persistent model states in host RAM and computation's working set in GPU HBM.",
+        "Its runtime overlaps state movement and updates with GPU execution, enabling larger batches, less recomputation, and longer contexts.",
+        "Separating persistent state from GPU memory can ease HBM limits when training large models."
+      ],
+      "diagram": {
+        "caption": "NexTron moves persistent state from host RAM into HBM for GPU execution as the runtime coordinates work.",
+        "nodes": [
+          {
+            "id": "host-ram",
+            "label": "host RAM"
+          },
+          {
+            "id": "hbm",
+            "label": "HBM"
+          },
+          {
+            "id": "gpu-execution",
+            "label": "GPU execution"
+          },
+          {
+            "id": "runtime",
+            "label": "runtime"
+          }
+        ],
+        "edges": [
+          {
+            "from": "host-ram",
+            "to": "hbm",
+            "label": "state movement"
+          },
+          {
+            "from": "hbm",
+            "to": "gpu-execution",
+            "label": "working set"
+          },
+          {
+            "from": "runtime",
+            "to": "gpu-execution",
+            "label": "overlaps updates"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blog-latent-space-ainews-template-substack-style-6ccd999f58f86e89",
+      "headline": "OpenAI’s Skydive cuts computer-use response time by up to 26x",
+      "originalTitle": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "source": "blog",
+      "sourceLabel": "Latent Space",
+      "kind": "benchmark",
+      "readMinutes": 37,
+      "topic": "agents",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "Skydive streams the desktop as live video while the model acts, and the excerpt reports 17x–26x faster response to screen changes and OSWorld task times falling from 11 minutes to about 2 at similar accuracy. The results make real-time computer-use interaction worth evaluating for agent products.",
+      "publishedAt": "2026-12-15T07:03:53.000Z",
+      "mustRead": false,
+      "author": "swyx .ai",
+      "brief": [
+        "Skydive is a Mac computer-use mode that lets users direct actions by voice or text while the model watches the desktop.",
+        "It streams the desktop as live video and sends voice to the model as audio tokens, replacing repeated screenshot requests.",
+        "Streaming perception and input can reduce response time; the excerpt reports 17× and 26× faster reaction times in two tiers."
+      ],
+      "diagram": {
+        "caption": "Skydive streams desktop video and voice to the model, which sends actions back to the desktop.",
+        "nodes": [
+          {
+            "id": "desktop",
+            "label": "desktop"
+          },
+          {
+            "id": "voice",
+            "label": "voice"
+          },
+          {
+            "id": "model",
+            "label": "model"
+          }
+        ],
+        "edges": [
+          {
+            "from": "desktop",
+            "to": "model",
+            "label": "live video"
+          },
+          {
+            "from": "voice",
+            "to": "model",
+            "label": "audio tokens"
+          },
+          {
+            "from": "model",
+            "to": "desktop",
+            "label": "action"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blog-nvidia-dev-nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubi",
+      "headline": "TensorRT LLM posts fastest MLPerf v6.1 GRPO training times on Vera Rubin",
+      "originalTitle": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+      "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+      "source": "blog",
+      "sourceLabel": "NVIDIA Technical Blog",
+      "kind": "benchmark",
+      "readMinutes": 10,
+      "topic": "inference",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "TensorRT LLM rollout-engine submissions recorded the fastest MLPerf v6.1 GRPO training times at 56, 64 and 1,024 GPUs, using features such as in-flight weight updates and pausable generation. The rollout designs and scaling trade-offs are relevant to teams building reinforcement-learning infrastructure.",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "mustRead": false,
+      "author": "Zongfei Jing",
+      "image": "/covers/2026-12-15/blog-nvidia-dev-nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubi.webp",
+      "brief": [
+        "TensorRT LLM served as the rollout engine in Vera Rubin submissions that recorded the fastest MLPerf Training v6.1 GRPO times at 56, 64, and 1,024 GPUs.",
+        "An opt-in Ray orchestrator places different worker types; TensorRT LLM also supports in-flight weight updates and pausing or resuming generation.",
+        "The results highlight rollout throughput and latency as important design constraints for large-scale reinforcement-learning training."
+      ],
+      "diagram": {
+        "caption": "Ray places workers for the NeMo RL workflow, which uses TensorRT LLM for rollouts.",
+        "nodes": [
+          {
+            "id": "ne-mo-rl",
+            "label": "NeMo RL"
+          },
+          {
+            "id": "ray",
+            "label": "Ray orchestrator"
+          },
+          {
+            "id": "workers",
+            "label": "workers"
+          },
+          {
+            "id": "tensorrt-llm",
+            "label": "TensorRT LLM"
+          }
+        ],
+        "edges": [
+          {
+            "from": "ne-mo-rl",
+            "to": "ray",
+            "label": "uses"
+          },
+          {
+            "from": "ray",
+            "to": "workers",
+            "label": "places"
+          },
+          {
+            "from": "workers",
+            "to": "tensorrt-llm",
+            "label": "rollout engine"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blog-gcloud-same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke",
+      "headline": "Snap cut recommendation RL training time 2.7x on the same GPUs",
+      "originalTitle": "How Snap cut reinforcement learning time 2.7x on GKE — with the same GPUs",
+      "url": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
+      "source": "blog",
+      "sourceLabel": "Google Cloud",
+      "kind": "case-study",
+      "readMinutes": 6,
+      "topic": "design",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "Snap’s workload submits long sequences to generate a three-token code, and its baseline was limited by redundant computation and CPU scheduling bottlenecks. The reported 2.7x reduction shows the potential gains from tuning RL systems to their workload.",
+      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "mustRead": false,
+      "author": "Poonam Lamba, Fangzhu Li",
+      "brief": [
+        "Snap trains a video recommendation model with GRPO, generating three-token semantic IDs for candidate videos.",
+        "A custom vLLM beam search generates 32 candidates per input; GRPO scores them and updates the model for the next training step.",
+        "The case study reports a 2.68× faster training step on the same 8-GPU H100 node after addressing redundant work and CPU scheduling."
+      ],
+      "diagram": {
+        "caption": "Beam search generates candidates for GRPO, which updates the model for the next iteration.",
+        "nodes": [
+          {
+            "id": "model",
+            "label": "Qwen3-0.6B"
+          },
+          {
+            "id": "beam-search",
+            "label": "custom vLLM beam search"
+          },
+          {
+            "id": "grpo",
+            "label": "GRPO"
+          }
+        ],
+        "edges": [
+          {
+            "from": "model",
+            "to": "beam-search",
+            "label": "generates"
+          },
+          {
+            "from": "beam-search",
+            "to": "grpo",
+            "label": "candidates"
+          },
+          {
+            "from": "grpo",
+            "to": "model",
+            "label": "updates"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blog-gcloud-how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits",
+      "headline": "Dataflow reduces shuffle overhead with long-lived RPCs and sub-sharded commits",
+      "originalTitle": "Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits",
+      "url": "https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/",
+      "source": "blog",
+      "sourceLabel": "Google Cloud",
+      "kind": "deep-dive",
+      "readMinutes": 7,
+      "topic": "design",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "Dataflow replaced per-bundle shuffle RPCs with long-lived streams and isolates slow keys during state commits using sub-shards. The changes reduce retry work, memory pressure and head-of-line blocking in streaming pipelines.",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "mustRead": false,
+      "author": "Tom Stepp, Sam Whittle",
+      "brief": [
+        "- Dataflow rebuilt two parts of its streaming shuffle: worker-to-worker message delivery and state commits.",
+        "- Long-lived RPC streams replace per-bundle calls; sub-sharded commits isolate slow keys from other keys in a range.",
+        "- The changes aim to reduce shuffle overhead, memory spikes, tail latency, and Streaming Engine resource use."
+      ],
+      "diagram": {
+        "caption": "A shuffled bundle moves from the sender to the receiver, which persists state to storage.",
+        "nodes": [
+          {
+            "id": "sender",
+            "label": "sender"
+          },
+          {
+            "id": "receiver",
+            "label": "receiver"
+          },
+          {
+            "id": "storage",
+            "label": "storage"
+          }
+        ],
+        "edges": [
+          {
+            "from": "sender",
+            "to": "receiver",
+            "label": "bundle"
+          },
+          {
+            "from": "receiver",
+            "to": "storage",
+            "label": "state changes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blog-openai-dynamic-weird-machine-programming",
+      "headline": "A reasoning model achieves reliable code execution with dynamic exploit adaptation",
+      "originalTitle": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "blog",
+      "sourceLabel": "OpenAI",
+      "kind": "deep-dive",
+      "readMinutes": 10,
+      "topic": "security",
+      "score": 9,
+      "relevance": 2,
+      "whyRead": "The described technique adapts exploit actions to live heap contents; GPT‑6 Cyber reportedly achieved code execution in every NGINX HTTP/2 test where a conventional exploit failed. Security teams may need to reassess how they judge exploitability as models change the economics of exploitation.",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "mustRead": false,
+      "image": "/covers/2026-12-15/blog-openai-dynamic-weird-machine-programming.webp",
+      "brief": [
+        "- Dynamic weird machine programming uses a model to adapt an exploit payload to a live target's runtime state.",
+        "- In tests against an NGINX HTTP/2 vulnerability, GPT-6 Cyber achieved code execution in every trial where a conventional exploit failed.",
+        "- Defenders may need AI-assisted exploitability testing to reassess vulnerability severity and prioritize fixes."
+      ],
+      "diagram": {
+        "caption": "A model uses information about a live target's runtime state to adapt a payload.",
+        "nodes": [
+          {
+            "id": "live-target",
+            "label": "live target"
+          },
+          {
+            "id": "heap-memory",
+            "label": "heap memory contents"
+          },
+          {
+            "id": "model",
+            "label": "model"
+          },
+          {
+            "id": "payload",
+            "label": "payload"
+          }
+        ],
+        "edges": [
+          {
+            "from": "live-target",
+            "to": "heap-memory",
+            "label": "discloses"
+          },
+          {
+            "from": "heap-memory",
+            "to": "model",
+            "label": "runtime state"
+          },
+          {
+            "from": "model",
+            "to": "payload",
+            "label": "customizes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "paper-2612-20551",
+      "headline": "SENS improves math scores through needs-driven self-generated training",
+      "originalTitle": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
+      "url": "https://huggingface.co/papers/2612.20551",
+      "source": "papers",
+      "sourceLabel": "Hugging Face Papers",
+      "kind": "paper",
+      "points": 26,
+      "topic": "ai",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "SENS uses teacher-student divergence to generate training problems and iteratively combines on-policy distillation with RL; on Qwen3-4B it raises the six-benchmark average to 68.05%, 24.28 points above its cold-start teacher. The results make a concrete case for adaptive synthetic data in post-training.",
+      "publishedAt": "2026-12-12T19:00:00.000Z",
+      "mustRead": false,
+      "author": "Yanfei Zhang et al.",
+      "brief": [
+        "- SENS is a self-evolution method that synthesizes training problems based on gaps between a model's student and teacher copies.",
+        "- It iterates divergence-driven synthesis, on-policy distillation, and reinforcement learning; on Qwen3-4B, its nine rounds raised the six-benchmark math average to 68.05%.",
+        "- The approach generates targeted training data without external problem banks after its cold start, supporting iterative model improvement."
+      ],
+      "diagram": {
+        "caption": "SENS uses model divergence to guide synthesis, distillation, and reinforcement learning.",
+        "nodes": [
+          {
+            "id": "student",
+            "label": "student"
+          },
+          {
+            "id": "teacher",
+            "label": "teacher"
+          },
+          {
+            "id": "synthesizer",
+            "label": "synthesizer"
+          },
+          {
+            "id": "opd",
+            "label": "OPD"
+          },
+          {
+            "id": "rl",
+            "label": "RL"
+          }
+        ],
+        "edges": [
+          {
+            "from": "student",
+            "to": "synthesizer",
+            "label": "divergence"
+          },
+          {
+            "from": "teacher",
+            "to": "synthesizer",
+            "label": "divergence"
+          },
+          {
+            "from": "synthesizer",
+            "to": "opd",
+            "label": "preferences"
+          },
+          {
+            "from": "opd",
+            "to": "student",
+            "label": "distillation"
+          },
+          {
+            "from": "student",
+            "to": "rl",
+            "label": "copy"
+          },
+          {
+            "from": "rl",
+            "to": "teacher",
+            "label": "next teacher"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50903585",
+      "headline": "Loop engineering uses backpressure, ownership, and feedback to guide AI work",
+      "originalTitle": "Principles of Loop Engineering",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50903585",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50903585",
+          "comments": 292,
+          "points": 438
+        }
+      ],
+      "kind": "guide",
+      "readMinutes": 11,
+      "points": 438,
+      "comments": 292,
+      "topic": "agents",
+      "score": 7,
+      "relevance": 3,
+      "whyRead": "The principles call for measurable goals, tolerance for controlled regressions, backpressure when review queues fill, and a single owner per output. These controls matter when autonomous loops generate changes faster than teams can safely evaluate them.",
+      "publishedAt": "2026-12-15T11:35:41.000Z",
+      "mustRead": false,
+      "brief": [
+        "- Loop Engineering is a set of principles for systems that let AI work autonomously, evaluate results, and make corrections repeatedly.",
+        "- Its practices include limiting queued pull requests, assigning one owner per output, measuring shipped results, and providing stop triggers.",
+        "- These controls help engineers manage autonomous-work throughput, regressions, feedback delays, and competing loops."
+      ]
+    },
+    {
+      "id": "hn-50896804",
+      "headline": "MacBook motion sensors reveal keystrokes with a trained neural network",
+      "originalTitle": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50896804",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50896804",
+          "comments": 147,
+          "points": 447
+        }
+      ],
+      "kind": "vulnerability",
+      "readMinutes": 9,
+      "points": 447,
+      "comments": 147,
+      "topic": "security",
+      "score": 8,
+      "relevance": 2,
+      "whyRead": "The project reports recovering 87.9% of characters from unseen typing sessions when key timing is known; macOS apps can reportedly read motion sensors and obtain timing without permission prompts. The result highlights a measurable side channel and the risks of broad sensor access.",
+      "publishedAt": "2026-12-14T20:43:21.000Z",
+      "mustRead": false,
+      "brief": [
+        "- keytremor uses a MacBook's built-in motion sensors and a trained neural network to infer typed characters.",
+        "- The accelerometer and gyroscope capture keystroke vibrations at 800 Hz; the model recovered 87.9% of characters in unseen sessions when key timing was known.",
+        "- Engineers building secure systems should consider that sensor access can reveal input without a microphone, camera, or keylogger."
+      ],
+      "diagram": {
+        "caption": "Motion sensor readings and keystroke timing feed the model's character predictions.",
+        "nodes": [
+          {
+            "id": "accelerometer",
+            "label": "accelerometer"
+          },
+          {
+            "id": "gyroscope",
+            "label": "gyroscope"
+          },
+          {
+            "id": "hididletime",
+            "label": "HIDIdleTime"
+          },
+          {
+            "id": "neural-network",
+            "label": "neural network"
+          }
+        ],
+        "edges": [
+          {
+            "from": "accelerometer",
+            "to": "neural-network",
+            "label": "vibrations"
+          },
+          {
+            "from": "gyroscope",
+            "to": "neural-network",
+            "label": "vibrations"
+          },
+          {
+            "from": "hididletime",
+            "to": "neural-network",
+            "label": "key timing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "paper-2612-21234",
+      "headline": "PreMortem tests whether LLM judges can predict agent code-change payoffs",
+      "originalTitle": "PreMortem: Predicting the Payoff of Agentic Code Changes",
+      "url": "https://huggingface.co/papers/2612.21234",
+      "source": "papers",
+      "sourceLabel": "Hugging Face Papers",
+      "kind": "paper",
+      "points": 8,
+      "topic": "agents",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "Across 448 agent-proposed changes in 62 tasks, judges predict outcomes above chance with plans, while pairwise accuracy reaches 0.608–0.649 with plans and up to 0.753 with code diffs. The results help calibrate expectations for screening agent-generated optimizations before execution.",
+      "publishedAt": "2026-12-12T19:00:00.000Z",
+      "mustRead": false,
+      "author": "Shrey Pandit et al.",
+      "brief": [
+        "- PREMORTEM tests whether LLM judges can predict the outcomes of code changes proposed by autonomous agents.",
+        "- Across 448 changes and 62 tasks, judges often predicted pointwise outcomes above chance, but pairwise prediction was harder and judges favored later changes.",
+        "- Engineers can use judges to screen proposed changes, but the measured biases and errors limit reliance on predictions alone."
+      ],
+      "diagram": {
+        "caption": "Agents produce code changes that LLM judges assess before execution.",
+        "nodes": [
+          {
+            "id": "agents",
+            "label": "agents"
+          },
+          {
+            "id": "plans",
+            "label": "plans"
+          },
+          {
+            "id": "code-diffs",
+            "label": "code diffs"
+          },
+          {
+            "id": "llm-judges",
+            "label": "LLM judges"
+          }
+        ],
+        "edges": [
+          {
+            "from": "agents",
+            "to": "plans",
+            "label": "propose"
+          },
+          {
+            "from": "plans",
+            "to": "code-diffs",
+            "label": "implement"
+          },
+          {
+            "from": "plans",
+            "to": "llm-judges",
+            "label": "predict payoff"
+          },
+          {
+            "from": "code-diffs",
+            "to": "llm-judges",
+            "label": "judge"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50905666",
+      "headline": "Go maintainers face a growing workload from LLM-generated contributions",
+      "originalTitle": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50905666",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50905666",
+          "comments": 31,
+          "points": 157
+        },
+        {
+          "label": "Lobsters",
+          "url": "https://lobste.rs/s/3dxee8/go_contributions_llm_era",
+          "comments": 26,
+          "points": 97
+        }
+      ],
+      "kind": "essay",
+      "readMinutes": 7,
+      "points": 157,
+      "comments": 31,
+      "topic": "agents",
+      "score": 7,
+      "relevance": 3,
+      "whyRead": "The Go team says LLM-generated changes are increasing maintainer workload and creating an imbalance between contributors and maintainers. Its experience is relevant to teams adapting open-source review and contribution practices for coding agents.",
+      "publishedAt": "2026-12-15T14:53:47.000Z",
+      "mustRead": false,
+      "brief": [
+        "- The Go team says LLM-generated contributions are increasing maintainer workload and making human judgment more important.",
+        "- Go project change lists more than doubled over the past three months versus the same period last year; casual contributions tripled while their landing rate fell to 30%.",
+        "- For foundational or safety-critical software, maintainers need human review because black-box testing alone cannot ensure quality and maintainability."
+      ]
+    },
+    {
+      "id": "hn-50891904",
+      "headline": "LLM Memory Calculator estimates model memory and generation speed",
+      "originalTitle": "LLM Memory Calculator",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50891904",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50891904",
+          "comments": 28,
+          "points": 150
+        }
+      ],
+      "kind": "tool",
+      "readMinutes": 7,
+      "points": 150,
+      "comments": 28,
+      "topic": "inference",
+      "score": 7,
+      "relevance": 3,
+      "whyRead": "The calculator estimates weight and KV-cache memory; its example shows equal memory use for a 4K-token prompt at batch size 8 and a 32K-token prompt at batch size 1. These estimates help engineers reason about model fit and inference workloads.",
+      "publishedAt": "2026-12-14T16:01:18.000Z",
+      "mustRead": false,
+      "brief": [
+        "- The LLM Memory Calculator estimates inference memory and generation speed, or ranks models for a GPU memory budget.",
+        "- It estimates weight memory from parameter count and precision, and KV-cache memory from cached elements, context length, batch size, and cache precision.",
+        "- Engineers can use these estimates to compare model fit and account for memory consumed by weights and KV cache."
+      ]
+    },
+    {
+      "id": "paper-2612-18501",
+      "headline": "OpenPhysics-Bench finds agents advance beyond references on 30 open problems",
+      "originalTitle": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "url": "https://huggingface.co/papers/2612.18501",
+      "source": "papers",
+      "sourceLabel": "Hugging Face Papers",
+      "kind": "paper",
+      "points": 101,
+      "topic": "agents",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "The benchmark evaluates 20 model-harness configurations across 1,200 runs and reports progress beyond established references on 30 of 41 open problems. Its expert review, verifier testing, and trajectory audits offer a concrete template for evaluating agent research claims.",
+      "publishedAt": "2026-12-10T19:00:00.000Z",
+      "mustRead": false,
+      "author": "Yixiong Chen et al.",
+      "codeUrl": "https://github.com/OpenRSI-Foundation/openphysics-bench",
+      "codeStars": 7,
+      "brief": [
+        "OpenPhysics-Bench measures AI research progress across 50 physics tasks, including 41 open problems in seven subdomains.",
+        "Each task sets a reference from literature or verified results, then uses a programmatic verifier to measure further progress.",
+        "Agents advanced beyond references on 30 open problems, showing how verified progress can be evaluated when optimal answers are unknown."
+      ]
+    },
+    {
+      "id": "lobsters-ur8sep",
+      "headline": "P-256 cube-root attack requires infeasible setup, storage and latency",
+      "originalTitle": "Cube-root attacks",
+      "url": "https://projectbullrun.org/statements/20261214-cuberoot.html",
+      "source": "lobsters",
+      "sourceLabel": "Lobsters",
+      "discussionUrl": "https://lobste.rs/s/ur8sep/cube_root_attacks",
+      "discussions": [
+        {
+          "label": "Lobsters",
+          "url": "https://lobste.rs/s/ur8sep/cube_root_attacks",
+          "comments": 11,
+          "points": 37
+        }
+      ],
+      "kind": "deep-dive",
+      "points": 37,
+      "comments": 11,
+      "topic": "security",
+      "score": 8,
+      "relevance": 2,
+      "whyRead": "The proposed machine would take 2^170 operations to build, require a 2^86-entry table and have 2^86 latency. The analysis explains why counting per-key computations alone misses practical limits on cryptographic attacks.",
+      "publishedAt": "2026-12-14T16:12:57.545Z",
+      "mustRead": false,
+      "brief": [
+        "The described cube-root attack machine is a theoretical approach to breaking a targeted NIST P-256 key.",
+        "Its construction, storage needs and latency are all described as infeasible; the excerpt says conventional machines are faster to build and have lower latency.",
+        "The analysis shows why engineers must assess setup, storage and delay—not just computations per key—when evaluating cryptographic risks."
+      ]
+    },
+    {
+      "id": "hn-50889337",
+      "headline": "An open-source linter checks agent skills against quoted documentation",
+      "originalTitle": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+      "url": "https://github.com/skillland-io/skill-validator",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50889337",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50889337",
+          "comments": 3,
+          "points": 34
+        }
+      ],
+      "kind": "tool",
+      "readMinutes": 4,
+      "points": 34,
+      "comments": 3,
+      "topic": "agents",
+      "score": 7,
+      "relevance": 3,
+      "whyRead": "The validator checks SKILL.md files against rules that quote their source guidance, and it also checks bundled files and references. This offers agent builders a way to inspect skill quality and trace each check to its documentation.",
+      "publishedAt": "2026-12-14T13:06:50.000Z",
+      "mustRead": false,
+      "brief": [
+        "@skillland/validator is an open-source linter for SKILL.md agent-skill folders.",
+        "Each rule quotes the official guidance it relies on; the CLI can check bundled files and installed skills.",
+        "Engineers can run it in CI to catch skill issues, set score thresholds and add findings to pull requests."
+      ]
+    },
+    {
+      "id": "paper-2612-17324",
+      "headline": "PhysHow verifies simulated physical tasks generated from written procedures",
+      "originalTitle": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "url": "https://huggingface.co/papers/2612.17324",
+      "source": "papers",
+      "sourceLabel": "Hugging Face Papers",
+      "kind": "paper",
+      "points": 17,
+      "topic": "agents",
+      "score": 8,
+      "relevance": 3,
+      "whyRead": "A coding agent builds and revises simulation environments until they pass checks requiring a still robot to fail and a closed-loop expert to succeed; the system reports over 90% physical validity. The benchmark exposes how much physical-task performance depends on verifiable training environments.",
+      "publishedAt": "2026-12-09T19:00:00.000Z",
+      "mustRead": false,
+      "author": "Jieneng Chen et al.",
+      "codeUrl": "https://github.com/PhysHow/PhysHow",
+      "codeStars": 9,
+      "brief": [
+        "PhysHow turns written procedures into simulation environments where robots can learn physical details through interaction.",
+        "A coding agent writes scenes, subgoals and interaction rules, then revises them from simulation diagnostics until physical checks pass.",
+        "Practice in PhysHow-Studio raised average success on unseen tasks from 25.0% to 37.5% across two models, offering a way to train and evaluate robots."
+      ],
+      "diagram": {
+        "caption": "A coding agent turns a guide into an environment and iteratively checks it in simulation.",
+        "nodes": [
+          {
+            "id": "guide",
+            "label": "guide"
+          },
+          {
+            "id": "coding-agent",
+            "label": "coding agent"
+          },
+          {
+            "id": "scene",
+            "label": "scene"
+          },
+          {
+            "id": "simulation-diagnostics",
+            "label": "simulation diagnostics"
+          },
+          {
+            "id": "closed-loop-expert",
+            "label": "closed-loop expert"
+          }
+        ],
+        "edges": [
+          {
+            "from": "guide",
+            "to": "coding-agent",
+            "label": "procedure"
+          },
+          {
+            "from": "coding-agent",
+            "to": "scene",
+            "label": "creates"
+          },
+          {
+            "from": "scene",
+            "to": "simulation-diagnostics",
+            "label": "simulation"
+          },
+          {
+            "from": "simulation-diagnostics",
+            "to": "coding-agent",
+            "label": "revise"
+          },
+          {
+            "from": "scene",
+            "to": "closed-loop-expert",
+            "label": "test"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lobsters-ngnp18",
+      "headline": "AI training networks move complexity from infrastructure to edge protocols",
+      "originalTitle": "Big Dumb Networks",
+      "url": "https://ispcol.potaroo.net/2026-12/bdn.html",
+      "source": "lobsters",
+      "sourceLabel": "Lobsters",
+      "discussionUrl": "https://lobste.rs/s/ngnp18/big_dumb_networks",
+      "discussions": [
+        {
+          "label": "Lobsters",
+          "url": "https://lobste.rs/s/ngnp18/big_dumb_networks",
+          "comments": 1,
+          "points": 3
+        }
+      ],
+      "kind": "deep-dive",
+      "readMinutes": 17,
+      "points": 3,
+      "comments": 1,
+      "topic": "design",
+      "score": 7,
+      "relevance": 3,
+      "whyRead": "The analysis describes training networks that strip complexity from network infrastructure and move those responsibilities into protocols at the edge, while noting the approach does not suit every network. The trade-off matters when designing high-speed AI training systems.",
+      "publishedAt": "2026-12-15T15:10:21.925Z",
+      "mustRead": false,
+      "brief": [
+        "AI training networks strip complexity from network infrastructure and move more of its smarts into protocols on edge devices.",
+        "Packet switching adds headers to data segments so network switches can forward packets statelessly using destination addresses.",
+        "This design simplifies network infrastructure for AI training, but the excerpt cautions it may not suit every network."
+      ],
+      "diagram": {
+        "caption": "TDM interleaves streams on a channel, then separates them at the receiving end.",
+        "nodes": [
+          {
+            "id": "ingress-multiplexer",
+            "label": "ingress multiplexer"
+          },
+          {
+            "id": "transmission-channel",
+            "label": "transmission channel"
+          },
+          {
+            "id": "egress-demultiplexer",
+            "label": "egress demultiplexer"
+          }
+        ],
+        "edges": [
+          {
+            "from": "ingress-multiplexer",
+            "to": "transmission-channel",
+            "label": "interleaved data"
+          },
+          {
+            "from": "transmission-channel",
+            "to": "egress-demultiplexer",
+            "label": "data"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blog-openai-enterprise-ai-in-2027",
+      "headline": "Frontier firms’ AI usage outpaces typical firms as agents tackle larger tasks",
+      "originalTitle": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "blog",
+      "sourceLabel": "OpenAI",
+      "kind": "case-study",
+      "readMinutes": 7,
+      "topic": "agents",
+      "score": 7,
+      "relevance": 3,
+      "whyRead": "OpenAI reports the usage gap grew from 4.9× to 8.1×, and says Asana used up to four Codex agents to complete a testing-system migration in about two weeks instead of an expected five years. The example offers a concrete view of how agent orchestration can change engineering work.",
+      "publishedAt": "2026-12-15T06:00:00.000Z",
+      "mustRead": false,
+      "brief": [
+        "Enterprise AI use grew in 2026, while the usage gap between frontier firms and typical firms widened from 4.9× in May to 8.1× in November.",
+        "Agentic products accounted for 76% of enterprise output tokens by November, up from 38% six months earlier.",
+        "At Asana, engineers used up to four Codex agents to migrate a testing system in about two weeks, versus an expected five years at the previous pace."
+      ]
+    },
+    {
+      "id": "blog-openai-meesho-code-review-codex",
+      "headline": "Meesho uses AI to clear low-risk pull requests and flag riskier changes",
+      "originalTitle": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "blog",
+      "sourceLabel": "OpenAI",
+      "kind": "case-study",
+      "readMinutes": 3,
+      "topic": "agents",
+      "score": 7,
+      "relevance": 3,
+      "whyRead": "Meesho built mReview with GPT‑6.1 Sol and the Codex SDK to catch bugs and route higher-risk changes to human review, tracking bug catches and resolved comments. Those measures are useful signals for teams evaluating trust in automated code review.",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "mustRead": false,
+      "brief": [
+        "Meesho's mReview uses GPT-6.1 Sol and the Codex SDK to review pull requests, clearing low-risk changes and flagging riskier ones for people.",
+        "Agents search for code, security and performance issues; a separate agent checks evidence before another combines and ranks findings.",
+        "Engineers can reserve human review for higher-risk changes while requiring automated findings to be resolved before low-risk pull requests are approved."
+      ],
+      "diagram": {
+        "caption": "mReview agents find possible issues, verify evidence, then select findings for the pull request.",
+        "nodes": [
+          {
+            "id": "agents",
+            "label": "The agents"
+          },
+          {
+            "id": "verifier",
+            "label": "a separate agent"
+          },
+          {
+            "id": "selector",
+            "label": "Another agent"
+          },
+          {
+            "id": "pull-request",
+            "label": "pull request"
+          }
+        ],
+        "edges": [
+          {
+            "from": "agents",
+            "to": "verifier",
+            "label": "possible issues"
+          },
+          {
+            "from": "verifier",
+            "to": "selector",
+            "label": "verified findings"
+          },
+          {
+            "from": "selector",
+            "to": "pull-request",
+            "label": "selected issues"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50888693",
+      "headline": "DeepSeek-v4.1-Flash-1214 weights are available in tagged formats",
+      "originalTitle": "DeepSeek-v4.1-Flash-1214 weights are out",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50888693",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50888693",
+          "comments": 18,
+          "points": 79
+        }
+      ],
+      "kind": "release",
+      "points": 2742,
+      "comments": 18,
+      "topic": "ai",
+      "score": 6,
+      "relevance": 3,
+      "whyRead": "The model weights are listed for image-text-to-text, with 8-bit and FP8 tags and 22,018 downloads. Engineers can inspect the release, though the listing provides no evaluation results.",
+      "publishedAt": "2026-12-14T12:06:02.000Z",
+      "mustRead": false
+    },
+    {
+      "id": "hn-50906571",
+      "headline": "iOS sandbox escape chains Shortcuts and PhotosFileProvider flaws",
+      "originalTitle": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50906571",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50906571",
+          "comments": 486,
+          "points": 1027
+        }
+      ],
+      "kind": "vulnerability",
+      "readMinutes": 5,
+      "points": 1027,
+      "comments": 486,
+      "topic": "security",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "Hotd0g reportedly escapes the sandbox on iOS 15.0–27.3 RC and can access mobile-owned data in several container, media, and library paths. The write-up is relevant to engineers assessing mobile platform isolation; the excerpt says it was still unpatched.",
+      "publishedAt": "2026-12-15T16:03:32.000Z",
+      "mustRead": false,
+      "brief": [
+        "The excerpt describes a reported iOS sandbox escape that exposes mobile data beyond an app's intended boundaries.",
+        "It says the researcher combined flaws involving Shortcuts and PhotosFileProvider to increase the issue's impact.",
+        "The case underscores the importance of consistently enforcing access checks on privileged interfaces and protecting sandbox boundaries."
+      ]
+    },
+    {
+      "id": "hn-50893491",
+      "headline": "Investigation says Kryptos Logic code powered Intellexa’s Predator spyware",
+      "originalTitle": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50893491",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50893491",
+          "comments": 30,
+          "points": 295
+        }
+      ],
+      "kind": "deep-dive",
+      "readMinutes": 17,
+      "points": 295,
+      "comments": 30,
+      "topic": "security",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "An investigation reports that US cybersecurity firm Kryptos Logic provided code used in Predator spyware, which it says fueled a global hacking spree. The reporting raises questions about how security vendors’ capabilities can be repurposed for offensive surveillance.",
+      "publishedAt": "2026-12-14T17:30:31.000Z",
+      "mustRead": false,
+      "brief": [
+        "Kryptos Logic provided code that powered Intellexa’s Predator spyware, according to the excerpt.",
+        "Exploit code can pass through brokers to intelligence agencies and surveillance firms, which use it to hack devices.",
+        "Zero-days can evade patching, and Neino warned that weaponizing vulnerabilities has a low entry barrier for attackers."
+      ]
+    },
+    {
+      "id": "model-atomicchat-deepseek-v4-1-flash-1214-uncensored-gsq-rco-gguf",
+      "headline": "AtomicChat provides six local DeepSeek builds, from 222.88 GB to 303.70 GB",
+      "originalTitle": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF (text generation model)",
+      "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "source": "models",
+      "sourceLabel": "Hugging Face",
+      "kind": "guide",
+      "points": 281,
+      "topic": "inference",
+      "score": 6,
+      "relevance": 3,
+      "whyRead": "The guide lists six quantized builds, explains that each uses seven matching shards, and gives file sizes and a llama.cpp download command. The concrete packaging details help engineers assess the substantial storage and deployment requirements.",
+      "publishedAt": "2026-12-14T13:04:55.000Z",
+      "mustRead": false,
+      "brief": [
+        "AtomicChat offers six local DeepSeek builds, with file sizes ranging from 222.88 GB to 303.70 GB.",
+        "A rank-one adapter was merged into GSQ-RCO weights using FP32 arithmetic; edited rows were converted back to Q5_K.",
+        "Build selection affects storage and runtime compatibility; only one build was generation-tested on the described setup."
+      ],
+      "diagram": {
+        "caption": "The adapter and base weights are merged and the edited rows converted to Q5_K.",
+        "nodes": [
+          {
+            "id": "adapter",
+            "label": "rank-one adapter"
+          },
+          {
+            "id": "weights",
+            "label": "AtomicChat's GSQ-RCO weights"
+          },
+          {
+            "id": "fp32",
+            "label": "FP32 arithmetic"
+          },
+          {
+            "id": "q5-k",
+            "label": "Q5_K"
+          }
+        ],
+        "edges": [
+          {
+            "from": "adapter",
+            "to": "fp32",
+            "label": "merge"
+          },
+          {
+            "from": "weights",
+            "to": "fp32",
+            "label": "merge"
+          },
+          {
+            "from": "fp32",
+            "to": "q5-k",
+            "label": "convert edited rows"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50899093",
+      "headline": "Independent checkers verify 41 Lean statements across 15 projects",
+      "originalTitle": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50899093",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50899093",
+          "comments": 134,
+          "points": 143
+        }
+      ],
+      "kind": "deep-dive",
+      "readMinutes": 4,
+      "points": 143,
+      "comments": 134,
+      "topic": "languages",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "The verification process builds each project in a sandbox, compares its theorems with published statements, and rechecks them with several proof checkers; the projects total 14.6 million Lean lines. This is a useful example of independently validating large AI-assisted formal proof submissions.",
+      "publishedAt": "2026-12-15T00:05:28.000Z",
+      "mustRead": false,
+      "brief": [
+        "Independent checkers verified 41 published Lean statements across 15 projects.",
+        "Projects were built in sandboxes; theorem statements were compared with the published statements and rechecked by proof checkers.",
+        "Lean accepted the proofs, but the checks do not establish whether the statements express what was intended."
+      ],
+      "diagram": {
+        "caption": "Lean projects and published statements are checked by independent proof checkers and Lean's kernel.",
+        "nodes": [
+          {
+            "id": "projects",
+            "label": "Lean projects"
+          },
+          {
+            "id": "statements",
+            "label": "published statements"
+          },
+          {
+            "id": "checkers",
+            "label": "independent proof checkers"
+          },
+          {
+            "id": "kernel",
+            "label": "Lean’s kernel"
+          }
+        ],
+        "edges": [
+          {
+            "from": "projects",
+            "to": "checkers",
+            "label": "proofs"
+          },
+          {
+            "from": "statements",
+            "to": "checkers",
+            "label": "comparison targets"
+          },
+          {
+            "from": "checkers",
+            "to": "kernel",
+            "label": "recheck"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50893397",
+      "headline": "Grad aims to make post-training small models on production traces easier",
+      "originalTitle": "Show HN: Grad – open-source post-training stack for developers",
+      "url": "https://github.com/gradiated/grad",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50893397",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50893397",
+          "comments": 27,
+          "points": 218
+        }
+      ],
+      "kind": "tool",
+      "readMinutes": 13,
+      "points": 218,
+      "comments": 27,
+      "topic": "ai",
+      "score": 6,
+      "relevance": 3,
+      "whyRead": "Grad is an open-source post-training stack intended to help developers train small open-weight models on anonymized production traces. It targets a practical model-improvement loop, but the excerpt gives no reproducible performance evidence.",
+      "publishedAt": "2026-12-14T17:25:06.000Z",
+      "mustRead": false,
+      "brief": [
+        "Grad is an open-source post-training stack for building task-specific models from data such as production traces.",
+        "Its CLI manages training jobs and recipes; trained models can be deployed or downloaded as LoRA adapter weights.",
+        "The project targets production uses such as routing and safety classification, where it says smaller models can cost less and add less latency."
+      ],
+      "diagram": {
+        "caption": "Grad feeds data and a recipe into training, then serves the resulting adapter with vLLM.",
+        "nodes": [
+          {
+            "id": "data",
+            "label": "production data"
+          },
+          {
+            "id": "recipe",
+            "label": "SFT recipe"
+          },
+          {
+            "id": "job",
+            "label": "training job"
+          },
+          {
+            "id": "adapter",
+            "label": "LoRA adapter weights"
+          },
+          {
+            "id": "vllm",
+            "label": "vLLM"
+          }
+        ],
+        "edges": [
+          {
+            "from": "data",
+            "to": "job",
+            "label": "dataset"
+          },
+          {
+            "from": "recipe",
+            "to": "job",
+            "label": "configuration"
+          },
+          {
+            "from": "job",
+            "to": "adapter",
+            "label": "download"
+          },
+          {
+            "from": "adapter",
+            "to": "vllm",
+            "label": "serve"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50891531",
+      "headline": "WebAssembly offers portable sandboxes as AI lowers authoring friction",
+      "originalTitle": "Recalculating How We Use WebAssembly",
+      "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50891531",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50891531",
+          "comments": 61,
+          "points": 123
+        }
+      ],
+      "kind": "essay",
+      "readMinutes": 3,
+      "points": 123,
+      "comments": 61,
+      "topic": "systems",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "The essay argues that AI reduces toolchain and binding friction for WebAssembly, while portable sandboxes meet a growing need; it also cites lower template materialization time on low-end devices in Google frameworks. Engineers can assess WASM beyond browser performance use cases.",
+      "publishedAt": "2026-12-14T15:39:14.000Z",
+      "mustRead": false,
+      "brief": [
+        "WebAssembly is presented as a portable target for lightweight, untrusted compute, not just browser performance.",
+        "A module has no ambient authority by default; it can access only host functions explicitly provided to it.",
+        "For AI-generated or other untrusted code, WASM offers isolation, but runtime risks and debugging needs still require attention."
+      ]
+    },
+    {
+      "id": "hn-50906148",
+      "headline": "ZRuby implements Ruby in Zig with Prism and MMTk",
+      "originalTitle": "ZRuby: A Ruby Implementation in Zig",
+      "url": "https://github.com/tenderlove/zruby",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50906148",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50906148",
+          "comments": 19,
+          "points": 111
+        }
+      ],
+      "kind": "tool",
+      "readMinutes": 14,
+      "points": 111,
+      "comments": 19,
+      "topic": "languages",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "ZRuby uses the Prism parser and MMTk garbage collector, with a register-based virtual machine and an optimizing compiler; it is currently slower than CRuby. The implementation offers a concrete look at language-runtime trade-offs and compiler experimentation.",
+      "publishedAt": "2026-12-15T15:31:05.000Z",
+      "mustRead": false,
+      "brief": [
+        "ZRuby is a Ruby implementation written in Zig that uses the Prism parser and MMTk garbage collector.",
+        "Its compiler turns Prism AST into SSA HIR and LIR; the VM uses a register bytecode interpreter.",
+        "Its trade-offs in compatibility and compilation aim toward high speed on large Ruby applications, though it is slower than CRuby today."
+      ],
+      "diagram": {
+        "caption": "ZRuby’s compiler pipeline moves from Prism AST through SSA HIR to LIR.",
+        "nodes": [
+          {
+            "id": "prism-ast",
+            "label": "Prism AST"
+          },
+          {
+            "id": "ssa-hir",
+            "label": "SSA HIR"
+          },
+          {
+            "id": "lir",
+            "label": "LIR"
+          }
+        ],
+        "edges": [
+          {
+            "from": "prism-ast",
+            "to": "ssa-hir",
+            "label": "compile"
+          },
+          {
+            "from": "ssa-hir",
+            "to": "lir",
+            "label": "lower"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50906767",
+      "headline": "Anthropic and OpenAI Go SDKs add 75 MB to a small client binary",
+      "originalTitle": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50906767",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50906767",
+          "comments": 35,
+          "points": 94
+        }
+      ],
+      "kind": "deep-dive",
+      "readMinutes": 4,
+      "points": 94,
+      "comments": 35,
+      "topic": "languages",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "A Go project using basic LLM API calls produced a binary over 100 MB, with 75 MB attributed to the Anthropic and OpenAI SDKs. Engineers building small AI clients can use this as a prompt to measure dependency costs rather than assume dead-code elimination will keep binaries lean.",
+      "publishedAt": "2026-12-15T16:19:24.000Z",
+      "mustRead": false,
+      "brief": [
+        "A developer found that Anthropic and OpenAI Go SDKs added 75 MB to a small project’s compiled binary.",
+        "The Go linker conservatively keeps exported methods when runtime reflection uses an unknown MethodByName target; html/template uses reflection.",
+        "Reflection can therefore undermine dead-code elimination and inflate binaries, making dependency and linker behavior relevant to Go service builds."
+      ]
+    },
+    {
+      "id": "hn-50906969",
+      "headline": "Sprites 2 adds service URLs, private networking and checkpoint forking",
+      "originalTitle": "Sprites 2",
+      "url": "https://docs.fly.io/sprites/sprites-2/overview",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50906969",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50906969",
+          "comments": 27,
+          "points": 61
+        }
+      ],
+      "kind": "release",
+      "readMinutes": 7,
+      "points": 61,
+      "comments": 27,
+      "topic": "infra",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "Sprites 2 adds per-service URLs, grant-controlled networking, checkpoint forks, custom container images, and durable or ephemeral disks. These changes matter to engineers building persistent cloud development environments and managing their isolation.",
+      "publishedAt": "2026-12-15T16:32:53.000Z",
+      "mustRead": false,
+      "image": "/covers/2026-12-15/hn-50906969.webp",
+      "brief": [
+        "Sprites 2 is a persistent Linux environment that sleeps when idle and wakes when work arrives.",
+        "It adds per-service URLs, a private network gated by service grants, checkpoint forking, scoped tokens and outbound traffic controls.",
+        "Engineers can use these controls to isolate services and limit egress, while accounting for its regional and compliance limitations."
+      ],
+      "diagram": {
+        "caption": "A named service is exposed through port mapping at its own public or private URL.",
+        "nodes": [
+          {
+            "id": "service",
+            "label": "named service"
+          },
+          {
+            "id": "mapping",
+            "label": "port mapping"
+          },
+          {
+            "id": "url",
+            "label": "public or private URL"
+          }
+        ],
+        "edges": [
+          {
+            "from": "service",
+            "to": "mapping",
+            "label": "mapped"
+          },
+          {
+            "from": "mapping",
+            "to": "url",
+            "label": "exposed at"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50905672",
+      "headline": "Fine-tuning can focus on zeroing GLU gate weights",
+      "originalTitle": "This Weight Does Not Spark Joy",
+      "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50905672",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50905672",
+          "comments": 8,
+          "points": 77
+        }
+      ],
+      "kind": "deep-dive",
+      "readMinutes": 4,
+      "points": 77,
+      "comments": 8,
+      "topic": "ai",
+      "score": 6,
+      "relevance": 3,
+      "whyRead": "The piece explains how gated linear units separate the weights that control what passes through from those that transform the input, then describes restricting fine-tuning to zeroing some gate weights. This is a potentially useful model-editing technique, but the available details do not establish its results.",
+      "publishedAt": "2026-12-15T14:54:02.000Z",
+      "mustRead": false,
+      "brief": [
+        "Deletion tuning fine-tunes LLMs by zeroing selected weights in GLU gate matrices.",
+        "Lu et al. report masks under 0.05% of model weights that retain prior-task accuracy; deleting negative weights can open a gate.",
+        "For model builders, gate-only masks offer a compact alternative to full fine-tuning and LoRA that affects base-model capabilities less."
+      ]
+    },
+    {
+      "id": "hn-50909348",
+      "headline": "openpilot 1.0 learns driving behavior from 10 million minutes of video",
+      "originalTitle": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50909348",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50909348",
+          "comments": 6,
+          "points": 37
+        }
+      ],
+      "kind": "release",
+      "points": 37,
+      "comments": 6,
+      "topic": "ai",
+      "score": 6,
+      "relevance": 3,
+      "whyRead": "The system learned steering and acceleration behavior from 10 million minutes of human driving, rather than hand-written rules for specific maneuvers. It’s a concrete example of learning a driving policy from demonstrations, though the excerpt gives limited evaluation detail.",
+      "publishedAt": "2026-12-15T19:14:36.000Z",
+      "mustRead": false,
+      "brief": [
+        "openpilot 1.0 is a driving system trained to learn human steering and acceleration behavior from video.",
+        "Training asks how a human would steer and accelerate given a video; the system learned from 10 million minutes of driving.",
+        "For engineers building autonomous systems, it demonstrates an end-to-end driving policy trained from observed behavior rather than hand-written driving rules."
+      ]
+    },
+    {
+      "id": "hn-50905670",
+      "headline": "pfw applies programmable eBPF firewall rules at XDP",
+      "originalTitle": "A Programmable Firewall for Linux",
+      "url": "https://pfw.sh/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50905670",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50905670",
+          "comments": 4,
+          "points": 36
+        }
+      ],
+      "kind": "tool",
+      "points": 36,
+      "comments": 4,
+      "topic": "security",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "The Linux firewall evaluates packet content at XDP, supports shadow-mode metrics, and allows live policy changes without downtime. Its design is relevant to engineers building and operating network controls.",
+      "publishedAt": "2026-12-15T14:53:59.000Z",
+      "mustRead": false,
+      "brief": [
+        "pfw is a programmable Linux firewall built on eBPF that applies code-written rules to packet contents.",
+        "It runs policies at XDP in the kernel, counts decisions by rule, supports shadow mode, and allows live policy changes without downtime.",
+        "For network engineers, XDP applies packet rules before the rest of the system sees traffic, including matching unencrypted traffic such as HTTP behind a TLS terminator."
+      ],
+      "diagram": {
+        "caption": "Packets reach pfw policies at XDP in the kernel for rule evaluation.",
+        "nodes": [
+          {
+            "id": "interfaces",
+            "label": "interfaces"
+          },
+          {
+            "id": "xdp",
+            "label": "XDP"
+          },
+          {
+            "id": "kernel",
+            "label": "kernel"
+          },
+          {
+            "id": "policy",
+            "label": "policy"
+          }
+        ],
+        "edges": [
+          {
+            "from": "interfaces",
+            "to": "xdp",
+            "label": "packets"
+          },
+          {
+            "from": "xdp",
+            "to": "policy",
+            "label": "evaluate"
+          },
+          {
+            "from": "policy",
+            "to": "kernel",
+            "label": "decision"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50907564",
+      "headline": "Windows tests a 29-request sandbox with brokered file access",
+      "originalTitle": "Windows testing 2 new sub system NtBasic and TrustedApp",
+      "url": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50907564",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50907564",
+          "comments": 12,
+          "points": 26
+        }
+      ],
+      "kind": "deep-dive",
+      "readMinutes": 15,
+      "points": 26,
+      "comments": 12,
+      "topic": "security",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "The sandbox limits programs to 29 kinds of kernel requests and relies on a broker to open a file and pass it in with read permission. This is a concrete isolation design worth tracking for engineers building or evaluating sandboxes.",
+      "publishedAt": "2026-12-15T17:11:48.000Z",
+      "mustRead": false,
+      "brief": [
+        "NtBasic, also called Basic Process, is a Windows sandbox that limits a program to 29 kinds of requests to the kernel.",
+        "A broker can open a file and pass it to the sandboxed program with read permission; the program cannot choose a filename and open it.",
+        "Brokered file access limits a sandboxed program's reach, supporting damage containment if something goes wrong inside it."
+      ],
+      "diagram": {
+        "caption": "A broker opens a file and passes it to a sandboxed program, which requests reads from the kernel.",
+        "nodes": [
+          {
+            "id": "program",
+            "label": "program"
+          },
+          {
+            "id": "broker",
+            "label": "broker"
+          },
+          {
+            "id": "kernel",
+            "label": "kernel"
+          }
+        ],
+        "edges": [
+          {
+            "from": "broker",
+            "to": "program",
+            "label": "file handle"
+          },
+          {
+            "from": "program",
+            "to": "kernel",
+            "label": "read request"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn-50907117",
+      "headline": "Kyber turns Postgres SELECT queries into live subscriptions",
+      "originalTitle": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
+      "url": "https://kybersql.com/whitepaper",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50907117",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50907117",
+          "comments": 6,
+          "points": 28
+        }
+      ],
+      "kind": "tool",
+      "readMinutes": 22,
+      "points": 28,
+      "comments": 6,
+      "topic": "data",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "The extension tracks query index ranges and row keys, decodes WAL in-process, and streams row diffs under each subscriber’s role and RLS policies. Its in-database approach is a useful design point for applications that need live query results.",
+      "publishedAt": "2026-12-15T16:42:00.000Z",
+      "mustRead": false,
+      "image": "/covers/2026-12-15/hn-50907117.webp",
+      "brief": [
+        "Kyber is a Postgres extension that turns deterministic SELECT queries into live queries.",
+        "A background worker decodes WAL, matches changes against query read sets, reruns affected queries, and sends row diffs to subscribers.",
+        "For application engineers, Kyber keeps subscriptions inside Postgres and delivers updates over standard connections under subscriber roles and RLS policies."
+      ],
+      "diagram": {
+        "caption": "Kyber routes subscription requests and WAL changes through a worker, then returns row diffs to clients.",
+        "nodes": [
+          {
+            "id": "client",
+            "label": "client"
+          },
+          {
+            "id": "queue",
+            "label": "dynamic shared memory queue"
+          },
+          {
+            "id": "worker",
+            "label": "background worker"
+          },
+          {
+            "id": "wal",
+            "label": "WAL"
+          }
+        ],
+        "edges": [
+          {
+            "from": "client",
+            "to": "queue",
+            "label": "subscribe"
+          },
+          {
+            "from": "queue",
+            "to": "worker",
+            "label": "request"
+          },
+          {
+            "from": "wal",
+            "to": "worker",
+            "label": "commits"
+          },
+          {
+            "from": "worker",
+            "to": "queue",
+            "label": "row diffs"
+          },
+          {
+            "from": "queue",
+            "to": "client",
+            "label": "updates"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lobsters-cj2gt3",
+      "headline": "apfmt uses Pareto frontiers to explore Rust formatting layouts",
+      "originalTitle": "apfmt: A Pretty Expressive Rust formatter",
+      "url": "https://spirali.github.io/blog/apfmt/",
+      "source": "lobsters",
+      "sourceLabel": "Lobsters",
+      "discussionUrl": "https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter",
+      "discussions": [
+        {
+          "label": "Lobsters",
+          "url": "https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter",
+          "comments": 5,
+          "points": 27
+        }
+      ],
+      "kind": "tool",
+      "readMinutes": 31,
+      "points": 27,
+      "comments": 5,
+      "topic": "languages",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "Unlike greedy pretty printers, apfmt’s approach considers possible layouts and keeps a Pareto frontier of useful choices, drawing on ideas from two printer papers. The formatter offers a concrete look at an alternative design for code layout.",
+      "publishedAt": "2026-12-15T02:49:59.857Z",
+      "mustRead": false,
+      "brief": [
+        "apfmt is an experimental Rust formatter built around whole-layout search rather than greedy, local formatting decisions.",
+        "It compares possible layouts and keeps a Pareto frontier of useful options; it also preserves comments that rustfmt silently drops.",
+        "For compiler and tooling engineers, the approach shows how exploring alternatives can improve formatting choices, though its single-threaded formatting is slower than rustfmt."
+      ]
+    },
+    {
+      "id": "blog-duckdb-accessmrf-browser-healthcare-prices-html",
+      "headline": "DuckDB-Wasm makes 10 TB of healthcare pricing data queryable in the browser",
+      "originalTitle": "Making Healthcare Pricing Data Accessible in the Browser",
+      "url": "https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html",
+      "source": "blog",
+      "sourceLabel": "DuckDB",
+      "kind": "case-study",
+      "readMinutes": 6,
+      "topic": "design",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "AccessMRF uses DuckDB-Wasm and Frozen DuckLake to move analytical compute onto users’ devices, avoiding server-side query infrastructure for 10 TB of data. The design shows how local execution can change the cost model for large data tools.",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "mustRead": false,
+      "author": "Felix Haba et al.",
+      "brief": [
+        "AccessMRF makes US healthcare pricing data queryable in a browser using DuckDB-Wasm and Frozen DuckLake.",
+        "It shifts analytical compute to the user's device, enabling browser-based queries over 10 TB of pricing data without server-side query infrastructure.",
+        "For data-platform engineers, client-side analytics can make large datasets accessible without the marginal cost of server-side query infrastructure."
+      ],
+      "diagram": {
+        "caption": "AccessMRF uses browser-side DuckDB-Wasm with Frozen DuckLake to query healthcare pricing data.",
+        "nodes": [
+          {
+            "id": "browser",
+            "label": "browser"
+          },
+          {
+            "id": "duckdb-wasm",
+            "label": "DuckDB-Wasm"
+          },
+          {
+            "id": "frozen-ducklake",
+            "label": "Frozen DuckLake"
+          }
+        ],
+        "edges": [
+          {
+            "from": "browser",
+            "to": "duckdb-wasm",
+            "label": "query"
+          },
+          {
+            "from": "frozen-ducklake",
+            "to": "duckdb-wasm",
+            "label": "pricing data"
+          },
+          {
+            "from": "duckdb-wasm",
+            "to": "browser",
+            "label": "results"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blog-gcloud-introducing-source-based-nat-rules",
+      "headline": "Cloud NAT maps source ranges to dedicated egress IPs on one gateway",
+      "originalTitle": "Introducing source-based NAT rules: Deterministic egress on one managed gateway",
+      "url": "https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules/",
+      "source": "blog",
+      "sourceLabel": "Google Cloud",
+      "kind": "release",
+      "readMinutes": 5,
+      "topic": "infra",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "Source-based NAT rules map internal IP ranges to dedicated public IPs or private NAT subnets through a single managed gateway. This gives governed workloads predictable egress without proxy fleets or split VPCs.",
+      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "mustRead": false,
+      "author": "Udit Bhatia, Ghaleb Al-Habian",
+      "brief": [
+        "Source-based Cloud NAT rules map internal source IP ranges to dedicated egress addresses or private NAT subnets on one gateway.",
+        "The rules evaluate outbound traffic in the Andromeda SDN data plane, without proxy appliances in the path.",
+        "For infrastructure engineers, source-based mapping consolidates egress policy while giving workloads deterministic egress identity per subnet."
+      ],
+      "diagram": {
+        "caption": "Source ranges map through the SDN data plane to dedicated public or private NAT egress.",
+        "nodes": [
+          {
+            "id": "sources",
+            "label": "source IP ranges"
+          },
+          {
+            "id": "sdn",
+            "label": "SDN data plane"
+          },
+          {
+            "id": "public",
+            "label": "external public IPs"
+          },
+          {
+            "id": "private",
+            "label": "private NAT subnets"
+          }
+        ],
+        "edges": [
+          {
+            "from": "sources",
+            "to": "sdn",
+            "label": "outbound traffic"
+          },
+          {
+            "from": "sdn",
+            "to": "public",
+            "label": "public NAT"
+          },
+          {
+            "from": "sdn",
+            "to": "private",
+            "label": "private NAT"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blog-gcloud-gke-granular-nat",
+      "headline": "GKE granular NAT provides predictable egress IPs by namespace",
+      "originalTitle": "GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets",
+      "url": "https://cloud.google.com/blog/products/networking/gke-granular-nat/",
+      "source": "blog",
+      "sourceLabel": "Google Cloud",
+      "kind": "release",
+      "readMinutes": 4,
+      "topic": "infra",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "The design gives each Kubernetes namespace a consistent egress IP despite pods’ short-lived addresses and shared nodes. It can replace per-namespace proxy fleets or third-party egress gateways for workloads that need firewall allowlists.",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "mustRead": false,
+      "author": "Udit Bhatia, Zihong Zheng",
+      "brief": [
+        "Granular NAT for GKE assigns dedicated public IPs or private NAT subnets to individual Kubernetes namespaces.",
+        "CloudNATGateway manages gateway IPs; TrafficSelector maps selected namespace pods and destination CIDRs to an egress policy.",
+        "Namespace-level egress addresses let upstream firewalls distinguish applications without per-namespace proxy fleets."
+      ],
+      "diagram": {
+        "caption": "Namespace-selected pod traffic passes through GKE Dataplane V2 and Cloud NAT to external destinations.",
+        "nodes": [
+          {
+            "id": "pods",
+            "label": "pods"
+          },
+          {
+            "id": "selector",
+            "label": "TrafficSelector"
+          },
+          {
+            "id": "dataplane",
+            "label": "GKE Dataplane V2"
+          },
+          {
+            "id": "nat",
+            "label": "Cloud NAT"
+          },
+          {
+            "id": "external",
+            "label": "external partner APIs"
+          }
+        ],
+        "edges": [
+          {
+            "from": "pods",
+            "to": "selector",
+            "label": "select"
+          },
+          {
+            "from": "selector",
+            "to": "dataplane",
+            "label": "bind policy"
+          },
+          {
+            "from": "dataplane",
+            "to": "nat",
+            "label": "egress"
+          },
+          {
+            "from": "nat",
+            "to": "external",
+            "label": "forward"
+          }
+        ]
+      }
+    },
+    {
+      "id": "model-strata-engine-qwen4-35b-a3b-strata",
+      "headline": "Strata runs Qwen4-35B-A3B with a 6 GB GPU or 16 GB Mac",
+      "originalTitle": "strata-engine/Qwen4-35B-A3B-Strata (text generation model)",
+      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+      "source": "models",
+      "sourceLabel": "Hugging Face",
+      "kind": "release",
+      "readMinutes": 5,
+      "points": 1108,
+      "topic": "inference",
+      "score": 6,
+      "relevance": 3,
+      "whyRead": "Strata keeps the model’s active parts on the GPU and the rest in system memory or on disk; the page says about 3B of its 35B parameters are used per word. This offers a concrete local-running option, though the excerpt gives no performance measurements.",
+      "publishedAt": "2026-12-04T05:44:10.000Z",
+      "mustRead": false,
+      "brief": [
+        "Strata runs Qwen4-35B-A3B locally, with packs designed for computers starting at a 6 GB graphics card or a 16 GB Mac.",
+        "Strata keeps active model parts on the graphics card and the rest in computer memory or on a drive.",
+        "Engineers can run this model on ordinary gaming PCs or Macs, trading speed and pack fidelity against available memory."
+      ],
+      "diagram": {
+        "caption": "Strata places active model parts on the graphics card and other parts in memory or on a drive.",
+        "nodes": [
+          {
+            "id": "model",
+            "label": "Qwen4-35B-A3B"
+          },
+          {
+            "id": "gpu",
+            "label": "graphics card"
+          },
+          {
+            "id": "memory",
+            "label": "computer's memory"
+          },
+          {
+            "id": "drive",
+            "label": "drive"
+          }
+        ],
+        "edges": [
+          {
+            "from": "model",
+            "to": "gpu",
+            "label": "active parts"
+          },
+          {
+            "from": "model",
+            "to": "memory",
+            "label": "remaining parts"
+          },
+          {
+            "from": "model",
+            "to": "drive",
+            "label": "remaining parts"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blog-meta-eng-from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale",
+      "headline": "Meta applies its batch-to-streaming migration method to ads ranking data",
+      "originalTitle": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+      "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+      "source": "blog",
+      "sourceLabel": "Engineering at Meta",
+      "kind": "case-study",
+      "readMinutes": 16,
+      "topic": "design",
+      "score": 6,
+      "relevance": 3,
+      "whyRead": "Meta says it reused a methodology from an earlier data-ingestion migration for ads-ranking pipelines, while identifying what had to be built from scratch. Large-system teams can look to this case for migration practices, though the excerpt gives no specific outcomes.",
+      "publishedAt": "2026-12-14T16:59:59.000Z",
+      "mustRead": false,
+      "brief": [
+        "Meta migrated ads-ranking streaming pipelines from remote ZippyDB state to local state backed up to cloud storage.",
+        "XStream pipelines use RocksDB on the machine's local disk and periodically back up state; after machine failure, they restore from the latest backup.",
+        "Local state uses stream-processing locality to reduce storage overhead, while the migration methodology aims to move live pipelines without downtime."
+      ],
+      "diagram": {
+        "caption": "XStream pipeline state is held locally, backed up to cloud storage, and restored after machine failure.",
+        "nodes": [
+          {
+            "id": "xstream",
+            "label": "XStream"
+          },
+          {
+            "id": "rocksdb",
+            "label": "RocksDB"
+          },
+          {
+            "id": "disk",
+            "label": "local disk"
+          },
+          {
+            "id": "cloud",
+            "label": "cloud storage"
+          }
+        ],
+        "edges": [
+          {
+            "from": "xstream",
+            "to": "rocksdb",
+            "label": "state"
+          },
+          {
+            "from": "rocksdb",
+            "to": "disk",
+            "label": "store"
+          },
+          {
+            "from": "disk",
+            "to": "cloud",
+            "label": "periodic backup"
+          },
+          {
+            "from": "cloud",
+            "to": "xstream",
+            "label": "restore"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blog-huggingface-rad-tfm",
+      "headline": "Adaptive synthetic data targets tabular foundation model blind spots",
+      "originalTitle": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "blog",
+      "sourceLabel": "Hugging Face",
+      "kind": "deep-dive",
+      "readMinutes": 12,
+      "topic": "ai",
+      "score": 6,
+      "relevance": 3,
+      "whyRead": "The approach identifies systematic model weaknesses and addresses them through targeted synthetic-data training. It offers a potential way to adapt tabular foundation models, though the excerpt gives no outcome measurements.",
+      "publishedAt": "2026-12-15T15:13:08.000Z",
+      "mustRead": false,
+      "brief": [
+        "RAD-TFM is a framework for adapting tabular foundation models with synthetic data targeted to model weaknesses and real-world applications.",
+        "The approach identifies blind spots and uses targeted synthetic training; the excerpt reports improved results on challenging prediction tasks.",
+        "Targeted data design offers engineers a way to specialize tabular models without relying only on more pretraining data."
+      ]
+    },
+    {
+      "id": "blog-lwn-1114185",
+      "headline": "AccountsService can enable local privilege escalation through shadow-utils",
+      "originalTitle": "Local privilege escalation via AccountsService and shadow-utils",
+      "url": "https://lwn.net/Articles/1114185/",
+      "source": "blog",
+      "sourceLabel": "LWN.net",
+      "kind": "vulnerability",
+      "topic": "security",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "A flaw in shadow-utils can enable local privilege escalation when used with AccountsService; the announcement says the bug is decades old and lists fixed versions. Upgrade shadow-utils, especially on systems running AccountsService.",
+      "publishedAt": "2026-12-15T14:56:23.000Z",
+      "mustRead": false,
+      "author": "jzb",
+      "brief": [
+        "A local privilege-escalation vulnerability affects shadow-utils when used with the AccountsService D-Bus service.",
+        "The bug enabling the escalation is decades old, and the excerpt says shadow-utils versions should be assumed vulnerable.",
+        "Systems using AccountsService should upgrade immediately; other users are advised to upgrade soon."
+      ]
+    },
+    {
+      "id": "blog-gcloud-semantic-caching-with-memorystore-for-valkey-on-google-cloud",
+      "headline": "Semantic caching matches natural-language queries by intent",
+      "originalTitle": "Optimizing token usage with semantic caching",
+      "url": "https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/",
+      "source": "blog",
+      "sourceLabel": "Google Cloud",
+      "kind": "deep-dive",
+      "readMinutes": 5,
+      "topic": "inference",
+      "score": 6,
+      "relevance": 3,
+      "whyRead": "The cache embeds incoming queries as vectors and matches their meaning rather than requiring exact text, allowing paraphrases to reuse cached results. This approach can reduce repeated calls to costly model backends.",
+      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "mustRead": false,
+      "author": "Chris Mague",
+      "brief": [
+        "Semantic caching reuses answers for natural-language queries that match by intent rather than exact text.",
+        "An embedding model turns queries into vectors; Memorystore for Valkey compares them by cosine distance and a threshold to find matches.",
+        "Caching repeat answers can reduce response latency and inference spend by avoiding redundant LLM calls."
+      ],
+      "diagram": {
+        "caption": "LangChain connects query embedding and vector search, with unmatched queries sent to the LLM.",
+        "nodes": [
+          {
+            "id": "langchain",
+            "label": "LangChain library"
+          },
+          {
+            "id": "embedding",
+            "label": "Gemini embedding models"
+          },
+          {
+            "id": "valkey",
+            "label": "Memorystore for Valkey"
+          },
+          {
+            "id": "llm",
+            "label": "LLM"
+          }
+        ],
+        "edges": [
+          {
+            "from": "langchain",
+            "to": "embedding",
+            "label": "embed query"
+          },
+          {
+            "from": "embedding",
+            "to": "valkey",
+            "label": "search vector"
+          },
+          {
+            "from": "valkey",
+            "to": "llm",
+            "label": "cache miss"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blog-figma-how-we-brought-code-to-the-figma-platform",
+      "headline": "Figma describes the infrastructure behind its full-stack code platform",
+      "originalTitle": "How we brought code to the Figma platform",
+      "url": "https://www.figma.com/blog/how-we-brought-code-to-the-figma-platform/",
+      "source": "blog",
+      "sourceLabel": "Figma Engineering",
+      "kind": "case-study",
+      "topic": "design",
+      "score": 7,
+      "relevance": 2,
+      "whyRead": "Figma traces its evolution from a static site builder to a full-stack code platform and says it built new infrastructure to bring code and design together on the canvas. The account may offer useful platform lessons for teams combining distinct product workflows.",
+      "publishedAt": "2026-12-15T16:02:00.000Z",
+      "mustRead": false
+    },
+    {
+      "id": "hn-50895419",
+      "headline": "Oxide’s technical review process centers on concrete artifacts",
+      "originalTitle": "Technical Review at Oxide",
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50895419",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50895419",
+          "comments": 164,
+          "points": 490
+        },
+        {
+          "label": "Lobsters",
+          "url": "https://lobste.rs/s/eyhqyo/rfd_801_technical_review_at_oxide",
+          "comments": 3,
+          "points": 50
+        }
+      ],
+      "kind": "essay",
+      "readMinutes": 14,
+      "points": 490,
+      "comments": 164,
+      "topic": "craft",
+      "score": 6,
+      "relevance": 2,
+      "whyRead": "Oxide describes review practices ranging from early ideas to line-by-line code review, and argues that code, schematics, and other artifacts still need human scrutiny in the LLM era. The emphasis on review across artifact types offers a useful process lens for complex engineering work.",
+      "publishedAt": "2026-12-14T19:25:33.000Z",
+      "mustRead": false,
+      "brief": [
+        "Oxide's technical review process covers artifacts ranging from early ideas and architecture diagrams to schematics and code.",
+        "Review combines self-review with feedback from others, and varies by artifact rather than relying on one mechanism.",
+        "Review helps engineers check correctness, share cognitive load, and make artifacts approachable for teammates."
+      ]
+    },
+    {
+      "id": "hn-50897197",
+      "headline": "France’s Treasury reports unauthorized access after a Microsoft-app flaw was exploited",
+      "originalTitle": "Unauthorized access to the information system of France's Ministry of Finance",
+      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "source": "hn",
+      "sourceLabel": "Hacker News",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50897197",
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50897197",
+          "comments": 74,
+          "points": 300
+        }
+      ],
+      "kind": "news",
+      "points": 300,
+      "comments": 74,
+      "topic": "security",
+      "score": 6,
+      "relevance": 2,
+      "whyRead": "France’s Treasury says an attacker exploited a recent critical Microsoft-app flaw to access its information system, prompting defensive measures and preventive service shutdowns. The incident is relevant to teams planning response to compromises involving widely used software, though the cause and impact remain under investigation.",
+      "publishedAt": "2026-12-14T21:12:33.000Z",
+      "mustRead": false,
+      "brief": [
+        "France's Treasury reported unauthorized access to its information system during a cyberattack.",
+        "A malicious actor exploited a recent critical flaw tied to a Microsoft application during the night of December 9–10, 2026.",
+        "The Treasury took defensive measures and put some services offline during investigations, illustrating the operational impact of incident response."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "blog-airbnb",
+      "label": "Airbnb Engineering",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-aws-arch",
+      "label": "AWS Architecture",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-aws-ml",
+      "label": "AWS Machine Learning",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "id": "blog-bair",
+      "label": "Berkeley AI Research",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "id": "blog-bleepingcomputer",
+      "label": "BleepingComputer",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "id": "blog-brendangregg",
+      "label": "Brendan Gregg",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-brooker",
+      "label": "Marc Brooker",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-bytebytego",
+      "label": "ByteByteGo",
+      "status": "ok",
+      "count": 7
+    },
+    {
+      "id": "blog-chip-huyen",
+      "label": "Chip Huyen",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-chipsandcheese",
+      "label": "Chips and Cheese",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-cloudflare",
+      "label": "Cloudflare Blog",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "id": "blog-deepmind",
+      "label": "Google DeepMind",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "id": "blog-discord",
+      "label": "Discord Engineering",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-dropbox",
+      "label": "Dropbox Tech",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-duckdb",
+      "label": "DuckDB",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "id": "blog-eugene-yan",
+      "label": "Eugene Yan",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-figma",
+      "label": "Figma Engineering",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "id": "blog-fly",
+      "label": "Fly.io",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "id": "blog-gcloud",
+      "label": "Google Cloud",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "id": "blog-github-eng",
+      "label": "GitHub Engineering",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "id": "blog-github-security",
+      "label": "GitHub Security",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "id": "blog-go-blog",
+      "label": "Go Blog",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-google-research",
+      "label": "Google Research",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "id": "blog-hamel",
+      "label": "Hamel Husain",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-highscalability",
+      "label": "High Scalability",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-huggingface",
+      "label": "Hugging Face",
+      "status": "ok",
+      "count": 14
+    },
+    {
+      "id": "blog-import-ai",
+      "label": "Import AI",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-infoq",
+      "label": "InfoQ",
+      "status": "ok",
+      "count": 15
+    },
+    {
+      "id": "blog-interconnects",
+      "label": "Interconnects",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "id": "blog-janestreet",
+      "label": "Jane Street Tech",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-jvns",
+      "label": "Julia Evans",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-karpathy",
+      "label": "Andrej Karpathy",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-krebs",
+      "label": "Krebs on Security",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "id": "blog-kubernetes",
+      "label": "Kubernetes",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-latent-space",
+      "label": "Latent Space",
+      "status": "ok",
+      "count": 7
+    },
+    {
+      "id": "blog-lethain",
+      "label": "Will Larson",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-lilianweng",
+      "label": "Lilian Weng",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-lobsters-security",
+      "label": "Lobsters (security)",
+      "status": "ok",
+      "count": 18
+    },
+    {
+      "id": "blog-lobsters-tags",
+      "label": "Lobsters (AI, distributed, performance)",
+      "status": "ok",
+      "count": 18
+    },
+    {
+      "id": "blog-lucumr",
+      "label": "Armin Ronacher",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "id": "blog-lwn",
+      "label": "LWN.net",
+      "status": "ok",
+      "count": 15
+    },
+    {
+      "id": "blog-martinfowler",
+      "label": "Martin Fowler",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-meta-eng",
+      "label": "Engineering at Meta",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "id": "blog-mozilla-hacks",
+      "label": "Mozilla Hacks",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-msr",
+      "label": "Microsoft Research",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "id": "blog-msrc",
+      "label": "Microsoft Security Response Center",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-murat",
+      "label": "Metadata (Murat Demirbas)",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-netflix",
+      "label": "Netflix TechBlog",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "id": "blog-nvidia-dev",
+      "label": "NVIDIA Technical Blog",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "id": "blog-oldnewthing",
+      "label": "The Old New Thing",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "id": "blog-openai",
+      "label": "OpenAI",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "id": "blog-pinterest-eng",
+      "label": "Pinterest Engineering",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-planetscale",
+      "label": "PlanetScale",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "id": "blog-portswigger",
+      "label": "PortSwigger Research",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "id": "blog-postgres-weekly",
+      "label": "Postgres Weekly",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-pragmatic",
+      "label": "The Pragmatic Engineer",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "id": "blog-projectzero",
+      "label": "Google Project Zero",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-pytorch",
+      "label": "PyTorch",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "id": "blog-raschka",
+      "label": "Sebastian Raschka",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-rust-blog",
+      "label": "Rust Blog",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-semianalysis",
+      "label": "SemiAnalysis",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-shopify-eng",
+      "label": "Shopify Engineering",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-simonwillison",
+      "label": "Simon Willison",
+      "status": "ok",
+      "count": 23
+    },
+    {
+      "id": "blog-slack-eng",
+      "label": "Slack Engineering",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-socket",
+      "label": "Socket",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "id": "blog-stripe",
+      "label": "Stripe Engineering",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "id": "blog-therecord",
+      "label": "The Record",
+      "status": "ok",
+      "count": 5
+    },
+    {
+      "id": "blog-trailofbits",
+      "label": "Trail of Bits",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "blog-unit42",
+      "label": "Unit 42",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "id": "blog-v8",
+      "label": "V8",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "blog-webkit",
+      "label": "WebKit",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "id": "blog-wiz",
+      "label": "Wiz",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "id": "github",
+      "label": "GitHub (new repositories)",
+      "status": "ok",
+      "count": 30
+    },
+    {
+      "id": "hf-models",
+      "label": "Hugging Face trending models",
+      "status": "ok",
+      "count": 22
+    },
+    {
+      "id": "hf-papers",
+      "label": "Hugging Face Daily Papers",
+      "status": "ok",
+      "count": 25
+    },
+    {
+      "id": "hn",
+      "label": "Hacker News",
+      "status": "ok",
+      "count": 127
+    },
+    {
+      "id": "hn-search",
+      "label": "Hacker News (AI and systems search)",
+      "status": "ok",
+      "count": 72
+    },
+    {
+      "id": "lobsters",
+      "label": "Lobsters",
+      "status": "ok",
+      "count": 25
+    },
+    {
+      "id": "release-claude-code",
+      "label": "Claude Code releases",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "release-langgraph",
+      "label": "LangGraph releases",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "release-llama-cpp",
+      "label": "llama.cpp releases",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "release-mcp-spec",
+      "label": "Model Context Protocol releases",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "release-ollama",
+      "label": "Ollama releases",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "release-openai-agents",
+      "label": "OpenAI Agents SDK releases",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "release-sglang",
+      "label": "SGLang releases",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "release-tensorrt-llm",
+      "label": "TensorRT-LLM releases",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "release-transformers",
+      "label": "Transformers releases",
+      "status": "empty",
+      "count": 0
+    },
+    {
+      "id": "release-vllm",
+      "label": "vLLM releases",
+      "status": "empty",
+      "count": 0
+    }
+  ]
+}
