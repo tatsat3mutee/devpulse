@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-14T23:25:45.590Z",
+  "updatedAt": "2026-12-16T08:09:39.797Z",
   "kev": [
+    {
+      "cve": "CVE-2026-142119",
+      "vendor": "ONLYOFFICE",
+      "product": "Workspace",
+      "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+      "dateAdded": "2026-12-15",
+      "dueDate": "2026-12-18",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
+    },
+    {
+      "cve": "CVE-2026-123903",
+      "vendor": "Broadcom",
+      "product": "VMware vCenter Server",
+      "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+      "dateAdded": "2026-12-15",
+      "dueDate": "2026-12-18",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+    },
     {
       "cve": "CVE-2026-140097",
       "vendor": "Vite",
@@ -380,26 +400,6 @@
       "dueDate": "2026-11-23",
       "ransomware": false,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129448"
-    },
-    {
-      "cve": "CVE-2026-123890",
-      "vendor": "Broadcom",
-      "product": "VMware vCenter",
-      "name": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "dateAdded": "2026-11-20",
-      "dueDate": "2026-11-23",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123890"
-    },
-    {
-      "cve": "CVE-2025-42884",
-      "vendor": "SAP",
-      "product": "NetWeaver",
-      "name": "SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
-      "dateAdded": "2026-11-20",
-      "dueDate": "2026-11-23",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-42884"
     }
   ],
   "advisories": [
@@ -569,32 +569,6 @@
       "packageName": "org.geoserver:gs-restconfig",
       "publishedAt": "2026-12-09T19:22:31.000Z",
       "url": "https://github.com/advisories/GHSA-hw87-7mx2-47cw"
-    },
-    {
-      "id": "GHSA-qmhq-mh7j-xr7c",
-      "cve": "CVE-2026-126837",
-      "summary": "MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain",
-      "ecosystem": "npm",
-      "packageName": "mongodb",
-      "publishedAt": "2026-12-08T23:20:41.000Z",
-      "url": "https://github.com/advisories/GHSA-qmhq-mh7j-xr7c"
-    },
-    {
-      "id": "GHSA-2grc-qr7q-6m36",
-      "cve": "CVE-2026-82401",
-      "summary": "Gogs: Arbitrary file write via git diff --output argument injection in DiffBinary",
-      "ecosystem": "go",
-      "packageName": "gogs.io/gogs",
-      "publishedAt": "2026-12-08T19:30:28.000Z",
-      "url": "https://github.com/advisories/GHSA-2grc-qr7q-6m36"
-    },
-    {
-      "id": "GHSA-g4r6-w5jw-q3j6",
-      "summary": "Duplicate Advisory: Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability",
-      "ecosystem": "nuget",
-      "packageName": "microsoft.native.quic.msquic.schannel",
-      "publishedAt": "2026-12-08T18:37:29.000Z",
-      "url": "https://github.com/advisories/GHSA-g4r6-w5jw-q3j6"
     }
   ]
 }
