@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:07:45.282Z",
+  "updatedAt": "2026-12-17T01:03:16.599Z",
   "kev": [
     {
       "cve": "CVE-2026-86934",
@@ -40,6 +40,16 @@
       "dueDate": "2026-12-19",
       "ransomware": false,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
+    },
+    {
+      "cve": "CVE-2026-145705",
+      "vendor": "Microsoft",
+      "product": "Windows",
+      "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
+      "dateAdded": "2026-12-16",
+      "dueDate": "2026-12-19",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
     },
     {
       "cve": "CVE-2026-142383",
@@ -390,19 +400,18 @@
       "dueDate": "2026-12-17",
       "ransomware": false,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887"
-    },
-    {
-      "cve": "CVE-2026-61500",
-      "vendor": "Rejetto",
-      "product": "HTTP File Server (HFS)",
-      "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-      "dateAdded": "2026-11-30",
-      "dueDate": "2026-12-03",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
     }
   ],
   "advisories": [
+    {
+      "id": "GHSA-qc22-rmgc-vg94",
+      "cve": "CVE-2026-133968",
+      "summary": "MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
+      "ecosystem": "pip",
+      "packageName": "monailabel",
+      "publishedAt": "2026-12-16T21:47:55.000Z",
+      "url": "https://github.com/advisories/GHSA-qc22-rmgc-vg94"
+    },
     {
       "id": "GHSA-p4f5-76q4-ffq7",
       "cve": "CVE-2026-140097",
@@ -488,96 +497,6 @@
       "packageName": "github.com/akuity/kargo",
       "publishedAt": "2026-12-11T00:25:37.000Z",
       "url": "https://github.com/advisories/GHSA-xx8h-gw9m-m95p"
-    },
-    {
-      "id": "GHSA-hgm3-wq4h-8vvq",
-      "cve": "CVE-2026-129245",
-      "summary": "GeoServer: Unauthenticated remote command execution via WFS stored query chain",
-      "ecosystem": "maven",
-      "packageName": "org.geoserver:gs-main",
-      "publishedAt": "2026-12-09T23:01:05.000Z",
-      "url": "https://github.com/advisories/GHSA-hgm3-wq4h-8vvq"
-    },
-    {
-      "id": "GHSA-7h2h-f5h3-mjg5",
-      "cve": "CVE-2026-129311",
-      "summary": "Enclave: Sandbox escape through host-realm functions behind the membrane in @enclave-vm/core",
-      "ecosystem": "npm",
-      "packageName": "@enclave-vm/core",
-      "publishedAt": "2026-12-09T22:54:18.000Z",
-      "url": "https://github.com/advisories/GHSA-7h2h-f5h3-mjg5"
-    },
-    {
-      "id": "GHSA-m9x7-h9px-p447",
-      "cve": "CVE-2026-95856",
-      "summary": "CircleCI MCP Server: Unauthenticated command injection in run_evaluation_tests leads to RCE in the CircleCI runner",
-      "ecosystem": "npm",
-      "packageName": "@circleci/mcp-server-circleci",
-      "publishedAt": "2026-12-09T22:41:41.000Z",
-      "url": "https://github.com/advisories/GHSA-m9x7-h9px-p447"
-    },
-    {
-      "id": "GHSA-jwj7-74jh-p5c4",
-      "cve": "CVE-2026-95855",
-      "summary": "CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT",
-      "ecosystem": "npm",
-      "packageName": "@circleci/mcp-server-circleci",
-      "publishedAt": "2026-12-09T22:41:15.000Z",
-      "url": "https://github.com/advisories/GHSA-jwj7-74jh-p5c4"
-    },
-    {
-      "id": "GHSA-45f2-5q3r-xgg6",
-      "cve": "CVE-2026-110796",
-      "summary": "ZITADEL: Unauthenticated account takeover via passkey enrollment on Login V1 and Login V2",
-      "ecosystem": "go",
-      "packageName": "github.com/zitadel/zitadel",
-      "publishedAt": "2026-12-09T19:50:49.000Z",
-      "url": "https://github.com/advisories/GHSA-45f2-5q3r-xgg6"
-    },
-    {
-      "id": "GHSA-738m-7888-jfv8",
-      "cve": "CVE-2026-110801",
-      "summary": "ZITADEL: Unauthenticated Account Pre-Hijacking via Forged External Identity Provider Callback in Login V1",
-      "ecosystem": "go",
-      "packageName": "github.com/zitadel/zitadel",
-      "publishedAt": "2026-12-09T19:50:36.000Z",
-      "url": "https://github.com/advisories/GHSA-738m-7888-jfv8"
-    },
-    {
-      "id": "GHSA-r2vf-x7cg-3g52",
-      "cve": "CVE-2026-103934",
-      "summary": "Enclave: Protection Mechanism Failure in @enclave-vm/core",
-      "ecosystem": "npm",
-      "packageName": "@enclave-vm/core",
-      "publishedAt": "2026-12-09T19:38:10.000Z",
-      "url": "https://github.com/advisories/GHSA-r2vf-x7cg-3g52"
-    },
-    {
-      "id": "GHSA-6mpw-63xj-mghh",
-      "cve": "CVE-2026-85283",
-      "summary": "Enclave: Sandbox Escape - return-value sanitizer leaks host callback via Proxy .map()",
-      "ecosystem": "npm",
-      "packageName": "enclave-vm",
-      "publishedAt": "2026-12-09T19:28:04.000Z",
-      "url": "https://github.com/advisories/GHSA-6mpw-63xj-mghh"
-    },
-    {
-      "id": "GHSA-grmc-r8vw-226r",
-      "cve": "CVE-2026-85282",
-      "summary": "Enclave: Sandbox Escape - callTool().then() leaks unwrapped host Promise",
-      "ecosystem": "npm",
-      "packageName": "enclave-vm",
-      "publishedAt": "2026-12-09T19:27:28.000Z",
-      "url": "https://github.com/advisories/GHSA-grmc-r8vw-226r"
-    },
-    {
-      "id": "GHSA-hw87-7mx2-47cw",
-      "cve": "CVE-2024-35233",
-      "summary": "GeoServer: ImageMosaic Remote Code Execution vulnerability via file upload",
-      "ecosystem": "maven",
-      "packageName": "org.geoserver:gs-restconfig",
-      "publishedAt": "2026-12-09T19:22:31.000Z",
-      "url": "https://github.com/advisories/GHSA-hw87-7mx2-47cw"
     }
   ]
 }
