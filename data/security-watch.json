@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-21T23:15:09.685Z",
+  "updatedAt": "2026-12-22T19:38:00.775Z",
   "kev": [
+    {
+      "cve": "CVE-2026-145459",
+      "vendor": "Apple",
+      "product": "iOS and iPadOS",
+      "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "dateAdded": "2026-12-22",
+      "dueDate": "2026-12-25",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+    },
+    {
+      "cve": "CVE-2026-138442",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "dateAdded": "2026-12-22",
+      "dueDate": "2026-12-25",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+    },
     {
       "cve": "CVE-2026-155117",
       "vendor": "Mitel",
@@ -380,29 +400,45 @@
       "dueDate": "2026-12-14",
       "ransomware": false,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
-    },
-    {
-      "cve": "CVE-2026-147577",
-      "vendor": "Fortinet",
-      "product": "FortiAnalyzer and FortiManager",
-      "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-      "dateAdded": "2026-12-10",
-      "dueDate": "2026-12-13",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
-    },
-    {
-      "cve": "CVE-2026-136858",
-      "vendor": "JetBrains",
-      "product": "TeamCity",
-      "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-      "dateAdded": "2026-12-10",
-      "dueDate": "2026-12-13",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
     }
   ],
   "advisories": [
+    {
+      "id": "GHSA-5hgj-6j53-p729",
+      "cve": "CVE-2026-62261",
+      "summary": "OpenAM: Groovy script sandbox escape leads to authenticated RCE",
+      "ecosystem": "maven",
+      "packageName": "org.openidentityplatform.openam:openam-scripting",
+      "publishedAt": "2026-12-22T19:35:49.000Z",
+      "url": "https://github.com/advisories/GHSA-5hgj-6j53-p729"
+    },
+    {
+      "id": "GHSA-jg5c-8mvg-5wph",
+      "cve": "CVE-2026-145650",
+      "summary": "pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store",
+      "ecosystem": "npm",
+      "packageName": "pnpm",
+      "publishedAt": "2026-12-22T18:44:10.000Z",
+      "url": "https://github.com/advisories/GHSA-jg5c-8mvg-5wph"
+    },
+    {
+      "id": "GHSA-6454-5x88-m6jw",
+      "cve": "CVE-2026-93606",
+      "summary": "vm2 host Promise species handling allows sandbox escape",
+      "ecosystem": "npm",
+      "packageName": "vm2",
+      "publishedAt": "2026-12-22T18:36:08.000Z",
+      "url": "https://github.com/advisories/GHSA-6454-5x88-m6jw"
+    },
+    {
+      "id": "GHSA-j89j-5m6r-cr2q",
+      "cve": "CVE-2026-93603",
+      "summary": "vm2: Sandbox escape to host RCE via nullish this-receiver on non-strict host function",
+      "ecosystem": "npm",
+      "packageName": "vm2",
+      "publishedAt": "2026-12-22T18:36:06.000Z",
+      "url": "https://github.com/advisories/GHSA-j89j-5m6r-cr2q"
+    },
     {
       "id": "GHSA-x786-6gw9-p85p",
       "cve": "CVE-2026-143945",
