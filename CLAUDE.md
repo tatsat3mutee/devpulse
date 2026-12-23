@@ -31,7 +31,8 @@ bun run digest            # needs OPENROUTER_API_KEY; --dry-run collects only; -
 - `src/pages/story/[slug].astro`: one page per story with brief, diagram, notes and a click-to-load Giscus thread (enabled by `PUBLIC_GISCUS_*`).
 - `scripts/publish-social.ts` (`social-publish.yml`, after each daily digest, off unless `SOCIAL_POSTING_ENABLED`): posts the top two stories to LinkedIn/X, linking to their story pages once live; receipts in `data/social-posts.json` stop duplicate posts.
 - Story card headlines open the story page; the source is the "Original" link in the card's meta row.
-- Daily GitHub Action (05:53 IST, backup 07:17 IST that skips when today's edition exists) commits the digest and pushes the built site to the `site` branch; `publish.yml` does the same on every push to main. `render.yaml` serves `site` as a Render static site and runs the API; `deploy/ec2/` is the older EC2 path.
+- Daily GitHub Action (05:53 IST, backup 07:17 IST that skips when today's edition exists) commits the digest and pushes the built site to the `site` branch; `publish.yml` does the same on every push to main. Vercel builds and serves `main` (`vercel.json`, `DEPLOY_CLOUD.md`). `render.yaml` can serve `site` as a Render static site and runs the API; `deploy/ec2/` is the older EC2 path.
+- `allDigests()` in `src/lib/digests.ts` is read once per build and shared by every page: treat its result as read-only, and never load the collection per page (that made builds grow with the square of the archive).
 
 The site itself is static; accounts and sync are the only server-side part, and every reader feature works without them.
 
