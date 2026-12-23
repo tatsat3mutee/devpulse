@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-22T23:57:35.113Z",
+  "updatedAt": "2026-12-23T20:11:16.621Z",
   "kev": [
+    {
+      "cve": "CVE-2026-156442",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "dateAdded": "2026-12-23",
+      "dueDate": "2026-12-26",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+    },
+    {
+      "cve": "CVE-2026-156441",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "dateAdded": "2026-12-23",
+      "dueDate": "2026-12-26",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+    },
+    {
+      "cve": "CVE-2026-144980",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "dateAdded": "2026-12-23",
+      "dueDate": "2026-12-26",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
+    },
+    {
+      "cve": "CVE-2026-125615",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "dateAdded": "2026-12-23",
+      "dueDate": "2026-12-26",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+    },
     {
       "cve": "CVE-2026-145459",
       "vendor": "Apple",
@@ -360,46 +400,6 @@
       "dueDate": "2026-12-19",
       "ransomware": false,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
-    },
-    {
-      "cve": "CVE-2022-0342",
-      "vendor": "Zyxel",
-      "product": "Multiple Firewalls",
-      "name": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342"
-    },
-    {
-      "cve": "CVE-2026-142119",
-      "vendor": "ONLYOFFICE",
-      "product": "Workspace",
-      "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-      "dateAdded": "2026-12-15",
-      "dueDate": "2026-12-18",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
-    },
-    {
-      "cve": "CVE-2026-123903",
-      "vendor": "Broadcom",
-      "product": "VMware vCenter Server",
-      "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-      "dateAdded": "2026-12-15",
-      "dueDate": "2026-12-18",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
-    },
-    {
-      "cve": "CVE-2026-140097",
-      "vendor": "Vite",
-      "product": "Vite",
-      "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
-      "dateAdded": "2026-12-11",
-      "dueDate": "2026-12-14",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
     }
   ],
   "advisories": [
@@ -474,15 +474,6 @@
       "packageName": "monailabel",
       "publishedAt": "2026-12-16T21:47:55.000Z",
       "url": "https://github.com/advisories/GHSA-qc22-rmgc-vg94"
-    },
-    {
-      "id": "GHSA-p4f5-76q4-ffq7",
-      "cve": "CVE-2026-140097",
-      "summary": "Vite: Network-exposed development server permits remote code execution",
-      "ecosystem": "npm",
-      "packageName": "vite",
-      "publishedAt": "2026-12-16T17:26:37.000Z",
-      "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7"
     }
   ]
 }
