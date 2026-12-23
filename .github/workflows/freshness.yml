@@ -17,18 +17,31 @@ jobs:
     steps:
       - name: Confirm today's edition is live
         id: probe
+        env:
+          PUBLIC_SITE_URL: ${{ vars.PUBLIC_SITE_URL || 'https://diffbrief.tatsatpandey.com' }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           today="$(TZ=Asia/Kolkata date +%F)"
-          live="$(curl --fail --silent --show-error --max-time 20 https://diffbrief.tatsatpandey.com/latest.json | jq -r '.date // empty' || true)"
-          echo "today=$today live=${live:-none}"
+          branch_date="$(gh api "repos/${GITHUB_REPOSITORY}/contents/latest.json?ref=site" --jq .content | base64 -d | jq -r '.date // empty' || true)"
+          live="$(curl --fail --silent --show-error --max-time 20 "${PUBLIC_SITE_URL%/}/latest.json" | jq -r '.date // empty' || true)"
+          echo "today=$today site_branch=${branch_date:-none} live=${live:-none} url=$PUBLIC_SITE_URL"
           echo "live=${live:-none}" >> "$GITHUB_OUTPUT"
+          echo "branch_date=${branch_date:-none}" >> "$GITHUB_OUTPUT"
+          echo "site_url=$PUBLIC_SITE_URL" >> "$GITHUB_OUTPUT"
           [[ "$live" == "$today" ]]
       - name: Open an issue when the site is stale
         if: failure()
         run: |
           title="Diffbrief is stale: live edition ${LIVE}, expected $(TZ=Asia/Kolkata date +%F)"
           existing="$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "Diffbrief is stale in:title" --json number --jq 'length')"
-          [[ "$existing" != "0" ]] || gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "Check the latest Daily digest run: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/workflows/daily-digest.yml. If it passed, check the EC2 puller with journalctl -u devpulse-pull.service."
+          if [[ "$BRANCH_DATE" == "$(TZ=Asia/Kolkata date +%F)" ]]; then
+            diag="The \`site\` branch already has today's edition (${BRANCH_DATE}), so the digest pipeline succeeded — the problem is hosting/DNS reachability for ${SITE_URL}. See DEPLOY_CLOUD.md for launching on Render or Vercel."
+          else
+            diag="The \`site\` branch is at ${BRANCH_DATE}. Check the latest Daily digest run: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/workflows/daily-digest.yml."
+          fi
+          [[ "$existing" != "0" ]] || gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "$diag"
         env:
           GH_TOKEN: ${{ github.token }}
           LIVE: ${{ steps.probe.outputs.live }}
+          BRANCH_DATE: ${{ steps.probe.outputs.branch_date }}
+          SITE_URL: ${{ steps.probe.outputs.site_url }}
