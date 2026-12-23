@@ -95,7 +95,7 @@ const apiConfigured = Boolean(import.meta.env.PUBLIC_API_URL);
           <button type="button" data-action="save" aria-pressed="${entry.saved}"><span>${entry.saved ? "Saved" : "Save"}</span></button>
           <button type="button" data-action="note"><span>${entry.note.trim() ? "Edit note" : "Note"}</span></button>
           <button type="button" data-action="share"><span>Share</span></button>
-          <a href="/story/${escape(entry.date)}--${escape(entry.storyId)}/">Notes &amp; discussion</a>
+          <a href="/story/${escape(entry.date)}--${escape(entry.storyId)}/">Full brief</a>
         </div>
         <p class="my-note"${entry.note.trim() ? "" : " hidden"}>${escape(entry.note.trim())}</p>
       </li>`).join("");

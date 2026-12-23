@@ -333,11 +333,15 @@ const top = items.filter((item) => item.score >= 9).length;
     .topics::-webkit-scrollbar { display: none; }
   }
   @media (max-width: 640px) {
-    .edition-bar { grid-template-columns: auto 1fr; font-size: 10.5px; letter-spacing: .02em; }
+    .edition-bar { grid-template-columns: auto 1fr auto; font-size: 10.5px; letter-spacing: .02em; }
     .edition-bar > span.step:first-child { display: none; }
     .edition-bar p { text-align: left; }
     .step span { display: none; }
-    .toolbar { flex-direction: column; align-items: stretch; gap: 8px; }
+    /* Score and time scroll away (the negative offset is their two rows); only the topic row stays pinned. */
+    .toolbar { top: -92px; flex-direction: column; align-items: stretch; gap: 8px; }
+    .toolbar:has(.for-you:not([hidden])) { top: -134px; }
+    .topics { order: 1; }
+    .for-you { align-self: flex-start; }
     .signal-filter { margin-left: 0; align-self: flex-start; }
     .grid { grid-template-columns: 1fr; }
     .funnel { grid-auto-columns: minmax(0, 1fr); justify-self: stretch; }

@@ -13,10 +13,13 @@ export async function getStaticPaths() {
     const slug = `${digest.date}--${item.id}`;
     if (seen.has(slug)) return [];
     seen.add(slug);
-    return [{ params: { slug }, props: { item, date: digest.date } }];
+    // Same topic first, then the day's strongest: a reader who lands here from search or a share has somewhere to go.
+    const more = digest.items.filter((other) => other.id !== item.id)
+      .sort((a, b) => Number(b.topic === item.topic) - Number(a.topic === item.topic) || b.score - a.score).slice(0, 4);
+    return [{ params: { slug }, props: { item, date: digest.date, more } }];
   }));
 }
-const { item, date } = Astro.props as { item: DigestItem; date: string };
+const { item, date, more } = Astro.props as { item: DigestItem; date: string; more: DigestItem[] };
 const compact = new Intl.NumberFormat("en-US", { notation: "compact" });
 const dateLabel = new Intl.DateTimeFormat("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }).format(new Date(`${date}T12:00:00Z`));
 const labels = briefLabels(item);
@@ -68,16 +71,28 @@ if (item.kind) tags.push(KINDS[item.kind]);
     </p>
     <StoryActions item={item} date={date} discuss={false} />
 
-    <section class="discussion" aria-labelledby="discussion-h">
-      <h2 id="discussion-h">Discussion</h2>
-      {discussionReady ? (
-        <>
-          <p class="hint">Comments are hosted on GitHub Discussions through Giscus, and load only when you open them.</p>
-          <button type="button" id="load-discussion" data-repo={giscus.repo} data-repo-id={giscus.repoId} data-category={giscus.category} data-category-id={giscus.categoryId}>Show discussion</button>
-          <div class="giscus"></div>
-        </>
-      ) : <p class="hint">Discussion is not switched on yet. Use <b>Note</b> above to keep your own thoughts on this story.</p>}
-    </section>
+    {discussionReady && (
+      <section class="discussion" aria-labelledby="discussion-h">
+        <h2 id="discussion-h">Discussion</h2>
+        <p class="hint">Comments are hosted on GitHub Discussions through Giscus, and load only when you open them.</p>
+        <button type="button" id="load-discussion" data-repo={giscus.repo} data-repo-id={giscus.repoId} data-category={giscus.category} data-category-id={giscus.categoryId}>Show discussion</button>
+        <div class="giscus"></div>
+      </section>
+    )}
+    {more.length > 0 && (
+      <nav class="also" aria-labelledby="also-h">
+        <h2 id="also-h">More from this edition</h2>
+        <ul>
+          {more.map((other) => (
+            <li data-desk={deskOf(other)}>
+              <span class="topic">{topicLabel(other.topic)}</span>
+              <a href={`/story/${date}--${other.id}/`}>{other.headline}</a>
+            </li>
+          ))}
+        </ul>
+        <a class="whole" href={`/edition/${date}/`}>All stories from {dateLabel} &rarr;</a>
+      </nav>
+    )}
     <p class="notice">Headline, summary, brief and diagram are written by a model from the source's own text; the link, byline and numbers come from the source. Read the original before relying on a claim.</p>
   </article>
 </BaseLayout>
@@ -122,6 +137,14 @@ if (item.kind) tags.push(KINDS[item.kind]);
   .links .primary { border-color: rgb(var(--ink)); background: rgb(var(--ink)); color: rgb(var(--paper)); }
   .discussion { margin-top: 36px; padding-top: 18px; border-top: 2px solid rgb(var(--ink)); }
   .discussion h2 { margin: 0 0 6px; font: 700 22px/1.2 "Newsreader", serif; }
+  .also { margin-top: 40px; padding-top: 18px; border-top: 2px solid rgb(var(--ink)); }
+  .also h2 { margin: 0 0 4px; font: 700 22px/1.2 "Newsreader", serif; }
+  .also ul { margin: 0; padding: 0; list-style: none; }
+  .also li { padding: 14px 0; border-bottom: 1px solid rgb(var(--line)); }
+  .also .topic { display: block; margin-bottom: 4px; color: rgb(var(--muted)); font: 500 10.5px/1.4 "DM Mono", monospace; letter-spacing: .06em; text-transform: uppercase; }
+  .also li a { font: 600 18px/1.3 "Newsreader", serif; }
+  .also a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .whole { display: inline-flex; align-items: center; min-height: 44px; margin-top: 6px; font: 600 13px/1 "Manrope", sans-serif; }
   .hint { margin: 0 0 12px; color: rgb(var(--soft)); font-size: 14px; }
   #load-discussion { min-height: 42px; padding: 0 16px; border: 1px solid rgb(var(--ink)); background: transparent; color: rgb(var(--ink)); cursor: pointer; font: 600 13.5px/1 "Manrope", sans-serif; }
   .notice { margin-top: 32px; color: rgb(var(--muted)); font-size: 12.5px; line-height: 1.6; }

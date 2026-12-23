@@ -3,6 +3,7 @@ import { domainOf, type DigestItem } from "../lib/digest";
 
 interface Props { item: DigestItem; date?: string; discuss?: boolean }
 const { item, date = item.publishedAt.slice(0, 10), discuss = true } = Astro.props;
+const discussionReady = Boolean(import.meta.env.PUBLIC_GISCUS_REPO_ID && import.meta.env.PUBLIC_GISCUS_CATEGORY_ID);
 ---
 <div class="story-actions" data-story-id={item.id} data-url={item.url} data-headline={item.headline} data-date={date} data-topic={item.topic} data-domain={domainOf(item.url)}>
   <button type="button" data-action="save" aria-pressed="false">
@@ -17,7 +18,7 @@ const { item, date = item.publishedAt.slice(0, 10), discuss = true } = Astro.pro
     <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 15V4m0 0L8 8m4-4 4 4M5 13v6h14v-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
     <span>Share</span>
   </button>
-  {discuss && <a href={`/story/${date}--${item.id}/`} class="discuss-link">Notes &amp; discussion</a>}
+  {discuss && <a href={`/story/${date}--${item.id}/`} class="discuss-link">{discussionReady ? "Notes & discussion" : "Full brief"}</a>}
 </div>
 <p class="my-note" hidden></p>
 <style>

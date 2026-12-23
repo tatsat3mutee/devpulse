@@ -277,14 +277,32 @@ test("following a topic adds a For you view that keeps only that topic", async (
   await expect(page.locator("main .story:not([hidden]) h3 a")).toHaveCount(latest.items.filter((item) => item.topic === topic).length);
 });
 
-test("each story has its own page with notes and discussion", async ({ page }) => {
+test("each story has its own page and leads on to more from the edition", async ({ page }) => {
   const story = latest.items[0];
   await page.goto("/");
   await page.locator(`main .story[data-id="${story.id}"] .discuss-link`).first().click();
   await expect(page).toHaveURL(new RegExp(`/story/${latest.date}--${story.id}/?$`));
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(story.headline);
   await expect(page.locator("h1 a")).toHaveAttribute("href", story.url);
-  await expect(page.getByRole("heading", { name: "Discussion" })).toBeVisible();
+  // Discussion shows only when Giscus is configured; an unfinished feature is never announced to readers.
+  await expect(page.getByText("not switched on")).toHaveCount(0);
+  const more = page.getByRole("navigation", { name: "More from this edition" });
+  await expect(more.getByRole("listitem")).toHaveCount(4);
+  await more.getByRole("listitem").getByRole("link").first().click();
+  await expect(page).toHaveURL(new RegExp(`/story/${latest.date}--`));
+  await expect(page.getByRole("heading", { level: 1 })).not.toHaveText(story.headline);
+});
+
+test("the pinned toolbar stays small and search topics stay readable", async ({ page }, testInfo) => {
+  await page.goto("/");
+  await page.evaluate(() => scrollTo(0, 3000));
+  const pinned = await page.locator(".toolbar").evaluate((bar) => bar.getBoundingClientRect().bottom);
+  expect(pinned).toBeLessThan(testInfo.project.name === "mobile" ? 70 : 150);
+  if (process.env.PLAYWRIGHT_PREVIEW !== "true") return;
+  await page.goto("/search?q=agent");
+  const chip = page.locator("#topics button").nth(1);
+  await expect(chip).toBeVisible();
+  expect((await chip.boundingBox())!.height).toBeLessThan(48);
 });
 
 test("capture reader views", async ({ page }, testInfo) => {

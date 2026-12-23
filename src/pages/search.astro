@@ -142,6 +142,8 @@ const examples = ["vLLM", "KV cache", "MCP", "agent sandbox", "postmortem", "Pos
     h1 { font-size: 34px; }
     .bar { flex-wrap: wrap; }
     .bar select { flex: 1; }
-    .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+    /* One swipeable row on its own line; sharing the line with the select squeezed each chip to a letter wide. */
+    .chips { flex: 1 0 100%; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; mask-image: linear-gradient(90deg, #000 88%, transparent); padding-right: 28px; }
+    .chips :global(button) { flex: none; }
   }
 </style>
