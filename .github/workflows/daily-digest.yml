@@ -72,6 +72,7 @@ jobs:
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - run: bun run build
         env:
+          SITE_URL: ${{ vars.PUBLIC_SITE_URL || 'https://diffbrief.tatsatpandey.com' }}
           PUBLIC_API_URL: ${{ vars.PUBLIC_API_URL }}
           PUBLIC_GISCUS_REPO: ${{ vars.PUBLIC_GISCUS_REPO }}
           PUBLIC_GISCUS_REPO_ID: ${{ vars.PUBLIC_GISCUS_REPO_ID }}
@@ -85,7 +86,7 @@ jobs:
           RELEASE_ARTIFACT_DIR=dist bun run release:probe
         env:
           RELEASE_SHA: ${{ steps.commit.outputs.sha }}
-          PUBLIC_SITE_URL: https://diffbrief.tatsatpandey.com
+          PUBLIC_SITE_URL: ${{ vars.PUBLIC_SITE_URL || 'https://diffbrief.tatsatpandey.com' }}
       - name: Publish built site to the site branch
         run: |
           cd dist
