@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-25T01:48:41.114Z",
+  "updatedAt": "2026-12-28T22:58:27.477Z",
   "kev": [
+    {
+      "cve": "CVE-2026-155261",
+      "vendor": "Rocket Software",
+      "product": "Rocket Terminal Emulator",
+      "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+      "dateAdded": "2026-12-28",
+      "dueDate": "2026-12-31",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261"
+    },
+    {
+      "cve": "CVE-2026-152654",
+      "vendor": "SonicWall",
+      "product": "SMA1000 Appliances",
+      "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "dateAdded": "2026-12-28",
+      "dueDate": "2026-12-31",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
+    },
+    {
+      "cve": "CVE-2026-139968",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type Code Injection Vulnerability",
+      "dateAdded": "2026-12-28",
+      "dueDate": "2026-12-31",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
+    },
     {
       "cve": "CVE-2026-156442",
       "vendor": "Quantum",
@@ -370,39 +400,18 @@
       "dueDate": "2026-12-30",
       "ransomware": false,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608"
-    },
-    {
-      "cve": "CVE-2023-45648",
-      "vendor": "Apache",
-      "product": "Tomcat",
-      "name": "Apache Tomcat Improper Input Validation Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648"
-    },
-    {
-      "cve": "CVE-2022-32793",
-      "vendor": "Apple",
-      "product": "Multiple Products",
-      "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
-    },
-    {
-      "cve": "CVE-2022-26771",
-      "vendor": "Apple",
-      "product": "Multiple Products",
-      "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
     }
   ],
   "advisories": [
+    {
+      "id": "GHSA-h42g-x9f9-rgvr",
+      "cve": "CVE-2026-161211",
+      "summary": "Validator has remote code execution in the checker service through request-supplied schemas",
+      "ecosystem": "maven",
+      "packageName": "nu.validator:validator",
+      "publishedAt": "2026-12-28T20:30:37.000Z",
+      "url": "https://github.com/advisories/GHSA-h42g-x9f9-rgvr"
+    },
     {
       "id": "GHSA-cj6c-8r52-wgg4",
       "cve": "CVE-2026-97386",
