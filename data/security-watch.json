@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-28T22:58:27.477Z",
+  "updatedAt": "2026-12-29T21:32:52.062Z",
   "kev": [
+    {
+      "cve": "CVE-2026-52728",
+      "vendor": "pluginsGLPI",
+      "product": "GenericObject",
+      "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+      "dateAdded": "2026-12-29",
+      "dueDate": "2027-01-01",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728"
+    },
+    {
+      "cve": "CVE-2026-161211",
+      "vendor": "Validator",
+      "product": "Nu.Validator",
+      "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "dateAdded": "2026-12-29",
+      "dueDate": "2027-01-01",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
+    },
+    {
+      "cve": "CVE-2026-149358",
+      "vendor": "CAREL",
+      "product": "boss Supervisors",
+      "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+      "dateAdded": "2026-12-29",
+      "dueDate": "2027-01-01",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358"
+    },
+    {
+      "cve": "CVE-2020-15175",
+      "vendor": "GLPI Project / Teclib",
+      "product": "GLPI",
+      "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+      "dateAdded": "2026-12-29",
+      "dueDate": "2027-01-01",
+      "ransomware": false,
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
+    },
     {
       "cve": "CVE-2026-155261",
       "vendor": "Rocket Software",
@@ -360,46 +400,6 @@
       "dueDate": "2026-12-19",
       "ransomware": false,
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
-    },
-    {
-      "cve": "CVE-2024-38474",
-      "vendor": "Apache",
-      "product": "HTTP Server",
-      "name": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474"
-    },
-    {
-      "cve": "CVE-2024-37152",
-      "vendor": "Argo Project",
-      "product": "Argo CD",
-      "name": "Argo Project Argo CD Improper Authentication Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-19",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152"
-    },
-    {
-      "cve": "CVE-2024-3157",
-      "vendor": "Google",
-      "product": "Chromium",
-      "name": "Google Chromium Out-of-Bounds Write Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-30",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
-    },
-    {
-      "cve": "CVE-2024-25608",
-      "vendor": "Liferay",
-      "product": "Portal and DXP",
-      "name": "Liferay Portal and DXP Open Redirect Vulnerability",
-      "dateAdded": "2026-12-16",
-      "dueDate": "2026-12-30",
-      "ransomware": false,
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608"
     }
   ],
   "advisories": [
@@ -411,60 +411,6 @@
       "packageName": "nu.validator:validator",
       "publishedAt": "2026-12-28T20:30:37.000Z",
       "url": "https://github.com/advisories/GHSA-h42g-x9f9-rgvr"
-    },
-    {
-      "id": "GHSA-cj6c-8r52-wgg4",
-      "cve": "CVE-2026-97386",
-      "summary": "AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer",
-      "ecosystem": "pip",
-      "packageName": "AbstractIntegratedModule",
-      "publishedAt": "2026-12-22T19:44:18.000Z",
-      "url": "https://github.com/advisories/GHSA-cj6c-8r52-wgg4"
-    },
-    {
-      "id": "GHSA-f4gj-9m66-8rcx",
-      "cve": "CVE-2026-63468",
-      "summary": "OpenAM has remote code execution via XACML policy import",
-      "ecosystem": "maven",
-      "packageName": "org.openidentityplatform.openam:openam-entitlements",
-      "publishedAt": "2026-12-22T19:38:36.000Z",
-      "url": "https://github.com/advisories/GHSA-f4gj-9m66-8rcx"
-    },
-    {
-      "id": "GHSA-5hgj-6j53-p729",
-      "cve": "CVE-2026-62261",
-      "summary": "OpenAM: Groovy script sandbox escape leads to authenticated RCE",
-      "ecosystem": "maven",
-      "packageName": "org.openidentityplatform.openam:openam-scripting",
-      "publishedAt": "2026-12-22T19:35:49.000Z",
-      "url": "https://github.com/advisories/GHSA-5hgj-6j53-p729"
-    },
-    {
-      "id": "GHSA-jg5c-8mvg-5wph",
-      "cve": "CVE-2026-145650",
-      "summary": "pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store",
-      "ecosystem": "npm",
-      "packageName": "pnpm",
-      "publishedAt": "2026-12-22T18:44:10.000Z",
-      "url": "https://github.com/advisories/GHSA-jg5c-8mvg-5wph"
-    },
-    {
-      "id": "GHSA-6454-5x88-m6jw",
-      "cve": "CVE-2026-93606",
-      "summary": "vm2 host Promise species handling allows sandbox escape",
-      "ecosystem": "npm",
-      "packageName": "vm2",
-      "publishedAt": "2026-12-22T18:36:08.000Z",
-      "url": "https://github.com/advisories/GHSA-6454-5x88-m6jw"
-    },
-    {
-      "id": "GHSA-j89j-5m6r-cr2q",
-      "cve": "CVE-2026-93603",
-      "summary": "vm2: Sandbox escape to host RCE via nullish this-receiver on non-strict host function",
-      "ecosystem": "npm",
-      "packageName": "vm2",
-      "publishedAt": "2026-12-22T18:36:06.000Z",
-      "url": "https://github.com/advisories/GHSA-j89j-5m6r-cr2q"
     }
   ]
 }
