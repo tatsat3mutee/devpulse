@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T21:32:52.062Z",
+  "updatedAt": "2026-12-30T02:13:55.028Z",
   "kev": [
     {
       "cve": "CVE-2026-52728",
@@ -403,6 +403,22 @@
     }
   ],
   "advisories": [
+    {
+      "id": "GHSA-764j-84wf-2r33",
+      "summary": "brotlic-sys has out-of-bounds write in bundled brotli C decoder",
+      "ecosystem": "rust",
+      "packageName": "brotlic-sys",
+      "publishedAt": "2026-12-29T23:28:34.000Z",
+      "url": "https://github.com/advisories/GHSA-764j-84wf-2r33"
+    },
+    {
+      "id": "GHSA-x524-jrqf-vwq6",
+      "summary": "Brotli4j has out-of-bounds write in bundled Brotli decoder (CVE-2026-111497)",
+      "ecosystem": "maven",
+      "packageName": "com.aayushatharva.brotli4j:brotli4j",
+      "publishedAt": "2026-12-29T23:20:38.000Z",
+      "url": "https://github.com/advisories/GHSA-x524-jrqf-vwq6"
+    },
     {
       "id": "GHSA-h42g-x9f9-rgvr",
       "cve": "CVE-2026-161211",
