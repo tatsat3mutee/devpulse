@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T18:01:18.156Z",
+  "updatedAt": "2026-12-31T00:00:22.414Z",
   "kev": [
     {
       "cve": "CVE-2026-94182",
@@ -403,6 +403,42 @@
     }
   ],
   "advisories": [
+    {
+      "id": "GHSA-cpqq-22v3-2wfm",
+      "cve": "CVE-2026-15978",
+      "summary": "SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)",
+      "ecosystem": "pip",
+      "packageName": "sglang",
+      "publishedAt": "2026-12-30T21:44:40.000Z",
+      "url": "https://github.com/advisories/GHSA-cpqq-22v3-2wfm"
+    },
+    {
+      "id": "GHSA-7r39-x8rp-x2hf",
+      "cve": "CVE-2026-162279",
+      "summary": "debug: Remote debugger cookie is not checked for some kinds of clients",
+      "ecosystem": "rubygems",
+      "packageName": "debug",
+      "publishedAt": "2026-12-30T21:23:36.000Z",
+      "url": "https://github.com/advisories/GHSA-7r39-x8rp-x2hf"
+    },
+    {
+      "id": "GHSA-wg5r-4h8f-3w25",
+      "cve": "CVE-2026-162280",
+      "summary": "debug: Remote rdbg cookie can be bypassed by sending the unauthenticated '-' sentinel",
+      "ecosystem": "rubygems",
+      "packageName": "debug",
+      "publishedAt": "2026-12-30T21:22:44.000Z",
+      "url": "https://github.com/advisories/GHSA-wg5r-4h8f-3w25"
+    },
+    {
+      "id": "GHSA-rc5x-vh5v-473f",
+      "cve": "CVE-2026-64625",
+      "summary": "AVideo has an incomplete fix for CVE-2026-45578: `execAsync()` re-wrapping in `sh -c \"…\"`",
+      "ecosystem": "composer",
+      "packageName": "wwbn/avideo",
+      "publishedAt": "2026-12-30T19:18:29.000Z",
+      "url": "https://github.com/advisories/GHSA-rc5x-vh5v-473f"
+    },
     {
       "id": "GHSA-764j-84wf-2r33",
       "summary": "brotlic-sys has out-of-bounds write in bundled brotli C decoder",
